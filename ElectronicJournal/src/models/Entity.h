@@ -15,8 +15,9 @@ namespace journal
             virtual ~Entity() = default;
 
             int get_id() const;
-            std::string get_name() const;
             void set_id(int new_id);
+
+            std::string get_name() const;
             void set_name(const std::string & new_name);
     };
 }

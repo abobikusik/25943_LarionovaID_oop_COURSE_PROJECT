@@ -2,6 +2,7 @@ add_library(journal_models STATIC
     Entity.cpp
     Student.cpp
     Subject.cpp
+    Grade.cpp
 )
 
 target_include_directories(journal_models PUBLIC
