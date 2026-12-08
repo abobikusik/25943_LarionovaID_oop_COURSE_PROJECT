@@ -3,21 +3,55 @@
 #include <string>
 #include <stdexcept>
 
+
 namespace journal
 {
+    /**
+     * @brief Base class
+     * 
+     */
     class Entity
     {
-        protected: 
-            int id;
-            std::string name;
-        public:
-            Entity(int id=0, const std::string& name="");
-            virtual ~Entity() = default;
+    protected:
+        int id;
+        std::string name;
 
-            int get_id() const;
-            void set_id(int new_id);
+    public:
+        /**
+         * @brief Construct a new Entity object
+         * 
+         * @param id 
+         * @param name 
+         */
+        Entity(int id = 0, const std::string &name = "");
+        virtual ~Entity() = default;
 
-            std::string get_name() const;
-            void set_name(const std::string & new_name);
+        /**
+         * @brief Get the id of the Entity
+         * 
+         * @return int 
+         */
+        int get_id() const;
+
+        /**
+         * @brief Set the id of the Entity
+         * 
+         * @param new_id 
+         */
+        void set_id(int new_id);
+
+        /**
+         * @brief Get the name of the Entity
+         * 
+         * @return std::string 
+         */
+        std::string get_name() const;
+
+        /**
+         * @brief Set the name of the Entity
+         * 
+         * @param new_name 
+         */
+        void set_name(const std::string &new_name);
     };
 }

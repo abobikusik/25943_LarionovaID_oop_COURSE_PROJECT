@@ -4,7 +4,6 @@ namespace journal
 {
     Student::Student(int new_id, const std::string &new_name, const std::string &new_group) : Entity(new_id, new_name), group(new_group)
     {
-
     }
 
     std::string Student::get_group() const
@@ -12,7 +11,7 @@ namespace journal
         return group;
     }
 
-    void Student::set_group(const std::string & new_group)
+    void Student::set_group(const std::string &new_group)
     {
         if (new_group.empty())
         {

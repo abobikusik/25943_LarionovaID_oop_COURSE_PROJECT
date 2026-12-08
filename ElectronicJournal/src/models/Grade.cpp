@@ -1,10 +1,9 @@
 #include "Grade.h"
 
-#include <stdexcept>
 
 namespace journal
 {
-    Grade::Grade(int new_id, int new_student_id, int new_subject_id, double new_value, const std::string& new_date)
+    Grade::Grade(int new_id, int new_student_id, int new_subject_id, double new_value, const std::string &new_date)
     {
         set_id(new_id);
         set_student_id(new_student_id);
@@ -63,13 +62,13 @@ namespace journal
             throw std::invalid_argument("Value must be in a range [0, 5]");
         }
         value = new_value;
-    }          
-    
+    }
+
     std::string Grade::get_date() const
     {
         return date;
     }
-    void Grade::set_date(const std::string& new_date)
+    void Grade::set_date(const std::string &new_date)
     {
         date = new_date;
     }

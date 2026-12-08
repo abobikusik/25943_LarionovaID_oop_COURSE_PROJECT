@@ -2,18 +2,18 @@
 
 #include "Entity.h"
 
-namespace journal 
+namespace journal
 {
     class Subject : public Entity
     {
-        private:
-            int hours;
-        
-        public:
-            Subject(int id = 0, const std::string& name = "", int hours = 0);
-            ~Subject() override = default;
+    private:
+        int hours;
 
-            int get_hours() const;
-            void set_hours(int new_hours);
+    public:
+        Subject(int id = 0, const std::string &name = "", int hours = 0);
+        ~Subject() override = default;
+
+        int get_hours() const;
+        void set_hours(int new_hours);
     };
 }

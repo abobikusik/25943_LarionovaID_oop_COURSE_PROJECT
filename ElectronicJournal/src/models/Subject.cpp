@@ -2,7 +2,7 @@
 
 namespace journal
 {
-    Subject::Subject(int new_id, const std::string& new_name, int new_hours) : Entity(new_id, new_name), hours(new_hours)
+    Subject::Subject(int new_id, const std::string &new_name, int new_hours) : Entity(new_id, new_name), hours(new_hours)
     {
     }
 
@@ -13,7 +13,7 @@ namespace journal
 
     void Subject::set_hours(int new_hours)
     {
-        if(new_hours < 0)
+        if (new_hours < 0)
         {
             throw std::invalid_argument("Hours must be positive");
         }
