@@ -1,19 +1,17 @@
 # Папки сборки CMake
 build/
+**/build/
 cmake-build-*/
 
-# Скомпилированные объектные файлы и бинарники
+# Скомпилированные файлы
 *.o
 *.obj
 *.a
 *.so
 *.exe
-ElectronicJournal
 
-# Файлы IDE (VS Code, CLion)
+# IDE и система
 .vscode/
 .idea/
-
-# Временные файлы ОС
 .DS_Store
 Thumbs.db
