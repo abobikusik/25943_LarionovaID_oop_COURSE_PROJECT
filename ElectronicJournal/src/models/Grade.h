@@ -17,7 +17,7 @@ namespace journal
         std::string date;
 
     public:
-        Grade(int id = 0, int student_id = 0, int subject_id = 0, double value = 0, const std::string &date = "");
+        Grade(int id = 1, int student_id = 0, int subject_id = 0, double value = 0, const std::string &date = "unknown");
         ~Grade() = default;
 
         int get_id() const;

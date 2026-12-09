@@ -10,7 +10,7 @@ namespace journal
         int hours;
 
     public:
-        Subject(int id = 0, const std::string &name = "", int hours = 0);
+        Subject(int id = 1, const std::string &name = "unknown", int hours = 0);
         ~Subject() override = default;
 
         int get_hours() const;

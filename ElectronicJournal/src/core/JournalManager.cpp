@@ -108,6 +108,15 @@ namespace journal
     // Grades control
     const Grade &JournalManager::add_grade(int student_id, int subject_id, double value, const std::string &date)
     {
+        if (find_student(student_id) == nullptr)
+        {
+            throw std::invalid_argument("Student with Id: " + std::to_string(student_id) + " does not exist");
+        }
+        if (find_subject(subject_id) == nullptr)
+        {
+            throw std::invalid_argument("Subject with Id: " + std::to_string(subject_id) + " does not exist");
+        }
+
         grades.emplace_back(next_grade_id, student_id, subject_id, value, date);
         next_grade_id++;
         return grades.back();
@@ -198,11 +207,11 @@ namespace journal
         double total_sum = 0.0;
         int count = 0;
 
-        for (const Student& student : students)
+        for (const Student &student : students)
         {
             if (student.get_group() == group)
             {
-                for (const Grade& grade : grades)
+                for (const Grade &grade : grades)
                 {
                     if (grade.get_student_id() == student.get_id())
                     {
@@ -219,18 +228,18 @@ namespace journal
         std::vector<std::pair<Student, double>> ranking;
         ranking.reserve(students.size());
 
-        for (const Student& student : students)
+        for (const Student &student : students)
         {
             ranking.emplace_back(student, get_student_avg_grade(student.get_id()));
         }
 
         std::sort(
-            ranking.begin(), ranking.end(), 
-            [](const std::pair<Student, double>& a, const std::pair<Student, double>& b)
+            ranking.begin(), ranking.end(),
+            [](const std::pair<Student, double> &a, const std::pair<Student, double> &b)
             {
                 return a.second > b.second;
             });
-            
+
         return ranking;
     }
 }

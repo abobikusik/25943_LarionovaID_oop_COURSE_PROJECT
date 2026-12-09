@@ -10,7 +10,7 @@ namespace journal
         std::string group;
 
     public:
-        Student(int id = 0, const std::string &name = "", const std::string &group = "");
+        Student(int id = 1, const std::string &name = "unknown", const std::string &group = "unknown");
         ~Student() override = default;
 
         std::string get_group() const;

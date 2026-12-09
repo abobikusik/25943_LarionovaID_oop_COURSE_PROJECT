@@ -23,7 +23,7 @@ namespace journal
          * @param id 
          * @param name 
          */
-        Entity(int id = 0, const std::string &name = "");
+        Entity(int id = 1, const std::string &name = "unknown");
         virtual ~Entity() = default;
 
         /**
