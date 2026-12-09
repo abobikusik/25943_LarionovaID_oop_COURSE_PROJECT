@@ -1,3 +1,8 @@
+/**
+ * @file JournalManager.h
+ * @brief Header file for the JournalManager class
+ */
+
 #pragma once
 
 #include <string>
@@ -9,19 +14,32 @@
 
 namespace journal
 {
+    /**
+     * @class JournalManager
+     * @brief Facade class that manages students, subjects and their grades
+     *
+     * Provides methods for adding, deleting, finding and analyzing journal data
+     */
     class JournalManager
     {
     private:
-        std::vector<Student> students;
-        std::vector<Subject> subjects;
-        std::vector<Grade> grades;
+        std::vector<Student> students; ///< List of all students
+        std::vector<Subject> subjects; ///< List of all subjects
+        std::vector<Grade> grades;     ///< List of all grades
 
-        int next_student_id = 1;
-        int next_subject_id = 1;
-        int next_grade_id = 1;
+        int next_student_id = 1; ///< Next Unique Id for a new student
+        int next_subject_id = 1; ///< Next Unique Id for a new subject
+        int next_grade_id = 1;   ///< Next Unique Id for a new grade
 
     public:
+        /**
+         * @brief Default constructor
+         */
         JournalManager() = default;
+
+        /**
+         * @brief Default destuctor
+         */
         ~JournalManager() = default;
 
         // Students control
