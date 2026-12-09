@@ -3,7 +3,6 @@
 #include <string>
 #include <stdexcept>
 
-
 namespace journal
 {
     class Grade
@@ -15,6 +14,8 @@ namespace journal
 
         double value;
         std::string date;
+
+        static bool is_valid_date(const std::string &date_str);
 
     public:
         Grade(int id = 1, int student_id = 0, int subject_id = 0, double value = 0, const std::string &date = "unknown");

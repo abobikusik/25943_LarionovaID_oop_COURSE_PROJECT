@@ -1,5 +1,6 @@
 #include "Grade.h"
 
+#include <cctype>
 
 namespace journal
 {
@@ -64,12 +65,54 @@ namespace journal
         value = new_value;
     }
 
+    bool Grade::is_valid_date(const std::string &date_str)
+    {
+        if (date_str.size() != 10 || date_str[4] != '-' || date_str[7] != '-')
+        {
+            return false;
+        }
+
+        for (size_t i = 0; i < date_str.size(); ++i)
+        {
+            if (i == 4 || i == 7)
+            {
+                continue;
+            }
+            if (!std::isdigit(static_cast<unsigned char>(date_str[i])))
+            {
+                return false;
+            }
+        }
+
+        int year = std::stoi(date_str.substr(0, 4));
+        int month = std::stoi(date_str.substr(5, 2));
+        int day = std::stoi(date_str.substr(8, 2));
+
+        if (year < 2000 || year > 2100 || month < 1 || month > 12 || day < 1)
+        {
+            return false;
+        }
+
+        int days_in_month[] = {0, 31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31};
+        bool is_leap = (year % 4 == 0 && year % 100 != 0) || (year % 400 == 0);
+        if (is_leap)
+        {
+            days_in_month[2] = 29;
+        }
+
+        return day <= days_in_month[month];
+    }
+
     std::string Grade::get_date() const
     {
         return date;
     }
     void Grade::set_date(const std::string &new_date)
     {
+        if (!is_valid_date(new_date))
+        {
+            throw std::invalid_argument("Invalid date. Expected format: YYYY-MM-DD");
+        }
         date = new_date;
     }
 
