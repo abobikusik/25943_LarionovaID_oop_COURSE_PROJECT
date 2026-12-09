@@ -43,7 +43,7 @@ namespace journal
         std::vector<Grade> get_grades_by_student(int student_id) const;
         std::vector<Grade> get_grades_by_student_and_subject(int student_id, int subject_id) const;
 
-        // Grade ana
+        // Grade analytics
         double get_student_avg_grade(int student_id) const;
         double get_student_subject_avg_grade(int student_id, int subject_id) const;
         double get_group_avg_grade(const std::string &group) const;

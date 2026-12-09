@@ -1,0 +1,198 @@
+#include "JournalManager.h"
+
+#include <algorithm>
+
+namespace journal
+{
+    // Students control
+    const Student &JournalManager::add_student(const std::string &name, const std::string group)
+    {
+        students.emplace_back(next_student_id, name, group);
+        next_student_id++;
+        return students.back();
+    }
+    bool JournalManager::delete_student(int student_id)
+    {
+        std::vector<Student>::iterator it = std::find_if(
+            students.begin(), students.end(),
+            [student_id](const Student &s)
+            {
+                return s.get_id() == student_id;
+            });
+
+        if (it == students.end())
+        {
+            return false;
+        }
+
+        students.erase(it);
+
+        // Cascade
+        grades.erase(
+            std::remove_if(
+                grades.begin(), grades.end(),
+                [student_id](const Grade &g)
+                {
+                    return g.get_student_id() == student_id;
+                }),
+            grades.end());
+
+        return true;
+    }
+    const Student *JournalManager::find_student(int student_id) const
+    {
+        for (const Student &student : students)
+        {
+            if (student.get_id() == student_id)
+            {
+                return &student;
+            }
+        }
+        return nullptr;
+    }
+    const std::vector<Student> &JournalManager::get_all_students() const
+    {
+        return students;
+    }
+
+    // Subjects control
+    const Subject &JournalManager::add_subject(const std::string &name, int hours)
+    {
+        subjects.emplace_back(next_subject_id, name, hours);
+        next_subject_id++;
+        return subjects.back();
+    }
+    bool JournalManager::delete_subject(int subject_id)
+    {
+        std::vector<Subject>::iterator it = std::find_if(
+            subjects.begin(), subjects.end(),
+            [subject_id](const Subject &s)
+            {
+                return s.get_id() == subject_id;
+            });
+
+        if (it == subjects.end())
+        {
+            return false;
+        }
+
+        subjects.erase(it);
+
+        grades.erase(
+            std::remove_if(
+                grades.begin(), grades.end(),
+                [subject_id](const Grade &g)
+                {
+                    return g.get_subject_id() == subject_id;
+                }),
+            grades.end());
+
+        return true;
+    }
+    const Subject *JournalManager::find_subject(int subject_id) const
+    {
+        for (const Subject &subject : subjects)
+        {
+            if (subject.get_id() == subject_id)
+            {
+                return &subject;
+            }
+        }
+        return nullptr;
+    }
+    const std::vector<Subject> &JournalManager::get_all_subjects() const
+    {
+        return subjects;
+    }
+
+    // Grades control
+    const Grade &JournalManager::add_grade(int student_id, int subject_id, double value, const std::string &date)
+    {
+        grades.emplace_back(next_grade_id, student_id, subject_id, value, date);
+        next_grade_id++;
+        return grades.back();
+    }
+    bool JournalManager::delete_grade(int grade_id)
+    {
+        std::vector<Grade>::iterator it = std::find_if(
+            grades.begin(), grades.end(),
+            [grade_id](const Grade &g)
+            {
+                return g.get_id() == grade_id;
+            });
+
+        if (it == grades.end())
+        {
+            return false;
+        }
+
+        grades.erase(it);
+        return true;
+    }
+    const std::vector<Grade> &JournalManager::get_all_grades() const
+    {
+        return grades;
+    }
+    std::vector<Grade> JournalManager::get_grades_by_student(int student_id) const
+    {
+        std::vector<Grade> result;
+
+        for (const Grade &grade : grades)
+        {
+            if (grade.get_student_id() == student_id)
+            {
+                result.push_back(grade);
+            }
+        }
+        return result;
+    }
+    std::vector<Grade> JournalManager::get_grades_by_student_and_subject(int student_id, int subject_id) const
+    {
+        std::vector<Grade> result;
+
+        for (const Grade &grade : grades)
+        {
+            if (grade.get_student_id() == student_id && grade.get_subject_id() == subject_id)
+            {
+                result.push_back(grade);
+            }
+        }
+        return result;
+    }
+
+    // Grades analytics
+    double JournalManager::get_student_avg_grade(int student_id) const
+    {
+        double total_sum = 0.0;
+        int count = 0;
+
+        for (const Grade &grade : grades)
+        {
+            if (grade.get_student_id() == student_id)
+            {
+                total_sum += grade.get_value();
+                count++;
+            }
+        }
+
+        return (count > 0) ? (total_sum / count) : 0.0;
+    }
+    double JournalManager::get_student_subject_avg_grade(int student_id, int subject_id) const
+    {
+        double total_sum = 0.0;
+        int count = 0;
+
+        for (const Grade &grade : grades)
+        {
+            if (grade.get_student_id() == student_id && grade.get_subject_id() == subject_id)
+            {
+                total_sum += grade.get_value();
+                count++;
+            }
+        }
+
+        return (count > 0) ? (total_sum / count) : 0.0;
+    }
+    double JournalManager::get_group_avg_grade(const std::string &group) const;
+    std::vector<std::pair<Student, double>> JournalManager::get_students_ranking() const;
+}
