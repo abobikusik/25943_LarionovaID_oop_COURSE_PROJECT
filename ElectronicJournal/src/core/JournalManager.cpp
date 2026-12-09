@@ -193,6 +193,44 @@ namespace journal
 
         return (count > 0) ? (total_sum / count) : 0.0;
     }
-    double JournalManager::get_group_avg_grade(const std::string &group) const;
-    std::vector<std::pair<Student, double>> JournalManager::get_students_ranking() const;
+    double JournalManager::get_group_avg_grade(const std::string &group) const
+    {
+        double total_sum = 0.0;
+        int count = 0;
+
+        for (const Student& student : students)
+        {
+            if (student.get_group() == group)
+            {
+                for (const Grade& grade : grades)
+                {
+                    if (grade.get_student_id() == student.get_id())
+                    {
+                        total_sum += grade.get_value();
+                        count++;
+                    }
+                }
+            }
+        }
+        return (count > 0) ? (total_sum / count) : 0.0;
+    }
+    std::vector<std::pair<Student, double>> JournalManager::get_students_ranking() const
+    {
+        std::vector<std::pair<Student, double>> ranking;
+        ranking.reserve(students.size());
+
+        for (const Student& student : students)
+        {
+            ranking.emplace_back(student, get_student_avg_grade(student.get_id()));
+        }
+
+        std::sort(
+            ranking.begin(), ranking.end(), 
+            [](const std::pair<Student, double>& a, const std::pair<Student, double>& b)
+            {
+                return a.second > b.second;
+            });
+            
+        return ranking;
+    }
 }
