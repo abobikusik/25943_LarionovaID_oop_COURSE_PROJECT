@@ -242,4 +242,33 @@ namespace journal
 
         return ranking;
     }
+
+    // Storage helpers
+    int JournalManager::get_next_student_id() const
+    {
+        return next_student_id;
+    }
+    int JournalManager::get_next_subject_id() const
+    {
+        return next_subject_id;
+    }
+    int JournalManager::get_next_grade_id() const
+    {
+        return next_grade_id;
+    }
+    void JournalManager::load_data(
+        const std::vector<Student> &new_students,
+        const std::vector<Subject> &new_subjects,
+        const std::vector<Grade> &new_grades,
+        int new_next_student_id,
+        int new_next_subject_id,
+        int new_next_grade_id)
+    {
+        students = new_students;
+        subjects = new_subjects;
+        grades = new_grades;
+        next_student_id = new_next_student_id;
+        next_subject_id = new_next_subject_id;
+        next_grade_id = new_next_grade_id;
+    }
 }

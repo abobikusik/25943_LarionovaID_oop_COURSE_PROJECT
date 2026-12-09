@@ -48,5 +48,18 @@ namespace journal
         double get_student_subject_avg_grade(int student_id, int subject_id) const;
         double get_group_avg_grade(const std::string &group) const;
         std::vector<std::pair<Student, double>> get_students_ranking() const;
+
+        // Storage helpers
+        int get_next_student_id() const;
+        int get_next_subject_id() const;
+        int get_next_grade_id() const;
+
+        void load_data(
+            const std::vector<Student> &new_students,
+            const std::vector<Subject> &new_subjects,
+            const std::vector<Grade> &new_grades,
+            int new_next_student_id,
+            int new_next_subject_id,
+            int new_next_grade_id);
     };
 }
