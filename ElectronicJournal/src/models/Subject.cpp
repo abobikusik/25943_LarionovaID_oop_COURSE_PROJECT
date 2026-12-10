@@ -1,9 +1,11 @@
 #include "Subject.h"
+#include "Validation.h"
 
 namespace journal
 {
     Subject::Subject(int new_id, const std::string &new_name, int new_hours) : Entity(new_id, new_name), hours(new_hours)
     {
+        validation::validate_hours(hours);
     }
 
     int Subject::get_hours() const
@@ -13,11 +15,7 @@ namespace journal
 
     void Subject::set_hours(int new_hours)
     {
-        if (new_hours < 0)
-        {
-            throw std::invalid_argument("Hours must be positive");
-        }
-
+        validation::validate_hours(new_hours);
         hours = new_hours;
     }
 }

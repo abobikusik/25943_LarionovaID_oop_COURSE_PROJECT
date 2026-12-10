@@ -26,14 +26,6 @@ namespace journal
         double value;     ///< Grade value
         std::string date; ///< Date of the grade (YYYY-MM-DD)
 
-        /**
-         * @brief Check if a date is valid
-         * @param date_str Date to check
-         * @return true If the date is valid
-         * @return false Otherwise
-         */
-        static bool is_valid_date(const std::string &date_str);
-
     public:
         /**
          * @brief Construct a new Grade object
@@ -44,7 +36,7 @@ namespace journal
          * @param date Date of the grade
          * @throws std::invalid_argument If the parameters are not valid
          */
-        Grade(int id = 1, int student_id = 0, int subject_id = 0, double value = 0, const std::string &date = "unknown");
+        Grade(int id = 1, int student_id = 0, int subject_id = 0, double value = 0.0, const std::string &date = "2005-05-10");
 
         /**
          * @brief Default destructor

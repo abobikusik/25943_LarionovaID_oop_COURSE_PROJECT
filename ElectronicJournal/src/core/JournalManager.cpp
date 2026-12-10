@@ -242,6 +242,21 @@ namespace journal
 
         return ranking;
     }
+    double JournalManager::get_overall_avg_grade() const
+    {
+        if (grades.empty())
+        {
+            return 0.0;
+        }
+
+        double sum = 0.0;
+        for (const Grade &grade : grades)
+        {
+            sum += grade.get_value();
+        }
+
+        return sum / static_cast<double>(grades.size());
+    }
 
     // Storage helpers
     int JournalManager::get_next_student_id() const

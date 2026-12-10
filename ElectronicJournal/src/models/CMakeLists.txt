@@ -3,6 +3,7 @@ add_library(journal_models STATIC
     Student.cpp
     Subject.cpp
     Grade.cpp
+    Validation.cpp
 )
 
 target_include_directories(journal_models PUBLIC

@@ -160,10 +160,15 @@ namespace journal
         double get_group_avg_grade(const std::string &group) const;
         /**
          * @brief Build a ranking list of students sorted by their average grade
-         *
          * @return std::vector<std::pair<Student, double>> Vector of all pairs (Student, avg Grade)
          */
         std::vector<std::pair<Student, double>> get_students_ranking() const;
+        /**
+         * @brief Get the overall average grade of all grades in the journal
+         * @return double Average grade value
+         * @return double 0.0 if there are no grades in the journal
+         */
+        double get_overall_avg_grade() const;
 
         // STORAGE HELPERS
         /**
