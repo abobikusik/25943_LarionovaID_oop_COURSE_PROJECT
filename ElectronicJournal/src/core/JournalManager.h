@@ -66,6 +66,16 @@ namespace journal
          */
         const Student *find_student(int student_id) const;
         /**
+         * @brief Update existing student by Id
+         * @param student_id Id of the student
+         * @param new_name New name of the student
+         * @param new_group New group of the student
+         * @return true If the student was found and updated
+         * @return false Otherwise
+         * @throws std::invalid_argument If the parameters are not valid
+         */
+        bool update_student(int student_id, const std::string &new_name, const std::string &new_group);
+        /**
          * @brief Get the all students in the journal
          * @return const std::vector<Student>& Constant reference to the vector of students
          */
@@ -93,6 +103,16 @@ namespace journal
          * @return const Subject* Pointer to the Subject object
          */
         const Subject *find_subject(int subject_id) const;
+        /**
+         * @brief Update existing subject by Id
+         * @param subject_id Id of the subject
+         * @param new_name New name of the subject
+         * @param new_hours New hours of the subject
+         * @return true If the subject was found and updated
+         * @return false Otherwise
+         * @throws std::invalid_argument If the parameters are not valid
+         */
+        bool update_subject(int subject_id, const std::string &new_name, int new_hours);
         /**
          * @brief Get the all subjects in the journal
          * @return const std::vector<Subject>& Constant reference to the vector of subjects

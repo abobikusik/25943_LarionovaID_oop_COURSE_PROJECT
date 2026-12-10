@@ -50,6 +50,20 @@ namespace journal
         }
         return nullptr;
     }
+    bool JournalManager::update_student(int student_id, const std::string &new_name, const std::string &new_group)
+    {
+        for (Student &student : students)
+        {
+            if (student.get_id() == student_id)
+            {
+                Student temp(student_id, new_name, new_group);
+                student.set_name(temp.get_name());
+                student.set_group(temp.get_group());
+                return true;
+            }
+        }
+        return false;
+    }
     const std::vector<Student> &JournalManager::get_all_students() const
     {
         return students;
@@ -99,6 +113,20 @@ namespace journal
             }
         }
         return nullptr;
+    }
+    bool JournalManager::update_subject(int subject_id, const std::string &new_name, int new_hours)
+    {
+        for (Subject &subject : subjects)
+        {
+            if (subject.get_id() == subject_id)
+            {
+                Subject temp(subject_id, new_name, new_hours);
+                subject.set_name(temp.get_name());
+                subject.set_hours(temp.get_hours());
+                return true;
+            }
+        }
+        return false;
     }
     const std::vector<Subject> &JournalManager::get_all_subjects() const
     {
