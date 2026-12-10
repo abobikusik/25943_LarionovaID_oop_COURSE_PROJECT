@@ -42,36 +42,155 @@ namespace journal
          */
         ~JournalManager() = default;
 
-        // Students control
+        // STUDENTS CONTROL
+        /**
+         * @brief Add a new student to the journal
+         * @param name Name of the student
+         * @param group Studying group of the student
+         * @return const Student& Constant reference to the created Student object
+         * @throws std::invalid_argument If the parameters are not valid
+         */
         const Student &add_student(const std::string &name, const std::string group);
+        /**
+         * @brief Delete a student and all grades by student Id
+         * @param student_id Id of the student to delete
+         * @return true If the student was found and deleted
+         * @return false Otherwise
+         */
         bool delete_student(int student_id);
+        /**
+         * @brief Find a student by Id
+         * @param student_id Id of the student to find
+         * @return const Student* Pointer to the Student object
+         * @return nullptr if the student is not found
+         */
         const Student *find_student(int student_id) const;
+        /**
+         * @brief Get the all students in the journal
+         * @return const std::vector<Student>& Constant reference to the vector of students
+         */
         const std::vector<Student> &get_all_students() const;
 
-        // Subjects control
+        // SUBJECTS CONTROL
+        /**
+         * @brief Add a new subject to the journal
+         * @param name Name of the subject
+         * @param hours Amount of studying hours
+         * @return const Subject& Constant reference to the created Subject object
+         * @throws std::invalid_argument If the parameters are not valid
+         */
         const Subject &add_subject(const std::string &name, int hours);
+        /**
+         * @brief Delete a subject and all grades by subject Id
+         * @param subject_id Id of the subject to delete
+         * @return true If the subject was found and deleted
+         * @return false Otherwise
+         */
         bool delete_subject(int subject_id);
+        /**
+         * @brief Find a subject by Id
+         * @param subject_id Id of the subject to find
+         * @return const Subject* Pointer to the Subject object
+         */
         const Subject *find_subject(int subject_id) const;
+        /**
+         * @brief Get the all subjects in the journal
+         * @return const std::vector<Subject>& Constant reference to the vector of subjects
+         */
         const std::vector<Subject> &get_all_subjects() const;
 
-        // Grades control
+        // GRADES CONTROL
+        /**
+         * @brief Add a new grade for a student in a subject
+         * @param student_id Id of the student
+         * @param subject_id Id of the subject
+         * @param value Grade value
+         * @param date Date of the grade
+         * @return const Grade& Constant reference to the created Grade object
+         * @throws std::invalid_argument If the parameters are not valid
+         */
         const Grade &add_grade(int student_id, int subject_id, double value, const std::string &date);
+        /**
+         * @brief Delete a grade by grade Id
+         * @param grade_id Id of the grade to delete
+         * @return true If the grade was found and deleted
+         * @return false Otherwise
+         */
         bool delete_grade(int grade_id);
+        /**
+         * @brief Get the all grades in the journal
+         * @return const std::vector<Grade>& Constant reference to the vector of grades
+         */
         const std::vector<Grade> &get_all_grades() const;
+        /**
+         * @brief Get the grades by student Id
+         * @param student_id Id of the student
+         * @return std::vector<Grade> Vector of Grade objects for the student
+         */
         std::vector<Grade> get_grades_by_student(int student_id) const;
+        /**
+         * @brief Get the grades by student and subject Ids
+         * @param student_id Id of the student
+         * @param subject_id Id of the subject
+         * @return std::vector<Grade> Vector of matching Grade objects
+         */
         std::vector<Grade> get_grades_by_student_and_subject(int student_id, int subject_id) const;
 
-        // Grade analytics
+        // GRADE ANALYTICS
+        /**
+         * @brief Get the average grade of a student in all subjects
+         * @param student_id Id of the student
+         * @return double Average grade value
+         * @return double 0.0 if the student has no grades
+         */
         double get_student_avg_grade(int student_id) const;
+        /**
+         * @brief Get the average grade of a student in one subject
+         * @param student_id Id of the student
+         * @return double Average grade value
+         * @return double 0.0 if the student has no grades in this subject
+         */
         double get_student_subject_avg_grade(int student_id, int subject_id) const;
+        /**
+         * @brief Get the average grade of all students in one group
+         * @param group Studying group
+         * @return double Average grade of the group
+         * @return double 0.0 if there are no grades
+         */
         double get_group_avg_grade(const std::string &group) const;
+        /**
+         * @brief Build a ranking list of students sorted by their average grade
+         *
+         * @return std::vector<std::pair<Student, double>> Vector of all pairs (Student, avg Grade)
+         */
         std::vector<std::pair<Student, double>> get_students_ranking() const;
 
-        // Storage helpers
+        // STORAGE HELPERS
+        /**
+         * @brief Get the next student Id counter
+         * @return int Next student Id
+         */
         int get_next_student_id() const;
+        /**
+         * @brief Get the next subject Id counter
+         * @return int Next subject Id
+         */
         int get_next_subject_id() const;
+        /**
+         * @brief Get the next grade Id counter
+         * @return int Next grade Id
+         */
         int get_next_grade_id() const;
 
+        /**
+         * @brief Replaces all current joutnal data with loaded collections and Id counters
+         * @param new_students Loaded vector of students
+         * @param new_subjects Loaded vector of subjects
+         * @param new_grades Loaded vector of grades
+         * @param new_next_student_id Loaded next student Id counter
+         * @param new_next_subject_id Loaded next subject Id counter
+         * @param new_next_grade_id Loaded next grade Id counter
+         */
         void load_data(
             const std::vector<Student> &new_students,
             const std::vector<Subject> &new_subjects,
