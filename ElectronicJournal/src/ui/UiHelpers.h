@@ -9,7 +9,7 @@
 #include <QTableWidget>
 #include <QTableWidgetItem>
 
-namespace journal::ui_helpers
+namespace journal::ui::helpers
 {
     /**
      * @brief Applies unified modern styling and behavior settings to a QTableWidget

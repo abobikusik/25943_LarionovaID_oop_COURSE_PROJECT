@@ -29,7 +29,7 @@ int main(int argc, char *argv[])
     journal::JournalManager manager;
     journal::JsonStorage storage;
 
-    journal::MainWindow window(manager, storage, "journal_data.json");
+    journal::ui::MainWindow window(manager, storage, "journal_data.json");
     window.show();
 
     return app.exec();

@@ -13,7 +13,7 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 
-namespace journal
+namespace journal::ui
 {
     AnalyticsTab::AnalyticsTab(JournalManager &journal_manager, QWidget *parent)
         : QWidget(parent), manager(journal_manager)
@@ -70,7 +70,7 @@ namespace journal
 
         ranking_table = new QTableWidget(0, 4, this);
         ranking_table->setHorizontalHeaderLabels({"Место", "ФИО студента", "Группа", "Средний балл"});
-        ui_helpers::configure_modern_table(ranking_table);
+        helpers::configure_modern_table(ranking_table);
         ranking_table->horizontalHeader()->setSectionResizeMode(0, QHeaderView::ResizeToContents);
 
         layout->addWidget(group_card);
@@ -162,7 +162,7 @@ namespace journal
             ranking_table->setItem(row, 0, rank_item);
             ranking_table->setItem(row, 1, new QTableWidgetItem(QString::fromStdString(student.get_name())));
             ranking_table->setItem(row, 2, new QTableWidgetItem(QString::fromStdString(student.get_group())));
-            ranking_table->setItem(row, 3, ui_helpers::create_grade_badge_item(ranking[i].second));
+            ranking_table->setItem(row, 3, helpers::create_grade_badge_item(ranking[i].second));
         }
     }
 

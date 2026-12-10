@@ -11,7 +11,7 @@
 
 #include "core/JournalManager.h"
 
-namespace journal
+namespace journal::ui
 {
     class GroupSheetTab : public QWidget
     {

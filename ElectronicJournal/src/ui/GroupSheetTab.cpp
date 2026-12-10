@@ -10,7 +10,7 @@
 #include <QLabel>
 #include <QVBoxLayout>
 
-namespace journal
+namespace journal::ui
 {
     GroupSheetTab::GroupSheetTab(JournalManager &journal_manager, QWidget *parent)
         : QWidget(parent), manager(journal_manager)
@@ -43,7 +43,7 @@ namespace journal
                                           "ФИО студента",
                                           "Общий средний балл",
                                           "Средний балл по предмету"});
-        ui_helpers::configure_modern_table(table);
+        helpers::configure_modern_table(table);
         table->horizontalHeader()->setSectionResizeMode(0, QHeaderView::ResizeToContents);
 
         layout->addWidget(card);
@@ -135,12 +135,12 @@ namespace journal
 
             table->setItem(row, 0, id_item);
             table->setItem(row, 1, new QTableWidgetItem(QString::fromStdString(group_students[i].get_name())));
-            table->setItem(row, 2, ui_helpers::create_grade_badge_item(overall_avg));
+            table->setItem(row, 2, helpers::create_grade_badge_item(overall_avg));
 
             if (has_subject)
             {
                 double subj_avg = manager.get_student_subject_avg_grade(id, selected_subject_id);
-                table->setItem(row, 3, ui_helpers::create_grade_badge_item(subj_avg));
+                table->setItem(row, 3, helpers::create_grade_badge_item(subj_avg));
             }
             else
             {

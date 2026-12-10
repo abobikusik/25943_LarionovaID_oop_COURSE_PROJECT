@@ -15,7 +15,7 @@
 
 #include "core/JournalManager.h"
 
-namespace journal
+namespace journal::ui
 {
     class GradesTab : public QWidget
     {

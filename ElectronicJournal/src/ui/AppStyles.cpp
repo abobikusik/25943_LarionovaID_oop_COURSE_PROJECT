@@ -1,6 +1,6 @@
 #include "AppStyles.h"
 
-namespace journal::ui_styles
+namespace journal::ui::styles
 {
     QString get_main_stylesheet()
     {

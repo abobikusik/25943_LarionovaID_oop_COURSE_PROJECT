@@ -13,7 +13,7 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 
-namespace journal
+namespace journal::ui
 {
     StudentsTab::StudentsTab(JournalManager &journal_manager, QWidget *parent)
         : QWidget(parent), manager(journal_manager)
@@ -60,7 +60,7 @@ namespace journal
 
         table = new QTableWidget(0, 4, this);
         table->setHorizontalHeaderLabels({"ID", "ФИО студента", "Группа", "Средний балл"});
-        ui_helpers::configure_modern_table(table);
+        helpers::configure_modern_table(table);
         table->horizontalHeader()->setSectionResizeMode(0, QHeaderView::ResizeToContents);
 
         layout->addWidget(card);
@@ -74,7 +74,7 @@ namespace journal
                 { on_edit(); });
         connect(name_input, &QLineEdit::returnPressed, this, &StudentsTab::on_add);
         connect(search_input, &QLineEdit::textChanged, this, [this](const QString &text)
-                { ui_helpers::filter_table(table, text); });
+                { helpers::filter_table(table, text); });
     }
 
     void StudentsTab::refresh()
@@ -99,7 +99,7 @@ namespace journal
             table->setItem(row, 0, id_item);
             table->setItem(row, 1, new QTableWidgetItem(QString::fromStdString(students[i].get_name())));
             table->setItem(row, 2, new QTableWidgetItem(group_qstr));
-            table->setItem(row, 3, ui_helpers::create_grade_badge_item(avg));
+            table->setItem(row, 3, helpers::create_grade_badge_item(avg));
         }
 
         group_input->blockSignals(true);
@@ -111,7 +111,7 @@ namespace journal
         group_input->setCurrentText(prev_group);
         group_input->blockSignals(false);
 
-        ui_helpers::filter_table(table, search_input->text());
+        helpers::filter_table(table, search_input->text());
     }
 
     void StudentsTab::on_add()

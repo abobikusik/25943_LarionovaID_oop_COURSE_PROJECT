@@ -12,7 +12,7 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 
-namespace journal
+namespace journal::ui
 {
     SubjectsTab::SubjectsTab(JournalManager &journal_manager, QWidget *parent)
         : QWidget(parent), manager(journal_manager)
@@ -59,7 +59,7 @@ namespace journal
 
         table = new QTableWidget(0, 3, this);
         table->setHorizontalHeaderLabels({"ID", "Дисциплина", "Объём часов"});
-        ui_helpers::configure_modern_table(table);
+        helpers::configure_modern_table(table);
         table->horizontalHeader()->setSectionResizeMode(0, QHeaderView::ResizeToContents);
 
         layout->addWidget(card);
@@ -73,7 +73,7 @@ namespace journal
                 { on_edit(); });
         connect(name_input, &QLineEdit::returnPressed, this, &SubjectsTab::on_add);
         connect(search_input, &QLineEdit::textChanged, this, [this](const QString &text)
-                { ui_helpers::filter_table(table, text); });
+                { helpers::filter_table(table, text); });
     }
 
     void SubjectsTab::refresh()
@@ -97,7 +97,7 @@ namespace journal
             table->setItem(row, 2, hours_item);
         }
 
-        ui_helpers::filter_table(table, search_input->text());
+        helpers::filter_table(table, search_input->text());
     }
 
     void SubjectsTab::on_add()

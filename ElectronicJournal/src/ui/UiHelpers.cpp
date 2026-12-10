@@ -5,7 +5,7 @@
 #include <QFont>
 #include <QHeaderView>
 
-namespace journal::ui_helpers
+namespace journal::ui::helpers
 {
     void configure_modern_table(QTableWidget *table)
     {

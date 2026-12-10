@@ -13,7 +13,7 @@
 
 #include "core/JournalManager.h"
 
-namespace journal
+namespace journal::ui
 {
     class StudentsTab : public QWidget
     {

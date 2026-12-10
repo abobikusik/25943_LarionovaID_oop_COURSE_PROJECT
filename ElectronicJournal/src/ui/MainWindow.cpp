@@ -15,7 +15,7 @@
 #include <QVBoxLayout>
 #include <QWidget>
 
-namespace journal
+namespace journal::ui
 {
     namespace
     {
@@ -57,7 +57,7 @@ namespace journal
           default_file_path(file_path)
     {
         setup_ui();
-        setStyleSheet(ui_styles::get_main_stylesheet());
+        setStyleSheet(styles::get_main_stylesheet());
 
         if (std::filesystem::exists(default_file_path))
         {

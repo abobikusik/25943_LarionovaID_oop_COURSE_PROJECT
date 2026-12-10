@@ -12,7 +12,7 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 
-namespace journal
+namespace journal::ui
 {
     GradesTab::GradesTab(JournalManager &journal_manager, QWidget *parent)
         : QWidget(parent), manager(journal_manager)
@@ -68,7 +68,7 @@ namespace journal
 
         table = new QTableWidget(0, 6, this);
         table->setHorizontalHeaderLabels({"ID", "Студент", "Группа", "Дисциплина", "Оценка", "Дата"});
-        ui_helpers::configure_modern_table(table);
+        helpers::configure_modern_table(table);
         table->horizontalHeader()->setSectionResizeMode(0, QHeaderView::ResizeToContents);
 
         layout->addWidget(card);
@@ -78,7 +78,7 @@ namespace journal
         connect(add_btn, &QPushButton::clicked, this, &GradesTab::on_add);
         connect(del_btn, &QPushButton::clicked, this, &GradesTab::on_delete);
         connect(search_input, &QLineEdit::textChanged, this, [this](const QString &text)
-                { ui_helpers::filter_table(table, text); });
+                { helpers::filter_table(table, text); });
     }
 
     void GradesTab::refresh()
@@ -150,11 +150,11 @@ namespace journal
             table->setItem(row, 1, new QTableWidgetItem(student_name));
             table->setItem(row, 2, new QTableWidgetItem(student_group));
             table->setItem(row, 3, new QTableWidgetItem(subject_name));
-            table->setItem(row, 4, ui_helpers::create_grade_badge_item(grades[i].get_value()));
+            table->setItem(row, 4, helpers::create_grade_badge_item(grades[i].get_value()));
             table->setItem(row, 5, date_item);
         }
 
-        ui_helpers::filter_table(table, search_input->text());
+        helpers::filter_table(table, search_input->text());
     }
 
     void GradesTab::on_add()

@@ -7,7 +7,7 @@
 
 #include <QString>
 
-namespace journal::ui_styles
+namespace journal::ui::styles
 {
     /**
      * @brief Returns the main light-theme QSS stylesheet for the application

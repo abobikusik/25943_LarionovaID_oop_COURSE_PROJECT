@@ -19,7 +19,7 @@
 #include "core/JournalManager.h"
 #include "storage/JsonStorage.h"
 
-namespace journal
+namespace journal::ui
 {
     /**
      * @class MainWindow
