@@ -1,0 +1,258 @@
+\doxysection{journal\+::Grade Class Reference}
+\hypertarget{classjournal_1_1Grade}{}\label{classjournal_1_1Grade}\index{journal::Grade@{journal::Grade}}
+
+
+Represents a student\textquotesingle{}s grade for a subject.  
+
+
+
+
+{\ttfamily \#include $<$Grade.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classjournal_1_1Grade_ad15ece0aedb15ce319f6484d90d6a5fa}{Grade}} (int id=1, int student\+\_\+id=1, int subject\+\_\+id=1, double value=0.\+0, const std\+::string \&date="{}2005-\/05-\/10"{})
+\begin{DoxyCompactList}\small\item\em Construct a new \doxylink{classjournal_1_1Grade}{Grade} object. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classjournal_1_1Grade_ae02c53d22a0ee2c2e981012fc51837e9}{\texorpdfstring{$\sim$}{\string~}\+Grade}} ()=default
+\begin{DoxyCompactList}\small\item\em Default destructor. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classjournal_1_1Grade_a66ce292d2f597cac5b15dd1a590b3149}{get\+\_\+id}} () const
+\begin{DoxyCompactList}\small\item\em Get the Id of the grade. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1Grade_af59070151b6249c88d137c0b231b19bc}{set\+\_\+id}} (int new\+\_\+id)
+\begin{DoxyCompactList}\small\item\em Set a new Id for the grade. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classjournal_1_1Grade_aac6bb53b3991c354ce24b092b4c64745}{get\+\_\+student\+\_\+id}} () const
+\begin{DoxyCompactList}\small\item\em Get the student Id. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1Grade_ac91a06e8a13cdb414dd65c0cf5d8a6ce}{set\+\_\+student\+\_\+id}} (int new\+\_\+student\+\_\+id)
+\begin{DoxyCompactList}\small\item\em Set a new student Id. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classjournal_1_1Grade_ad57b4d5a710a9aa6447d4a531d73bb03}{get\+\_\+subject\+\_\+id}} () const
+\begin{DoxyCompactList}\small\item\em Get the subject Id. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1Grade_a4d345e677b5d0f46b3292704ddd4056b}{set\+\_\+subject\+\_\+id}} (int new\+\_\+subject\+\_\+id)
+\begin{DoxyCompactList}\small\item\em Set a new subject Id. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classjournal_1_1Grade_a9e4b780caf2ab27d136ffc9cde3cd5a9}{get\+\_\+value}} () const
+\begin{DoxyCompactList}\small\item\em Get the value of the grade. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1Grade_a3e6c8cf0f3bcd62e217e8b6950ce9397}{set\+\_\+value}} (double new\+\_\+value)
+\begin{DoxyCompactList}\small\item\em Set a new grade value. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classjournal_1_1Grade_a3696334a6e8a1ccb12c6be5dc45a537a}{get\+\_\+date}} () const
+\begin{DoxyCompactList}\small\item\em Get the date of the grade. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1Grade_a5cc9fd392eb7e7b0eb9d0f6f73e4ef52}{set\+\_\+date}} (const std\+::string \&new\+\_\+date)
+\begin{DoxyCompactList}\small\item\em Set a new date of the grade. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a student\textquotesingle{}s grade for a subject. 
+
+Stores the grade value with date and Ids for the student and subject 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classjournal_1_1Grade_ad15ece0aedb15ce319f6484d90d6a5fa}\label{classjournal_1_1Grade_ad15ece0aedb15ce319f6484d90d6a5fa} 
+\index{journal::Grade@{journal::Grade}!Grade@{Grade}}
+\index{Grade@{Grade}!journal::Grade@{journal::Grade}}
+\doxysubsubsection{\texorpdfstring{Grade()}{Grade()}}
+{\footnotesize\ttfamily journal\+::\+Grade\+::\+Grade (\begin{DoxyParamCaption}\item[{int}]{id = {\ttfamily 1},  }\item[{int}]{student\+\_\+id = {\ttfamily 1},  }\item[{int}]{subject\+\_\+id = {\ttfamily 1},  }\item[{double}]{value = {\ttfamily 0.0},  }\item[{const std\+::string \&}]{date = {\ttfamily "{}2005-\/05-\/10"{}} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Construct a new \doxylink{classjournal_1_1Grade}{Grade} object. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & Unique Id of the grade (must be graeter than 0) \\
+\hline
+{\em student\+\_\+id} & Id of the student (must be graeter than 0) \\
+\hline
+{\em subject\+\_\+id} & Id if the subject (must be graeter than 0) \\
+\hline
+{\em value} & \doxylink{classjournal_1_1Grade}{Grade} value \\
+\hline
+{\em date} & Date of the grade \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If the parameters are not valid \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classjournal_1_1Grade_ae02c53d22a0ee2c2e981012fc51837e9}\label{classjournal_1_1Grade_ae02c53d22a0ee2c2e981012fc51837e9} 
+\index{journal::Grade@{journal::Grade}!````~Grade@{\texorpdfstring{$\sim$}{\string~}Grade}}
+\index{````~Grade@{\texorpdfstring{$\sim$}{\string~}Grade}!journal::Grade@{journal::Grade}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Grade()}{\string~Grade()}}
+{\footnotesize\ttfamily journal\+::\+Grade\+::\texorpdfstring{$\sim$}{\string~}\+Grade (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [default]}}
+
+
+
+Default destructor. 
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classjournal_1_1Grade_a3696334a6e8a1ccb12c6be5dc45a537a}\label{classjournal_1_1Grade_a3696334a6e8a1ccb12c6be5dc45a537a} 
+\index{journal::Grade@{journal::Grade}!get\_date@{get\_date}}
+\index{get\_date@{get\_date}!journal::Grade@{journal::Grade}}
+\doxysubsubsection{\texorpdfstring{get\_date()}{get\_date()}}
+{\footnotesize\ttfamily std\+::string journal\+::\+Grade\+::get\+\_\+date (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the date of the grade. 
+
+\begin{DoxyReturn}{Returns}
+std\+::string Date of the grade 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1Grade_a66ce292d2f597cac5b15dd1a590b3149}\label{classjournal_1_1Grade_a66ce292d2f597cac5b15dd1a590b3149} 
+\index{journal::Grade@{journal::Grade}!get\_id@{get\_id}}
+\index{get\_id@{get\_id}!journal::Grade@{journal::Grade}}
+\doxysubsubsection{\texorpdfstring{get\_id()}{get\_id()}}
+{\footnotesize\ttfamily int journal\+::\+Grade\+::get\+\_\+id (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the Id of the grade. 
+
+\begin{DoxyReturn}{Returns}
+int \doxylink{classjournal_1_1Grade}{Grade} Id 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1Grade_aac6bb53b3991c354ce24b092b4c64745}\label{classjournal_1_1Grade_aac6bb53b3991c354ce24b092b4c64745} 
+\index{journal::Grade@{journal::Grade}!get\_student\_id@{get\_student\_id}}
+\index{get\_student\_id@{get\_student\_id}!journal::Grade@{journal::Grade}}
+\doxysubsubsection{\texorpdfstring{get\_student\_id()}{get\_student\_id()}}
+{\footnotesize\ttfamily int journal\+::\+Grade\+::get\+\_\+student\+\_\+id (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the student Id. 
+
+\begin{DoxyReturn}{Returns}
+int \doxylink{classjournal_1_1Student}{Student} Id 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1Grade_ad57b4d5a710a9aa6447d4a531d73bb03}\label{classjournal_1_1Grade_ad57b4d5a710a9aa6447d4a531d73bb03} 
+\index{journal::Grade@{journal::Grade}!get\_subject\_id@{get\_subject\_id}}
+\index{get\_subject\_id@{get\_subject\_id}!journal::Grade@{journal::Grade}}
+\doxysubsubsection{\texorpdfstring{get\_subject\_id()}{get\_subject\_id()}}
+{\footnotesize\ttfamily int journal\+::\+Grade\+::get\+\_\+subject\+\_\+id (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the subject Id. 
+
+\begin{DoxyReturn}{Returns}
+int \doxylink{classjournal_1_1Subject}{Subject} Id 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1Grade_a9e4b780caf2ab27d136ffc9cde3cd5a9}\label{classjournal_1_1Grade_a9e4b780caf2ab27d136ffc9cde3cd5a9} 
+\index{journal::Grade@{journal::Grade}!get\_value@{get\_value}}
+\index{get\_value@{get\_value}!journal::Grade@{journal::Grade}}
+\doxysubsubsection{\texorpdfstring{get\_value()}{get\_value()}}
+{\footnotesize\ttfamily double journal\+::\+Grade\+::get\+\_\+value (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the value of the grade. 
+
+\begin{DoxyReturn}{Returns}
+double \doxylink{classjournal_1_1Grade}{Grade} value 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1Grade_a5cc9fd392eb7e7b0eb9d0f6f73e4ef52}\label{classjournal_1_1Grade_a5cc9fd392eb7e7b0eb9d0f6f73e4ef52} 
+\index{journal::Grade@{journal::Grade}!set\_date@{set\_date}}
+\index{set\_date@{set\_date}!journal::Grade@{journal::Grade}}
+\doxysubsubsection{\texorpdfstring{set\_date()}{set\_date()}}
+{\footnotesize\ttfamily void journal\+::\+Grade\+::set\+\_\+date (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{new\+\_\+date }\end{DoxyParamCaption})}
+
+
+
+Set a new date of the grade. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em new\+\_\+date} & New date \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If the new date Id is not valid \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classjournal_1_1Grade_af59070151b6249c88d137c0b231b19bc}\label{classjournal_1_1Grade_af59070151b6249c88d137c0b231b19bc} 
+\index{journal::Grade@{journal::Grade}!set\_id@{set\_id}}
+\index{set\_id@{set\_id}!journal::Grade@{journal::Grade}}
+\doxysubsubsection{\texorpdfstring{set\_id()}{set\_id()}}
+{\footnotesize\ttfamily void journal\+::\+Grade\+::set\+\_\+id (\begin{DoxyParamCaption}\item[{int}]{new\+\_\+id }\end{DoxyParamCaption})}
+
+
+
+Set a new Id for the grade. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em new\+\_\+id} & New grade Id (must be graeter than 0) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If the new Id is not valid \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classjournal_1_1Grade_ac91a06e8a13cdb414dd65c0cf5d8a6ce}\label{classjournal_1_1Grade_ac91a06e8a13cdb414dd65c0cf5d8a6ce} 
+\index{journal::Grade@{journal::Grade}!set\_student\_id@{set\_student\_id}}
+\index{set\_student\_id@{set\_student\_id}!journal::Grade@{journal::Grade}}
+\doxysubsubsection{\texorpdfstring{set\_student\_id()}{set\_student\_id()}}
+{\footnotesize\ttfamily void journal\+::\+Grade\+::set\+\_\+student\+\_\+id (\begin{DoxyParamCaption}\item[{int}]{new\+\_\+student\+\_\+id }\end{DoxyParamCaption})}
+
+
+
+Set a new student Id. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em new\+\_\+student\+\_\+id} & New student Id (must be graeter than 0) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If the new student Id is not valid \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classjournal_1_1Grade_a4d345e677b5d0f46b3292704ddd4056b}\label{classjournal_1_1Grade_a4d345e677b5d0f46b3292704ddd4056b} 
+\index{journal::Grade@{journal::Grade}!set\_subject\_id@{set\_subject\_id}}
+\index{set\_subject\_id@{set\_subject\_id}!journal::Grade@{journal::Grade}}
+\doxysubsubsection{\texorpdfstring{set\_subject\_id()}{set\_subject\_id()}}
+{\footnotesize\ttfamily void journal\+::\+Grade\+::set\+\_\+subject\+\_\+id (\begin{DoxyParamCaption}\item[{int}]{new\+\_\+subject\+\_\+id }\end{DoxyParamCaption})}
+
+
+
+Set a new subject Id. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em new\+\_\+subject\+\_\+id} & New subject Id (must be graeter than 0) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If the new subject Id is not valid \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classjournal_1_1Grade_a3e6c8cf0f3bcd62e217e8b6950ce9397}\label{classjournal_1_1Grade_a3e6c8cf0f3bcd62e217e8b6950ce9397} 
+\index{journal::Grade@{journal::Grade}!set\_value@{set\_value}}
+\index{set\_value@{set\_value}!journal::Grade@{journal::Grade}}
+\doxysubsubsection{\texorpdfstring{set\_value()}{set\_value()}}
+{\footnotesize\ttfamily void journal\+::\+Grade\+::set\+\_\+value (\begin{DoxyParamCaption}\item[{double}]{new\+\_\+value }\end{DoxyParamCaption})}
+
+
+
+Set a new grade value. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em new\+\_\+value} & New grade value \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If the new value Id is out of range from 0 to 5 \\
+\hline
+\end{DoxyExceptions}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/models/\mbox{\hyperlink{Grade_8h}{Grade.\+h}}\item 
+src/models/\mbox{\hyperlink{Grade_8cpp}{Grade.\+cpp}}\end{DoxyCompactItemize}

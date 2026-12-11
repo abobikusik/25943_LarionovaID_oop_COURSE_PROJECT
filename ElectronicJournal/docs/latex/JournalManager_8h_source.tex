@@ -1,0 +1,85 @@
+\doxysection{Journal\+Manager.\+h}
+\hypertarget{JournalManager_8h_source}{}\label{JournalManager_8h_source}\index{src/core/JournalManager.h@{src/core/JournalManager.h}}
+\mbox{\hyperlink{JournalManager_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{ActionLogger_8h}{ActionLogger.h}}"{}}}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#include\ <\mbox{\hyperlink{Grade_8h}{models/Grade.h}}>}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ <\mbox{\hyperlink{Student_8h}{models/Student.h}}>}}
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ <\mbox{\hyperlink{Subject_8h}{models/Subject.h}}>}}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00017\ \textcolor{keyword}{namespace\ }\mbox{\hyperlink{namespacejournal}{journal}}}
+\DoxyCodeLine{00018\ \{}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{classjournal_1_1JournalManager}{JournalManager}}}
+\DoxyCodeLine{00026\ \ \ \ \ \{}
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00028\ \ \ \ \ \ \ \ \ std::vector<Student>\ students;\ }
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ std::vector<Subject>\ subjects;\ }
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ std::vector<Grade>\ grades;\ \ \ \ \ }
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ next\_student\_id\ =\ 1;\ }
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ next\_subject\_id\ =\ 1;\ }
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ next\_grade\_id\ =\ 1;\ \ \ }
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classjournal_1_1ActionLogger}{ActionLogger}}\ logger;\ }
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classjournal_1_1JournalManager_abe2fe8a7bf4ffcc55724b11da1ccce3f}{JournalManager}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classjournal_1_1JournalManager_a71fd90a21a44d9c3224da337f8515b11}{\string~JournalManager}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ STUDENTS\ CONTROL}}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{classjournal_1_1Student}{Student}}\ \&\mbox{\hyperlink{classjournal_1_1JournalManager_a44733570167714e1176755c3abd0992f}{add\_student}}(\textcolor{keyword}{const}\ std::string\ \&name,\ \textcolor{keyword}{const}\ std::string\ \&group);}
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classjournal_1_1JournalManager_a5a186d4f9962c1a248c68aa8ca339f1a}{delete\_student}}(\textcolor{keywordtype}{int}\ student\_id);}
+\DoxyCodeLine{00071\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{classjournal_1_1Student}{Student}}\ *\mbox{\hyperlink{classjournal_1_1JournalManager_a2521458129ca003c7eec301220eb56e2}{find\_student}}(\textcolor{keywordtype}{int}\ student\_id)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classjournal_1_1JournalManager_a59f4d07d4c808386f1840fd2be933cab}{update\_student}}(\textcolor{keywordtype}{int}\ student\_id,\ \textcolor{keyword}{const}\ std::string\ \&new\_name,\ \textcolor{keyword}{const}\ std::string\ \&new\_group);}
+\DoxyCodeLine{00086\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::vector<Student>\ \&\mbox{\hyperlink{classjournal_1_1JournalManager_a813e484dab83874f23b420b202ed2a22}{get\_all\_students}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00087\ }
+\DoxyCodeLine{00088\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ SUBJECTS\ CONTROL}}
+\DoxyCodeLine{00096\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{classjournal_1_1Subject}{Subject}}\ \&\mbox{\hyperlink{classjournal_1_1JournalManager_a6ef74a61b5deff0d95b93576209df26f}{add\_subject}}(\textcolor{keyword}{const}\ std::string\ \&name,\ \textcolor{keywordtype}{int}\ hours);}
+\DoxyCodeLine{00103\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classjournal_1_1JournalManager_a0aae7b2cf358f6c7e6a643ae11a31b1d}{delete\_subject}}(\textcolor{keywordtype}{int}\ subject\_id);}
+\DoxyCodeLine{00109\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{classjournal_1_1Subject}{Subject}}\ *\mbox{\hyperlink{classjournal_1_1JournalManager_ad31eba4e82ced079112c8e7d0a4712cf}{find\_subject}}(\textcolor{keywordtype}{int}\ subject\_id)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00119\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classjournal_1_1JournalManager_a1a1b41bbdf01053963f3692ea76f4ca9}{update\_subject}}(\textcolor{keywordtype}{int}\ subject\_id,\ \textcolor{keyword}{const}\ std::string\ \&new\_name,\ \textcolor{keywordtype}{int}\ new\_hours);}
+\DoxyCodeLine{00124\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::vector<Subject>\ \&\mbox{\hyperlink{classjournal_1_1JournalManager_a65fb56408a6a3a305eb94d7b0ae38a5e}{get\_all\_subjects}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00125\ }
+\DoxyCodeLine{00126\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ GRADES\ CONTROL}}
+\DoxyCodeLine{00136\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{classjournal_1_1Grade}{Grade}}\ \&\mbox{\hyperlink{classjournal_1_1JournalManager_a17d3423f1b6ec9cf085a9f1bd7a64479}{add\_grade}}(\textcolor{keywordtype}{int}\ student\_id,\ \textcolor{keywordtype}{int}\ subject\_id,\ \textcolor{keywordtype}{double}\ value,\ \textcolor{keyword}{const}\ std::string\ \&date);}
+\DoxyCodeLine{00143\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classjournal_1_1JournalManager_a032e3675f34b5f09a2802fe8b9d269de}{delete\_grade}}(\textcolor{keywordtype}{int}\ grade\_id);}
+\DoxyCodeLine{00148\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::vector<Grade>\ \&\mbox{\hyperlink{classjournal_1_1JournalManager_a4dbd123f4a078480ff54cba7eb5afcd5}{get\_all\_grades}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00154\ \ \ \ \ \ \ \ \ std::vector<Grade>\ \mbox{\hyperlink{classjournal_1_1JournalManager_a923c8539b6d2982d6b6b22d5754453c0}{get\_grades\_by\_student}}(\textcolor{keywordtype}{int}\ student\_id)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00161\ \ \ \ \ \ \ \ \ std::vector<Grade>\ \mbox{\hyperlink{classjournal_1_1JournalManager_a0aebc8787d83177ee9c4530ee822bfa5}{get\_grades\_by\_student\_and\_subject}}(\textcolor{keywordtype}{int}\ student\_id,\ \textcolor{keywordtype}{int}\ subject\_id)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00162\ }
+\DoxyCodeLine{00163\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ GRADE\ ANALYTICS}}
+\DoxyCodeLine{00170\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classjournal_1_1JournalManager_abb4827d5d92cbb58d7f4add881c66d49}{get\_student\_avg\_grade}}(\textcolor{keywordtype}{int}\ student\_id)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00177\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classjournal_1_1JournalManager_a1eb3cd1679051d42d84496cf79952938}{get\_student\_subject\_avg\_grade}}(\textcolor{keywordtype}{int}\ student\_id,\ \textcolor{keywordtype}{int}\ subject\_id)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00184\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classjournal_1_1JournalManager_a0101e96c053a4d9bfe1b99c1c4f79897}{get\_group\_avg\_grade}}(\textcolor{keyword}{const}\ std::string\ \&group)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00189\ \ \ \ \ \ \ \ \ std::vector<std::pair<Student,\ double>>\ \mbox{\hyperlink{classjournal_1_1JournalManager_add632faff1144f27f57f05adf8cbf126}{get\_students\_ranking}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00195\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{classjournal_1_1JournalManager_a258e115915087ce36a10864b9e00e050}{get\_overall\_avg\_grade}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00196\ }
+\DoxyCodeLine{00197\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ STORAGE\ HELPERS}}
+\DoxyCodeLine{00202\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classjournal_1_1JournalManager_a4399eb1197be6580105a99b7a61f5810}{get\_next\_student\_id}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00207\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classjournal_1_1JournalManager_a61e835a265c1d3fc701ff84ce13e01fc}{get\_next\_subject\_id}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00212\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classjournal_1_1JournalManager_a922ecbae78ddb48031ed98f1882da6a8}{get\_next\_grade\_id}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00213\ }
+\DoxyCodeLine{00223\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classjournal_1_1JournalManager_ad81136dee0ad9643f39642b297a3dd7a}{load\_data}}(}
+\DoxyCodeLine{00224\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::vector<Student>\ \&new\_students,}
+\DoxyCodeLine{00225\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::vector<Subject>\ \&new\_subjects,}
+\DoxyCodeLine{00226\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::vector<Grade>\ \&new\_grades,}
+\DoxyCodeLine{00227\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ new\_next\_student\_id,}
+\DoxyCodeLine{00228\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ new\_next\_subject\_id,}
+\DoxyCodeLine{00229\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ new\_next\_grade\_id);}
+\DoxyCodeLine{00230\ }
+\DoxyCodeLine{00231\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ ACTION\ HISTORY}}
+\DoxyCodeLine{00236\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::vector<std::string>\ \&\mbox{\hyperlink{classjournal_1_1JournalManager_ad8ac89b2a5e4f6e1dcfda809d51539e3}{get\_action\_history}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00237\ }
+\DoxyCodeLine{00243\ \ \ \ \ \ \ \ \ std::string\ \mbox{\hyperlink{classjournal_1_1JournalManager_a98d7529d6d4e9a4b89a679a908191a7d}{get\_last\_action}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00244\ \ \ \ \ \};}
+\DoxyCodeLine{00245\ \}}
+
+\end{DoxyCode}

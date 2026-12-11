@@ -1,0 +1,104 @@
+\doxysection{journal\+::ui\+::Main\+Window Class Reference}
+\hypertarget{classjournal_1_1ui_1_1MainWindow}{}\label{classjournal_1_1ui_1_1MainWindow}\index{journal::ui::MainWindow@{journal::ui::MainWindow}}
+
+
+Main graphical window of the Electronic Journal application.  
+
+
+
+
+{\ttfamily \#include $<$Main\+Window.\+h$>$}
+
+
+
+Inheritance diagram for journal\+::ui\+::Main\+Window\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=214pt]{classjournal_1_1ui_1_1MainWindow__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for journal\+::ui\+::Main\+Window\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=214pt]{classjournal_1_1ui_1_1MainWindow__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classjournal_1_1ui_1_1MainWindow_a7c23e03cd49bfb0b742fe4a65c56d5a3}{Main\+Window}} (\mbox{\hyperlink{classjournal_1_1JournalManager}{Journal\+Manager}} \&journal\+\_\+manager, \mbox{\hyperlink{classjournal_1_1JsonStorage}{Json\+Storage}} \&json\+\_\+storage, const std\+::string \&file\+\_\+path="{}journal\+\_\+data.\+json"{}, QWidget \texorpdfstring{$\ast$}{*}parent=nullptr)
+\begin{DoxyCompactList}\small\item\em Constructs the main window and loads existing data if available. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classjournal_1_1ui_1_1MainWindow_a75d49035e517c7feee462bb8a11b22ab}{\texorpdfstring{$\sim$}{\string~}\+Main\+Window}} () override=default
+\begin{DoxyCompactList}\small\item\em Default virtual destructor. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classjournal_1_1ui_1_1MainWindow_a6b180cc897747ed69fdf096609462bf3}{close\+Event}} (QClose\+Event \texorpdfstring{$\ast$}{*}event) override
+\begin{DoxyCompactList}\small\item\em Saves journal data to JSON before closing the main window. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Main graphical window of the Electronic Journal application. 
+
+Coordinates KPI summary cards, modular tabs, and JSON file persistence 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classjournal_1_1ui_1_1MainWindow_a7c23e03cd49bfb0b742fe4a65c56d5a3}\label{classjournal_1_1ui_1_1MainWindow_a7c23e03cd49bfb0b742fe4a65c56d5a3} 
+\index{journal::ui::MainWindow@{journal::ui::MainWindow}!MainWindow@{MainWindow}}
+\index{MainWindow@{MainWindow}!journal::ui::MainWindow@{journal::ui::MainWindow}}
+\doxysubsubsection{\texorpdfstring{MainWindow()}{MainWindow()}}
+{\footnotesize\ttfamily journal\+::ui\+::\+Main\+Window\+::\+Main\+Window (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classjournal_1_1JournalManager}{Journal\+Manager}} \&}]{journal\+\_\+manager,  }\item[{\mbox{\hyperlink{classjournal_1_1JsonStorage}{Json\+Storage}} \&}]{json\+\_\+storage,  }\item[{const std\+::string \&}]{file\+\_\+path = {\ttfamily "{}journal\+\_\+data.json"{}},  }\item[{QWidget \texorpdfstring{$\ast$}{*}}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Constructs the main window and loads existing data if available. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em journal\+\_\+manager} & Reference to the \doxylink{classjournal_1_1JournalManager}{Journal\+Manager} instance \\
+\hline
+{\em json\+\_\+storage} & Reference to the \doxylink{classjournal_1_1JsonStorage}{Json\+Storage} instance \\
+\hline
+{\em file\+\_\+path} & Default JSON file path for auto-\/load and auto-\/save \\
+\hline
+{\em parent} & Optional parent widget \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classjournal_1_1ui_1_1MainWindow_a75d49035e517c7feee462bb8a11b22ab}\label{classjournal_1_1ui_1_1MainWindow_a75d49035e517c7feee462bb8a11b22ab} 
+\index{journal::ui::MainWindow@{journal::ui::MainWindow}!````~MainWindow@{\texorpdfstring{$\sim$}{\string~}MainWindow}}
+\index{````~MainWindow@{\texorpdfstring{$\sim$}{\string~}MainWindow}!journal::ui::MainWindow@{journal::ui::MainWindow}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}MainWindow()}{\string~MainWindow()}}
+{\footnotesize\ttfamily journal\+::ui\+::\+Main\+Window\+::\texorpdfstring{$\sim$}{\string~}\+Main\+Window (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [default]}}
+
+
+
+Default virtual destructor. 
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classjournal_1_1ui_1_1MainWindow_a6b180cc897747ed69fdf096609462bf3}\label{classjournal_1_1ui_1_1MainWindow_a6b180cc897747ed69fdf096609462bf3} 
+\index{journal::ui::MainWindow@{journal::ui::MainWindow}!closeEvent@{closeEvent}}
+\index{closeEvent@{closeEvent}!journal::ui::MainWindow@{journal::ui::MainWindow}}
+\doxysubsubsection{\texorpdfstring{closeEvent()}{closeEvent()}}
+{\footnotesize\ttfamily void journal\+::ui\+::\+Main\+Window\+::close\+Event (\begin{DoxyParamCaption}\item[{QClose\+Event \texorpdfstring{$\ast$}{*}}]{event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [protected]}}
+
+
+
+Saves journal data to JSON before closing the main window. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em event} & Close event pointer \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/ui/\mbox{\hyperlink{MainWindow_8h}{Main\+Window.\+h}}\item 
+src/ui/\mbox{\hyperlink{MainWindow_8cpp}{Main\+Window.\+cpp}}\end{DoxyCompactItemize}

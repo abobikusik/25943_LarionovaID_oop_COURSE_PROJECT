@@ -1,0 +1,122 @@
+\doxysection{journal\+::validation Namespace Reference}
+\hypertarget{namespacejournal_1_1validation}{}\label{namespacejournal_1_1validation}\index{journal::validation@{journal::validation}}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{namespacejournal_1_1validation_a0d5d44af79952546615a50d5de28bacd}{validate\+\_\+id}} (int id, const std\+::string \&field\+\_\+name="{}Id"{})
+\begin{DoxyCompactList}\small\item\em Validation that an Id is greater than 0. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{namespacejournal_1_1validation_a62732ba9db06157bb27c3ed7c2524880}{validate\+\_\+non\+\_\+empty\+\_\+str}} (const std\+::string \&value, const std\+::string \&field\+\_\+name)
+\begin{DoxyCompactList}\small\item\em Validation that a string is not empty. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{namespacejournal_1_1validation_a91cf730e0e6cfc6f8adf3911b49d9ff2}{validate\+\_\+hours}} (int hours)
+\begin{DoxyCompactList}\small\item\em Validation that an studying hours amount is positive. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{namespacejournal_1_1validation_a5ee8d3b2d8638157e6fb4e392eb5ac59}{validate\+\_\+grade\+\_\+value}} (double value)
+\begin{DoxyCompactList}\small\item\em Validation that a grade is in a range from 0 to 5. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{namespacejournal_1_1validation_a731ebef7988bd32fc05f79866c6e446c}{validate\+\_\+date}} (const std\+::string \&date\+\_\+str)
+\begin{DoxyCompactList}\small\item\em Validation that a date is in a right format YYYY-\/\+MM-\/\+DD. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{namespacejournal_1_1validation_a731ebef7988bd32fc05f79866c6e446c}\label{namespacejournal_1_1validation_a731ebef7988bd32fc05f79866c6e446c} 
+\index{journal::validation@{journal::validation}!validate\_date@{validate\_date}}
+\index{validate\_date@{validate\_date}!journal::validation@{journal::validation}}
+\doxysubsubsection{\texorpdfstring{validate\_date()}{validate\_date()}}
+{\footnotesize\ttfamily void journal\+::validation\+::validate\+\_\+date (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{date\+\_\+str }\end{DoxyParamCaption})}
+
+
+
+Validation that a date is in a right format YYYY-\/\+MM-\/\+DD. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em date\+\_\+str} & Date to check \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If date is not valid \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{namespacejournal_1_1validation_a5ee8d3b2d8638157e6fb4e392eb5ac59}\label{namespacejournal_1_1validation_a5ee8d3b2d8638157e6fb4e392eb5ac59} 
+\index{journal::validation@{journal::validation}!validate\_grade\_value@{validate\_grade\_value}}
+\index{validate\_grade\_value@{validate\_grade\_value}!journal::validation@{journal::validation}}
+\doxysubsubsection{\texorpdfstring{validate\_grade\_value()}{validate\_grade\_value()}}
+{\footnotesize\ttfamily void journal\+::validation\+::validate\+\_\+grade\+\_\+value (\begin{DoxyParamCaption}\item[{double}]{value }\end{DoxyParamCaption})}
+
+
+
+Validation that a grade is in a range from 0 to 5. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em value} & grade value to check \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If hours not in a range \mbox{[}0, 5\mbox{]} \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{namespacejournal_1_1validation_a91cf730e0e6cfc6f8adf3911b49d9ff2}\label{namespacejournal_1_1validation_a91cf730e0e6cfc6f8adf3911b49d9ff2} 
+\index{journal::validation@{journal::validation}!validate\_hours@{validate\_hours}}
+\index{validate\_hours@{validate\_hours}!journal::validation@{journal::validation}}
+\doxysubsubsection{\texorpdfstring{validate\_hours()}{validate\_hours()}}
+{\footnotesize\ttfamily void journal\+::validation\+::validate\+\_\+hours (\begin{DoxyParamCaption}\item[{int}]{hours }\end{DoxyParamCaption})}
+
+
+
+Validation that an studying hours amount is positive. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em hours} & Hours value to check \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If hours \texorpdfstring{$<$}{<}= 0 \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{namespacejournal_1_1validation_a0d5d44af79952546615a50d5de28bacd}\label{namespacejournal_1_1validation_a0d5d44af79952546615a50d5de28bacd} 
+\index{journal::validation@{journal::validation}!validate\_id@{validate\_id}}
+\index{validate\_id@{validate\_id}!journal::validation@{journal::validation}}
+\doxysubsubsection{\texorpdfstring{validate\_id()}{validate\_id()}}
+{\footnotesize\ttfamily void journal\+::validation\+::validate\+\_\+id (\begin{DoxyParamCaption}\item[{int}]{id,  }\item[{const std\+::string \&}]{field\+\_\+name = {\ttfamily "{}Id"{}} }\end{DoxyParamCaption})}
+
+
+
+Validation that an Id is greater than 0. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & Id value to check \\
+\hline
+{\em field\+\_\+name} & Name of the field for error report \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If Id is negative \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{namespacejournal_1_1validation_a62732ba9db06157bb27c3ed7c2524880}\label{namespacejournal_1_1validation_a62732ba9db06157bb27c3ed7c2524880} 
+\index{journal::validation@{journal::validation}!validate\_non\_empty\_str@{validate\_non\_empty\_str}}
+\index{validate\_non\_empty\_str@{validate\_non\_empty\_str}!journal::validation@{journal::validation}}
+\doxysubsubsection{\texorpdfstring{validate\_non\_empty\_str()}{validate\_non\_empty\_str()}}
+{\footnotesize\ttfamily void journal\+::validation\+::validate\+\_\+non\+\_\+empty\+\_\+str (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{value,  }\item[{const std\+::string \&}]{field\+\_\+name }\end{DoxyParamCaption})}
+
+
+
+Validation that a string is not empty. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em value} & String value to check \\
+\hline
+{\em field\+\_\+name} & Name of the field for error report \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If name is not valid \\
+\hline
+\end{DoxyExceptions}

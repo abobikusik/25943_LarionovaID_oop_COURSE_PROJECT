@@ -1,0 +1,30 @@
+<map id="src/core/JournalManager.cpp" name="src/core/JournalManager.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="162,5,367,31"/>
+<area shape="rect" id="Node000002" href="$JournalManager_8h.html" title="Header file for the JournalManager class." alt="" coords="131,79,265,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="256,33,220,70,216,67,252,29"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="290,79,375,104"/>
+<area shape="poly" id="edge17_Node000001_Node000011" title=" " alt="" coords="278,29,314,67,310,70,274,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="175,299,234,324"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="131,106,83,123,61,137,41,154,22,178,11,201,10,224,21,249,51,276,87,293,126,303,162,307,161,312,125,308,85,298,48,280,17,252,4,225,6,200,17,175,37,150,57,132,81,119,130,101"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="32,225,95,251"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="131,105,88,123,69,136,54,153,48,167,47,182,54,212,49,213,42,183,43,166,49,151,65,132,85,118,129,100"/>
+<area shape="rect" id="Node000005" href="$ActionLogger_8h.html" title="Header file for the ActionLogger class." alt="" coords="64,152,183,177"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="188,106,147,144,143,141,184,102"/>
+<area shape="rect" id="Node000008" href="$Grade_8h.html" title="Header file for the Grade class." alt="" coords="346,225,471,251"/>
+<area shape="poly" id="edge10_Node000002_Node000008" title=" " alt="" coords="266,100,421,127,485,140,516,150,522,162,523,173,510,193,486,209,457,223,455,218,483,205,506,189,517,172,517,163,512,154,484,145,420,132,265,106"/>
+<area shape="rect" id="Node000009" href="$Student_8h.html" title="Header file for the Student class." alt="" coords="366,152,502,177"/>
+<area shape="poly" id="edge13_Node000002_Node000009" title=" " alt="" coords="237,101,383,145,382,151,235,107"/>
+<area shape="rect" id="Node000010" href="$Subject_8h.html" title="Header file for the Subject class." alt="" coords="207,152,341,177"/>
+<area shape="poly" id="edge15_Node000002_Node000010" title=" " alt="" coords="212,102,253,141,250,144,208,106"/>
+<area shape="poly" id="edge8_Node000005_Node000003" title=" " alt="" coords="132,176,194,285,189,288,128,179"/>
+<area shape="poly" id="edge9_Node000005_Node000004" title=" " alt="" coords="115,179,84,217,80,213,111,176"/>
+<area shape="rect" id="Node000006" href="$Entity_8h.html" title="Header file for the Entity class." alt="" coords="199,225,322,251"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="147,175,227,217,225,221,144,180"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="253,253,224,289,220,286,249,249"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="272,299,359,324"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="272,249,300,286,296,289,268,253"/>
+<area shape="poly" id="edge11_Node000008_Node000003" title=" " alt="" coords="377,253,248,298,246,293,375,248"/>
+<area shape="poly" id="edge12_Node000008_Node000007" title=" " alt="" coords="395,253,343,292,340,288,392,249"/>
+<area shape="poly" id="edge14_Node000009_Node000006" title=" " alt="" coords="407,180,303,222,301,218,405,175"/>
+<area shape="poly" id="edge16_Node000010_Node000006" title=" " alt="" coords="274,178,268,212,263,211,269,177"/>
+</map>

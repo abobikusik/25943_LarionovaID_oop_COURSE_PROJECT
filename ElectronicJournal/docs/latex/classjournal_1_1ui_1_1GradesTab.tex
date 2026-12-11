@@ -1,0 +1,112 @@
+\doxysection{journal\+::ui\+::Grades\+Tab Class Reference}
+\hypertarget{classjournal_1_1ui_1_1GradesTab}{}\label{classjournal_1_1ui_1_1GradesTab}\index{journal::ui::GradesTab@{journal::ui::GradesTab}}
+
+
+Tab widget for assigning, viewing, filtering and deleting grades.  
+
+
+
+
+{\ttfamily \#include $<$Grades\+Tab.\+h$>$}
+
+
+
+Inheritance diagram for journal\+::ui\+::Grades\+Tab\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=202pt]{classjournal_1_1ui_1_1GradesTab__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for journal\+::ui\+::Grades\+Tab\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=202pt]{classjournal_1_1ui_1_1GradesTab__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Signals}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classjournal_1_1ui_1_1GradesTab_af0b4439539bb1dccfe49e36ea89c3ffa}{data\+\_\+changed}} ()
+\begin{DoxyCompactList}\small\item\em Emitted when the grade data changes. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1ui_1_1GradesTab_af00e8ba6be4b2e8dc409a2ee7401acf6}{status\+\_\+message}} (const QString \&text)
+\begin{DoxyCompactList}\small\item\em Emitted to show a message in the status bar. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classjournal_1_1ui_1_1GradesTab_a81aacb993af848c2bd0c314578f17e9d}{Grades\+Tab}} (\mbox{\hyperlink{classjournal_1_1JournalManager}{Journal\+Manager}} \&journal\+\_\+manager, QWidget \texorpdfstring{$\ast$}{*}parent=nullptr)
+\begin{DoxyCompactList}\small\item\em Constructs the tab and fills it with data. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1ui_1_1GradesTab_ae4dc003fffd15dfed1a7ab4b4f8091be}{refresh}} ()
+\begin{DoxyCompactList}\small\item\em Reloads grades from the journal manager. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Tab widget for assigning, viewing, filtering and deleting grades. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classjournal_1_1ui_1_1GradesTab_a81aacb993af848c2bd0c314578f17e9d}\label{classjournal_1_1ui_1_1GradesTab_a81aacb993af848c2bd0c314578f17e9d} 
+\index{journal::ui::GradesTab@{journal::ui::GradesTab}!GradesTab@{GradesTab}}
+\index{GradesTab@{GradesTab}!journal::ui::GradesTab@{journal::ui::GradesTab}}
+\doxysubsubsection{\texorpdfstring{GradesTab()}{GradesTab()}}
+{\footnotesize\ttfamily journal\+::ui\+::\+Grades\+Tab\+::\+Grades\+Tab (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classjournal_1_1JournalManager}{Journal\+Manager}} \&}]{journal\+\_\+manager,  }\item[{QWidget \texorpdfstring{$\ast$}{*}}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Constructs the tab and fills it with data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em journal\+\_\+manager} & Reference to the \doxylink{classjournal_1_1JournalManager}{Journal\+Manager} instance \\
+\hline
+{\em parent} & Optional parent widget \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classjournal_1_1ui_1_1GradesTab_af0b4439539bb1dccfe49e36ea89c3ffa}\label{classjournal_1_1ui_1_1GradesTab_af0b4439539bb1dccfe49e36ea89c3ffa} 
+\index{journal::ui::GradesTab@{journal::ui::GradesTab}!data\_changed@{data\_changed}}
+\index{data\_changed@{data\_changed}!journal::ui::GradesTab@{journal::ui::GradesTab}}
+\doxysubsubsection{\texorpdfstring{data\_changed}{data\_changed}}
+{\footnotesize\ttfamily void journal\+::ui\+::\+Grades\+Tab\+::data\+\_\+changed (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Emitted when the grade data changes. 
+
+\Hypertarget{classjournal_1_1ui_1_1GradesTab_ae4dc003fffd15dfed1a7ab4b4f8091be}\label{classjournal_1_1ui_1_1GradesTab_ae4dc003fffd15dfed1a7ab4b4f8091be} 
+\index{journal::ui::GradesTab@{journal::ui::GradesTab}!refresh@{refresh}}
+\index{refresh@{refresh}!journal::ui::GradesTab@{journal::ui::GradesTab}}
+\doxysubsubsection{\texorpdfstring{refresh()}{refresh()}}
+{\footnotesize\ttfamily void journal\+::ui\+::\+Grades\+Tab\+::refresh (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Reloads grades from the journal manager. 
+
+\Hypertarget{classjournal_1_1ui_1_1GradesTab_af00e8ba6be4b2e8dc409a2ee7401acf6}\label{classjournal_1_1ui_1_1GradesTab_af00e8ba6be4b2e8dc409a2ee7401acf6} 
+\index{journal::ui::GradesTab@{journal::ui::GradesTab}!status\_message@{status\_message}}
+\index{status\_message@{status\_message}!journal::ui::GradesTab@{journal::ui::GradesTab}}
+\doxysubsubsection{\texorpdfstring{status\_message}{status\_message}}
+{\footnotesize\ttfamily void journal\+::ui\+::\+Grades\+Tab\+::status\+\_\+message (\begin{DoxyParamCaption}\item[{const QString \&}]{text }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Emitted to show a message in the status bar. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em text} & Message text \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/ui/\mbox{\hyperlink{GradesTab_8h}{Grades\+Tab.\+h}}\item 
+src/ui/\mbox{\hyperlink{GradesTab_8cpp}{Grades\+Tab.\+cpp}}\end{DoxyCompactItemize}

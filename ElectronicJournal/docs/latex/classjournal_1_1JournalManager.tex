@@ -1,0 +1,599 @@
+\doxysection{journal\+::Journal\+Manager Class Reference}
+\hypertarget{classjournal_1_1JournalManager}{}\label{classjournal_1_1JournalManager}\index{journal::JournalManager@{journal::JournalManager}}
+
+
+Facade class that manages students, subjects and their grades.  
+
+
+
+
+{\ttfamily \#include $<$Journal\+Manager.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classjournal_1_1JournalManager_abe2fe8a7bf4ffcc55724b11da1ccce3f}{Journal\+Manager}} ()=default
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classjournal_1_1JournalManager_a71fd90a21a44d9c3224da337f8515b11}{\texorpdfstring{$\sim$}{\string~}\+Journal\+Manager}} ()=default
+\begin{DoxyCompactList}\small\item\em Default destuctor. \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{classjournal_1_1Student}{Student}} \& \mbox{\hyperlink{classjournal_1_1JournalManager_a44733570167714e1176755c3abd0992f}{add\+\_\+student}} (const std\+::string \&name, const std\+::string \&group)
+\begin{DoxyCompactList}\small\item\em Add a new student to the journal. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classjournal_1_1JournalManager_a5a186d4f9962c1a248c68aa8ca339f1a}{delete\+\_\+student}} (int student\+\_\+id)
+\begin{DoxyCompactList}\small\item\em Delete a student and all grades by student Id. \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{classjournal_1_1Student}{Student}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classjournal_1_1JournalManager_a2521458129ca003c7eec301220eb56e2}{find\+\_\+student}} (int student\+\_\+id) const
+\begin{DoxyCompactList}\small\item\em Find a student by Id. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classjournal_1_1JournalManager_a59f4d07d4c808386f1840fd2be933cab}{update\+\_\+student}} (int student\+\_\+id, const std\+::string \&new\+\_\+name, const std\+::string \&new\+\_\+group)
+\begin{DoxyCompactList}\small\item\em Update existing student by Id. \end{DoxyCompactList}\item 
+const std\+::vector$<$ \mbox{\hyperlink{classjournal_1_1Student}{Student}} $>$ \& \mbox{\hyperlink{classjournal_1_1JournalManager_a813e484dab83874f23b420b202ed2a22}{get\+\_\+all\+\_\+students}} () const
+\begin{DoxyCompactList}\small\item\em Get the all students in the journal. \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{classjournal_1_1Subject}{Subject}} \& \mbox{\hyperlink{classjournal_1_1JournalManager_a6ef74a61b5deff0d95b93576209df26f}{add\+\_\+subject}} (const std\+::string \&name, int hours)
+\begin{DoxyCompactList}\small\item\em Add a new subject to the journal. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classjournal_1_1JournalManager_a0aae7b2cf358f6c7e6a643ae11a31b1d}{delete\+\_\+subject}} (int subject\+\_\+id)
+\begin{DoxyCompactList}\small\item\em Delete a subject and all grades by subject Id. \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{classjournal_1_1Subject}{Subject}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classjournal_1_1JournalManager_ad31eba4e82ced079112c8e7d0a4712cf}{find\+\_\+subject}} (int subject\+\_\+id) const
+\begin{DoxyCompactList}\small\item\em Find a subject by Id. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classjournal_1_1JournalManager_a1a1b41bbdf01053963f3692ea76f4ca9}{update\+\_\+subject}} (int subject\+\_\+id, const std\+::string \&new\+\_\+name, int new\+\_\+hours)
+\begin{DoxyCompactList}\small\item\em Update existing subject by Id. \end{DoxyCompactList}\item 
+const std\+::vector$<$ \mbox{\hyperlink{classjournal_1_1Subject}{Subject}} $>$ \& \mbox{\hyperlink{classjournal_1_1JournalManager_a65fb56408a6a3a305eb94d7b0ae38a5e}{get\+\_\+all\+\_\+subjects}} () const
+\begin{DoxyCompactList}\small\item\em Get the all subjects in the journal. \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{classjournal_1_1Grade}{Grade}} \& \mbox{\hyperlink{classjournal_1_1JournalManager_a17d3423f1b6ec9cf085a9f1bd7a64479}{add\+\_\+grade}} (int student\+\_\+id, int subject\+\_\+id, double value, const std\+::string \&date)
+\begin{DoxyCompactList}\small\item\em Add a new grade for a student in a subject. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classjournal_1_1JournalManager_a032e3675f34b5f09a2802fe8b9d269de}{delete\+\_\+grade}} (int grade\+\_\+id)
+\begin{DoxyCompactList}\small\item\em Delete a grade by grade Id. \end{DoxyCompactList}\item 
+const std\+::vector$<$ \mbox{\hyperlink{classjournal_1_1Grade}{Grade}} $>$ \& \mbox{\hyperlink{classjournal_1_1JournalManager_a4dbd123f4a078480ff54cba7eb5afcd5}{get\+\_\+all\+\_\+grades}} () const
+\begin{DoxyCompactList}\small\item\em Get the all grades in the journal. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classjournal_1_1Grade}{Grade}} $>$ \mbox{\hyperlink{classjournal_1_1JournalManager_a923c8539b6d2982d6b6b22d5754453c0}{get\+\_\+grades\+\_\+by\+\_\+student}} (int student\+\_\+id) const
+\begin{DoxyCompactList}\small\item\em Get the grades by student Id. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classjournal_1_1Grade}{Grade}} $>$ \mbox{\hyperlink{classjournal_1_1JournalManager_a0aebc8787d83177ee9c4530ee822bfa5}{get\+\_\+grades\+\_\+by\+\_\+student\+\_\+and\+\_\+subject}} (int student\+\_\+id, int subject\+\_\+id) const
+\begin{DoxyCompactList}\small\item\em Get the grades by student and subject Ids. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classjournal_1_1JournalManager_abb4827d5d92cbb58d7f4add881c66d49}{get\+\_\+student\+\_\+avg\+\_\+grade}} (int student\+\_\+id) const
+\begin{DoxyCompactList}\small\item\em Get the average grade of a student in all subjects. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classjournal_1_1JournalManager_a1eb3cd1679051d42d84496cf79952938}{get\+\_\+student\+\_\+subject\+\_\+avg\+\_\+grade}} (int student\+\_\+id, int subject\+\_\+id) const
+\begin{DoxyCompactList}\small\item\em Get the average grade of a student in one subject. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classjournal_1_1JournalManager_a0101e96c053a4d9bfe1b99c1c4f79897}{get\+\_\+group\+\_\+avg\+\_\+grade}} (const std\+::string \&group) const
+\begin{DoxyCompactList}\small\item\em Get the average grade of all students in one group. \end{DoxyCompactList}\item 
+std\+::vector$<$ std\+::pair$<$ \mbox{\hyperlink{classjournal_1_1Student}{Student}}, double $>$ $>$ \mbox{\hyperlink{classjournal_1_1JournalManager_add632faff1144f27f57f05adf8cbf126}{get\+\_\+students\+\_\+ranking}} () const
+\begin{DoxyCompactList}\small\item\em Build a ranking list of students sorted by their average grade. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{classjournal_1_1JournalManager_a258e115915087ce36a10864b9e00e050}{get\+\_\+overall\+\_\+avg\+\_\+grade}} () const
+\begin{DoxyCompactList}\small\item\em Get the overall average grade of all grades in the journal. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classjournal_1_1JournalManager_a4399eb1197be6580105a99b7a61f5810}{get\+\_\+next\+\_\+student\+\_\+id}} () const
+\begin{DoxyCompactList}\small\item\em Get the next student Id counter. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classjournal_1_1JournalManager_a61e835a265c1d3fc701ff84ce13e01fc}{get\+\_\+next\+\_\+subject\+\_\+id}} () const
+\begin{DoxyCompactList}\small\item\em Get the next subject Id counter. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classjournal_1_1JournalManager_a922ecbae78ddb48031ed98f1882da6a8}{get\+\_\+next\+\_\+grade\+\_\+id}} () const
+\begin{DoxyCompactList}\small\item\em Get the next grade Id counter. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1JournalManager_ad81136dee0ad9643f39642b297a3dd7a}{load\+\_\+data}} (const std\+::vector$<$ \mbox{\hyperlink{classjournal_1_1Student}{Student}} $>$ \&new\+\_\+students, const std\+::vector$<$ \mbox{\hyperlink{classjournal_1_1Subject}{Subject}} $>$ \&new\+\_\+subjects, const std\+::vector$<$ \mbox{\hyperlink{classjournal_1_1Grade}{Grade}} $>$ \&new\+\_\+grades, int new\+\_\+next\+\_\+student\+\_\+id, int new\+\_\+next\+\_\+subject\+\_\+id, int new\+\_\+next\+\_\+grade\+\_\+id)
+\begin{DoxyCompactList}\small\item\em Replaces all current joutnal data with loaded collections and Id counters. \end{DoxyCompactList}\item 
+const std\+::vector$<$ std\+::string $>$ \& \mbox{\hyperlink{classjournal_1_1JournalManager_ad8ac89b2a5e4f6e1dcfda809d51539e3}{get\+\_\+action\+\_\+history}} () const
+\begin{DoxyCompactList}\small\item\em Get the full history of logged actions performed on entities. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classjournal_1_1JournalManager_a98d7529d6d4e9a4b89a679a908191a7d}{get\+\_\+last\+\_\+action}} () const
+\begin{DoxyCompactList}\small\item\em Get the most recent logged action entry. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Facade class that manages students, subjects and their grades. 
+
+Provides methods for adding, deleting, finding and analyzing journal data 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classjournal_1_1JournalManager_abe2fe8a7bf4ffcc55724b11da1ccce3f}\label{classjournal_1_1JournalManager_abe2fe8a7bf4ffcc55724b11da1ccce3f} 
+\index{journal::JournalManager@{journal::JournalManager}!JournalManager@{JournalManager}}
+\index{JournalManager@{JournalManager}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{JournalManager()}{JournalManager()}}
+{\footnotesize\ttfamily journal\+::\+Journal\+Manager\+::\+Journal\+Manager (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [default]}}
+
+
+
+Default constructor. 
+
+\Hypertarget{classjournal_1_1JournalManager_a71fd90a21a44d9c3224da337f8515b11}\label{classjournal_1_1JournalManager_a71fd90a21a44d9c3224da337f8515b11} 
+\index{journal::JournalManager@{journal::JournalManager}!````~JournalManager@{\texorpdfstring{$\sim$}{\string~}JournalManager}}
+\index{````~JournalManager@{\texorpdfstring{$\sim$}{\string~}JournalManager}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}JournalManager()}{\string~JournalManager()}}
+{\footnotesize\ttfamily journal\+::\+Journal\+Manager\+::\texorpdfstring{$\sim$}{\string~}\+Journal\+Manager (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [default]}}
+
+
+
+Default destuctor. 
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classjournal_1_1JournalManager_a17d3423f1b6ec9cf085a9f1bd7a64479}\label{classjournal_1_1JournalManager_a17d3423f1b6ec9cf085a9f1bd7a64479} 
+\index{journal::JournalManager@{journal::JournalManager}!add\_grade@{add\_grade}}
+\index{add\_grade@{add\_grade}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{add\_grade()}{add\_grade()}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{classjournal_1_1Grade}{Grade}} \& journal\+::\+Journal\+Manager\+::add\+\_\+grade (\begin{DoxyParamCaption}\item[{int}]{student\+\_\+id,  }\item[{int}]{subject\+\_\+id,  }\item[{double}]{value,  }\item[{const std\+::string \&}]{date }\end{DoxyParamCaption})}
+
+
+
+Add a new grade for a student in a subject. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em student\+\_\+id} & Id of the student \\
+\hline
+{\em subject\+\_\+id} & Id of the subject \\
+\hline
+{\em value} & \doxylink{classjournal_1_1Grade}{Grade} value \\
+\hline
+{\em date} & Date of the grade \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+const \doxylink{classjournal_1_1Grade}{Grade}\& Constant reference to the created \doxylink{classjournal_1_1Grade}{Grade} object 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If the parameters are not valid \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classjournal_1_1JournalManager_a44733570167714e1176755c3abd0992f}\label{classjournal_1_1JournalManager_a44733570167714e1176755c3abd0992f} 
+\index{journal::JournalManager@{journal::JournalManager}!add\_student@{add\_student}}
+\index{add\_student@{add\_student}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{add\_student()}{add\_student()}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{classjournal_1_1Student}{Student}} \& journal\+::\+Journal\+Manager\+::add\+\_\+student (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name,  }\item[{const std\+::string \&}]{group }\end{DoxyParamCaption})}
+
+
+
+Add a new student to the journal. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & Name of the student \\
+\hline
+{\em group} & Studying group of the student \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+const \doxylink{classjournal_1_1Student}{Student}\& Constant reference to the created \doxylink{classjournal_1_1Student}{Student} object 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If the parameters are not valid \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classjournal_1_1JournalManager_a6ef74a61b5deff0d95b93576209df26f}\label{classjournal_1_1JournalManager_a6ef74a61b5deff0d95b93576209df26f} 
+\index{journal::JournalManager@{journal::JournalManager}!add\_subject@{add\_subject}}
+\index{add\_subject@{add\_subject}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{add\_subject()}{add\_subject()}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{classjournal_1_1Subject}{Subject}} \& journal\+::\+Journal\+Manager\+::add\+\_\+subject (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name,  }\item[{int}]{hours }\end{DoxyParamCaption})}
+
+
+
+Add a new subject to the journal. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & Name of the subject \\
+\hline
+{\em hours} & Amount of studying hours \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+const \doxylink{classjournal_1_1Subject}{Subject}\& Constant reference to the created \doxylink{classjournal_1_1Subject}{Subject} object 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If the parameters are not valid \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classjournal_1_1JournalManager_a032e3675f34b5f09a2802fe8b9d269de}\label{classjournal_1_1JournalManager_a032e3675f34b5f09a2802fe8b9d269de} 
+\index{journal::JournalManager@{journal::JournalManager}!delete\_grade@{delete\_grade}}
+\index{delete\_grade@{delete\_grade}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{delete\_grade()}{delete\_grade()}}
+{\footnotesize\ttfamily bool journal\+::\+Journal\+Manager\+::delete\+\_\+grade (\begin{DoxyParamCaption}\item[{int}]{grade\+\_\+id }\end{DoxyParamCaption})}
+
+
+
+Delete a grade by grade Id. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em grade\+\_\+id} & Id of the grade to delete \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true If the grade was found and deleted 
+
+false Otherwise 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_a5a186d4f9962c1a248c68aa8ca339f1a}\label{classjournal_1_1JournalManager_a5a186d4f9962c1a248c68aa8ca339f1a} 
+\index{journal::JournalManager@{journal::JournalManager}!delete\_student@{delete\_student}}
+\index{delete\_student@{delete\_student}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{delete\_student()}{delete\_student()}}
+{\footnotesize\ttfamily bool journal\+::\+Journal\+Manager\+::delete\+\_\+student (\begin{DoxyParamCaption}\item[{int}]{student\+\_\+id }\end{DoxyParamCaption})}
+
+
+
+Delete a student and all grades by student Id. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em student\+\_\+id} & Id of the student to delete \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true If the student was found and deleted 
+
+false Otherwise 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_a0aae7b2cf358f6c7e6a643ae11a31b1d}\label{classjournal_1_1JournalManager_a0aae7b2cf358f6c7e6a643ae11a31b1d} 
+\index{journal::JournalManager@{journal::JournalManager}!delete\_subject@{delete\_subject}}
+\index{delete\_subject@{delete\_subject}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{delete\_subject()}{delete\_subject()}}
+{\footnotesize\ttfamily bool journal\+::\+Journal\+Manager\+::delete\+\_\+subject (\begin{DoxyParamCaption}\item[{int}]{subject\+\_\+id }\end{DoxyParamCaption})}
+
+
+
+Delete a subject and all grades by subject Id. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em subject\+\_\+id} & Id of the subject to delete \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true If the subject was found and deleted 
+
+false Otherwise 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_a2521458129ca003c7eec301220eb56e2}\label{classjournal_1_1JournalManager_a2521458129ca003c7eec301220eb56e2} 
+\index{journal::JournalManager@{journal::JournalManager}!find\_student@{find\_student}}
+\index{find\_student@{find\_student}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{find\_student()}{find\_student()}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{classjournal_1_1Student}{Student}} \texorpdfstring{$\ast$}{*} journal\+::\+Journal\+Manager\+::find\+\_\+student (\begin{DoxyParamCaption}\item[{int}]{student\+\_\+id }\end{DoxyParamCaption}) const}
+
+
+
+Find a student by Id. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em student\+\_\+id} & Id of the student to find \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+const Student\texorpdfstring{$\ast$}{*} Pointer to the \doxylink{classjournal_1_1Student}{Student} object 
+
+nullptr if the student is not found 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_ad31eba4e82ced079112c8e7d0a4712cf}\label{classjournal_1_1JournalManager_ad31eba4e82ced079112c8e7d0a4712cf} 
+\index{journal::JournalManager@{journal::JournalManager}!find\_subject@{find\_subject}}
+\index{find\_subject@{find\_subject}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{find\_subject()}{find\_subject()}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{classjournal_1_1Subject}{Subject}} \texorpdfstring{$\ast$}{*} journal\+::\+Journal\+Manager\+::find\+\_\+subject (\begin{DoxyParamCaption}\item[{int}]{subject\+\_\+id }\end{DoxyParamCaption}) const}
+
+
+
+Find a subject by Id. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em subject\+\_\+id} & Id of the subject to find \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+const Subject\texorpdfstring{$\ast$}{*} Pointer to the \doxylink{classjournal_1_1Subject}{Subject} object 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_ad8ac89b2a5e4f6e1dcfda809d51539e3}\label{classjournal_1_1JournalManager_ad8ac89b2a5e4f6e1dcfda809d51539e3} 
+\index{journal::JournalManager@{journal::JournalManager}!get\_action\_history@{get\_action\_history}}
+\index{get\_action\_history@{get\_action\_history}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{get\_action\_history()}{get\_action\_history()}}
+{\footnotesize\ttfamily const std\+::vector$<$ std\+::string $>$ \& journal\+::\+Journal\+Manager\+::get\+\_\+action\+\_\+history (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the full history of logged actions performed on entities. 
+
+\begin{DoxyReturn}{Returns}
+const std\+::vector$<$std\+::string$>$\& Constant reference to the vector of log entries 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_a4dbd123f4a078480ff54cba7eb5afcd5}\label{classjournal_1_1JournalManager_a4dbd123f4a078480ff54cba7eb5afcd5} 
+\index{journal::JournalManager@{journal::JournalManager}!get\_all\_grades@{get\_all\_grades}}
+\index{get\_all\_grades@{get\_all\_grades}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{get\_all\_grades()}{get\_all\_grades()}}
+{\footnotesize\ttfamily const std\+::vector$<$ \mbox{\hyperlink{classjournal_1_1Grade}{Grade}} $>$ \& journal\+::\+Journal\+Manager\+::get\+\_\+all\+\_\+grades (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the all grades in the journal. 
+
+\begin{DoxyReturn}{Returns}
+const std\+::vector$<$\+Grade$>$\& Constant reference to the vector of grades 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_a813e484dab83874f23b420b202ed2a22}\label{classjournal_1_1JournalManager_a813e484dab83874f23b420b202ed2a22} 
+\index{journal::JournalManager@{journal::JournalManager}!get\_all\_students@{get\_all\_students}}
+\index{get\_all\_students@{get\_all\_students}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{get\_all\_students()}{get\_all\_students()}}
+{\footnotesize\ttfamily const std\+::vector$<$ \mbox{\hyperlink{classjournal_1_1Student}{Student}} $>$ \& journal\+::\+Journal\+Manager\+::get\+\_\+all\+\_\+students (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the all students in the journal. 
+
+\begin{DoxyReturn}{Returns}
+const std\+::vector$<$\+Student$>$\& Constant reference to the vector of students 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_a65fb56408a6a3a305eb94d7b0ae38a5e}\label{classjournal_1_1JournalManager_a65fb56408a6a3a305eb94d7b0ae38a5e} 
+\index{journal::JournalManager@{journal::JournalManager}!get\_all\_subjects@{get\_all\_subjects}}
+\index{get\_all\_subjects@{get\_all\_subjects}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{get\_all\_subjects()}{get\_all\_subjects()}}
+{\footnotesize\ttfamily const std\+::vector$<$ \mbox{\hyperlink{classjournal_1_1Subject}{Subject}} $>$ \& journal\+::\+Journal\+Manager\+::get\+\_\+all\+\_\+subjects (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the all subjects in the journal. 
+
+\begin{DoxyReturn}{Returns}
+const std\+::vector$<$\+Subject$>$\& Constant reference to the vector of subjects 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_a923c8539b6d2982d6b6b22d5754453c0}\label{classjournal_1_1JournalManager_a923c8539b6d2982d6b6b22d5754453c0} 
+\index{journal::JournalManager@{journal::JournalManager}!get\_grades\_by\_student@{get\_grades\_by\_student}}
+\index{get\_grades\_by\_student@{get\_grades\_by\_student}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{get\_grades\_by\_student()}{get\_grades\_by\_student()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{classjournal_1_1Grade}{Grade}} $>$ journal\+::\+Journal\+Manager\+::get\+\_\+grades\+\_\+by\+\_\+student (\begin{DoxyParamCaption}\item[{int}]{student\+\_\+id }\end{DoxyParamCaption}) const}
+
+
+
+Get the grades by student Id. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em student\+\_\+id} & Id of the student \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+std\+::vector$<$\+Grade$>$ Vector of \doxylink{classjournal_1_1Grade}{Grade} objects for the student 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_a0aebc8787d83177ee9c4530ee822bfa5}\label{classjournal_1_1JournalManager_a0aebc8787d83177ee9c4530ee822bfa5} 
+\index{journal::JournalManager@{journal::JournalManager}!get\_grades\_by\_student\_and\_subject@{get\_grades\_by\_student\_and\_subject}}
+\index{get\_grades\_by\_student\_and\_subject@{get\_grades\_by\_student\_and\_subject}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{get\_grades\_by\_student\_and\_subject()}{get\_grades\_by\_student\_and\_subject()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{classjournal_1_1Grade}{Grade}} $>$ journal\+::\+Journal\+Manager\+::get\+\_\+grades\+\_\+by\+\_\+student\+\_\+and\+\_\+subject (\begin{DoxyParamCaption}\item[{int}]{student\+\_\+id,  }\item[{int}]{subject\+\_\+id }\end{DoxyParamCaption}) const}
+
+
+
+Get the grades by student and subject Ids. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em student\+\_\+id} & Id of the student \\
+\hline
+{\em subject\+\_\+id} & Id of the subject \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+std\+::vector$<$\+Grade$>$ Vector of matching \doxylink{classjournal_1_1Grade}{Grade} objects 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_a0101e96c053a4d9bfe1b99c1c4f79897}\label{classjournal_1_1JournalManager_a0101e96c053a4d9bfe1b99c1c4f79897} 
+\index{journal::JournalManager@{journal::JournalManager}!get\_group\_avg\_grade@{get\_group\_avg\_grade}}
+\index{get\_group\_avg\_grade@{get\_group\_avg\_grade}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{get\_group\_avg\_grade()}{get\_group\_avg\_grade()}}
+{\footnotesize\ttfamily double journal\+::\+Journal\+Manager\+::get\+\_\+group\+\_\+avg\+\_\+grade (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{group }\end{DoxyParamCaption}) const}
+
+
+
+Get the average grade of all students in one group. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em group} & Studying group \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+double Average grade of the group 
+
+double 0.\+0 if there are no grades 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_a98d7529d6d4e9a4b89a679a908191a7d}\label{classjournal_1_1JournalManager_a98d7529d6d4e9a4b89a679a908191a7d} 
+\index{journal::JournalManager@{journal::JournalManager}!get\_last\_action@{get\_last\_action}}
+\index{get\_last\_action@{get\_last\_action}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{get\_last\_action()}{get\_last\_action()}}
+{\footnotesize\ttfamily std\+::string journal\+::\+Journal\+Manager\+::get\+\_\+last\+\_\+action (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the most recent logged action entry. 
+
+\begin{DoxyReturn}{Returns}
+std\+::string Formatted log string 
+
+Empty string if the history is empty 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_a922ecbae78ddb48031ed98f1882da6a8}\label{classjournal_1_1JournalManager_a922ecbae78ddb48031ed98f1882da6a8} 
+\index{journal::JournalManager@{journal::JournalManager}!get\_next\_grade\_id@{get\_next\_grade\_id}}
+\index{get\_next\_grade\_id@{get\_next\_grade\_id}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{get\_next\_grade\_id()}{get\_next\_grade\_id()}}
+{\footnotesize\ttfamily int journal\+::\+Journal\+Manager\+::get\+\_\+next\+\_\+grade\+\_\+id (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the next grade Id counter. 
+
+\begin{DoxyReturn}{Returns}
+int Next grade Id 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_a4399eb1197be6580105a99b7a61f5810}\label{classjournal_1_1JournalManager_a4399eb1197be6580105a99b7a61f5810} 
+\index{journal::JournalManager@{journal::JournalManager}!get\_next\_student\_id@{get\_next\_student\_id}}
+\index{get\_next\_student\_id@{get\_next\_student\_id}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{get\_next\_student\_id()}{get\_next\_student\_id()}}
+{\footnotesize\ttfamily int journal\+::\+Journal\+Manager\+::get\+\_\+next\+\_\+student\+\_\+id (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the next student Id counter. 
+
+\begin{DoxyReturn}{Returns}
+int Next student Id 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_a61e835a265c1d3fc701ff84ce13e01fc}\label{classjournal_1_1JournalManager_a61e835a265c1d3fc701ff84ce13e01fc} 
+\index{journal::JournalManager@{journal::JournalManager}!get\_next\_subject\_id@{get\_next\_subject\_id}}
+\index{get\_next\_subject\_id@{get\_next\_subject\_id}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{get\_next\_subject\_id()}{get\_next\_subject\_id()}}
+{\footnotesize\ttfamily int journal\+::\+Journal\+Manager\+::get\+\_\+next\+\_\+subject\+\_\+id (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the next subject Id counter. 
+
+\begin{DoxyReturn}{Returns}
+int Next subject Id 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_a258e115915087ce36a10864b9e00e050}\label{classjournal_1_1JournalManager_a258e115915087ce36a10864b9e00e050} 
+\index{journal::JournalManager@{journal::JournalManager}!get\_overall\_avg\_grade@{get\_overall\_avg\_grade}}
+\index{get\_overall\_avg\_grade@{get\_overall\_avg\_grade}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{get\_overall\_avg\_grade()}{get\_overall\_avg\_grade()}}
+{\footnotesize\ttfamily double journal\+::\+Journal\+Manager\+::get\+\_\+overall\+\_\+avg\+\_\+grade (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the overall average grade of all grades in the journal. 
+
+\begin{DoxyReturn}{Returns}
+double Average grade value 
+
+double 0.\+0 if there are no grades in the journal 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_abb4827d5d92cbb58d7f4add881c66d49}\label{classjournal_1_1JournalManager_abb4827d5d92cbb58d7f4add881c66d49} 
+\index{journal::JournalManager@{journal::JournalManager}!get\_student\_avg\_grade@{get\_student\_avg\_grade}}
+\index{get\_student\_avg\_grade@{get\_student\_avg\_grade}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{get\_student\_avg\_grade()}{get\_student\_avg\_grade()}}
+{\footnotesize\ttfamily double journal\+::\+Journal\+Manager\+::get\+\_\+student\+\_\+avg\+\_\+grade (\begin{DoxyParamCaption}\item[{int}]{student\+\_\+id }\end{DoxyParamCaption}) const}
+
+
+
+Get the average grade of a student in all subjects. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em student\+\_\+id} & Id of the student \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+double Average grade value 
+
+double 0.\+0 if the student has no grades 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_a1eb3cd1679051d42d84496cf79952938}\label{classjournal_1_1JournalManager_a1eb3cd1679051d42d84496cf79952938} 
+\index{journal::JournalManager@{journal::JournalManager}!get\_student\_subject\_avg\_grade@{get\_student\_subject\_avg\_grade}}
+\index{get\_student\_subject\_avg\_grade@{get\_student\_subject\_avg\_grade}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{get\_student\_subject\_avg\_grade()}{get\_student\_subject\_avg\_grade()}}
+{\footnotesize\ttfamily double journal\+::\+Journal\+Manager\+::get\+\_\+student\+\_\+subject\+\_\+avg\+\_\+grade (\begin{DoxyParamCaption}\item[{int}]{student\+\_\+id,  }\item[{int}]{subject\+\_\+id }\end{DoxyParamCaption}) const}
+
+
+
+Get the average grade of a student in one subject. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em student\+\_\+id} & Id of the student \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+double Average grade value 
+
+double 0.\+0 if the student has no grades in this subject 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_add632faff1144f27f57f05adf8cbf126}\label{classjournal_1_1JournalManager_add632faff1144f27f57f05adf8cbf126} 
+\index{journal::JournalManager@{journal::JournalManager}!get\_students\_ranking@{get\_students\_ranking}}
+\index{get\_students\_ranking@{get\_students\_ranking}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{get\_students\_ranking()}{get\_students\_ranking()}}
+{\footnotesize\ttfamily std\+::vector$<$ std\+::pair$<$ \mbox{\hyperlink{classjournal_1_1Student}{Student}}, double $>$ $>$ journal\+::\+Journal\+Manager\+::get\+\_\+students\+\_\+ranking (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Build a ranking list of students sorted by their average grade. 
+
+\begin{DoxyReturn}{Returns}
+std\+::vector$<$std\+::pair$<$\+Student, double$>$$>$ Vector of all pairs (\doxylink{classjournal_1_1Student}{Student}, avg \doxylink{classjournal_1_1Grade}{Grade}) 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1JournalManager_ad81136dee0ad9643f39642b297a3dd7a}\label{classjournal_1_1JournalManager_ad81136dee0ad9643f39642b297a3dd7a} 
+\index{journal::JournalManager@{journal::JournalManager}!load\_data@{load\_data}}
+\index{load\_data@{load\_data}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{load\_data()}{load\_data()}}
+{\footnotesize\ttfamily void journal\+::\+Journal\+Manager\+::load\+\_\+data (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ \mbox{\hyperlink{classjournal_1_1Student}{Student}} $>$ \&}]{new\+\_\+students,  }\item[{const std\+::vector$<$ \mbox{\hyperlink{classjournal_1_1Subject}{Subject}} $>$ \&}]{new\+\_\+subjects,  }\item[{const std\+::vector$<$ \mbox{\hyperlink{classjournal_1_1Grade}{Grade}} $>$ \&}]{new\+\_\+grades,  }\item[{int}]{new\+\_\+next\+\_\+student\+\_\+id,  }\item[{int}]{new\+\_\+next\+\_\+subject\+\_\+id,  }\item[{int}]{new\+\_\+next\+\_\+grade\+\_\+id }\end{DoxyParamCaption})}
+
+
+
+Replaces all current joutnal data with loaded collections and Id counters. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em new\+\_\+students} & Loaded vector of students \\
+\hline
+{\em new\+\_\+subjects} & Loaded vector of subjects \\
+\hline
+{\em new\+\_\+grades} & Loaded vector of grades \\
+\hline
+{\em new\+\_\+next\+\_\+student\+\_\+id} & Loaded next student Id counter \\
+\hline
+{\em new\+\_\+next\+\_\+subject\+\_\+id} & Loaded next subject Id counter \\
+\hline
+{\em new\+\_\+next\+\_\+grade\+\_\+id} & Loaded next grade Id counter \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classjournal_1_1JournalManager_a59f4d07d4c808386f1840fd2be933cab}\label{classjournal_1_1JournalManager_a59f4d07d4c808386f1840fd2be933cab} 
+\index{journal::JournalManager@{journal::JournalManager}!update\_student@{update\_student}}
+\index{update\_student@{update\_student}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{update\_student()}{update\_student()}}
+{\footnotesize\ttfamily bool journal\+::\+Journal\+Manager\+::update\+\_\+student (\begin{DoxyParamCaption}\item[{int}]{student\+\_\+id,  }\item[{const std\+::string \&}]{new\+\_\+name,  }\item[{const std\+::string \&}]{new\+\_\+group }\end{DoxyParamCaption})}
+
+
+
+Update existing student by Id. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em student\+\_\+id} & Id of the student \\
+\hline
+{\em new\+\_\+name} & New name of the student \\
+\hline
+{\em new\+\_\+group} & New group of the student \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true If the student was found and updated 
+
+false Otherwise 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If the parameters are not valid \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classjournal_1_1JournalManager_a1a1b41bbdf01053963f3692ea76f4ca9}\label{classjournal_1_1JournalManager_a1a1b41bbdf01053963f3692ea76f4ca9} 
+\index{journal::JournalManager@{journal::JournalManager}!update\_subject@{update\_subject}}
+\index{update\_subject@{update\_subject}!journal::JournalManager@{journal::JournalManager}}
+\doxysubsubsection{\texorpdfstring{update\_subject()}{update\_subject()}}
+{\footnotesize\ttfamily bool journal\+::\+Journal\+Manager\+::update\+\_\+subject (\begin{DoxyParamCaption}\item[{int}]{subject\+\_\+id,  }\item[{const std\+::string \&}]{new\+\_\+name,  }\item[{int}]{new\+\_\+hours }\end{DoxyParamCaption})}
+
+
+
+Update existing subject by Id. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em subject\+\_\+id} & Id of the subject \\
+\hline
+{\em new\+\_\+name} & New name of the subject \\
+\hline
+{\em new\+\_\+hours} & New hours of the subject \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true If the subject was found and updated 
+
+false Otherwise 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If the parameters are not valid \\
+\hline
+\end{DoxyExceptions}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/core/\mbox{\hyperlink{JournalManager_8h}{Journal\+Manager.\+h}}\item 
+src/core/\mbox{\hyperlink{JournalManager_8cpp}{Journal\+Manager.\+cpp}}\end{DoxyCompactItemize}

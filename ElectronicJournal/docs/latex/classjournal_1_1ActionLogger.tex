@@ -1,0 +1,91 @@
+\doxysection{journal\+::Action\+Logger Class Reference}
+\hypertarget{classjournal_1_1ActionLogger}{}\label{classjournal_1_1ActionLogger}\index{journal::ActionLogger@{journal::ActionLogger}}
+
+
+Logs actions performed on domain entities using polymorphism.  
+
+
+
+
+{\ttfamily \#include $<$Action\+Logger.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classjournal_1_1ActionLogger_a24f619d8ba9a80fbd519146bb622947d}{Action\+Logger}} ()=default
+\item 
+\mbox{\hyperlink{classjournal_1_1ActionLogger_acad4075f203a301701cbf42e8ac1d6d7}{\texorpdfstring{$\sim$}{\string~}\+Action\+Logger}} ()=default
+\item 
+void \mbox{\hyperlink{classjournal_1_1ActionLogger_af65053e40c14e9a94f704730722d09b2}{log}} (const std\+::string \&action, const \mbox{\hyperlink{classjournal_1_1Entity}{Entity}} \&entity)
+\begin{DoxyCompactList}\small\item\em Record an action performed on any \doxylink{classjournal_1_1Entity}{Entity}. \end{DoxyCompactList}\item 
+const std\+::vector$<$ std\+::string $>$ \& \mbox{\hyperlink{classjournal_1_1ActionLogger_aa8f797e5470adc8b8b81ca7c71185975}{get\+\_\+history}} () const
+\begin{DoxyCompactList}\small\item\em Get all recorded log entries. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1ActionLogger_ac275a48398b2ab57434c270185bc5fc1}{clear}} ()
+\begin{DoxyCompactList}\small\item\em Clear the action history. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Logs actions performed on domain entities using polymorphism. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classjournal_1_1ActionLogger_a24f619d8ba9a80fbd519146bb622947d}\label{classjournal_1_1ActionLogger_a24f619d8ba9a80fbd519146bb622947d} 
+\index{journal::ActionLogger@{journal::ActionLogger}!ActionLogger@{ActionLogger}}
+\index{ActionLogger@{ActionLogger}!journal::ActionLogger@{journal::ActionLogger}}
+\doxysubsubsection{\texorpdfstring{ActionLogger()}{ActionLogger()}}
+{\footnotesize\ttfamily journal\+::\+Action\+Logger\+::\+Action\+Logger (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [default]}}
+
+\Hypertarget{classjournal_1_1ActionLogger_acad4075f203a301701cbf42e8ac1d6d7}\label{classjournal_1_1ActionLogger_acad4075f203a301701cbf42e8ac1d6d7} 
+\index{journal::ActionLogger@{journal::ActionLogger}!````~ActionLogger@{\texorpdfstring{$\sim$}{\string~}ActionLogger}}
+\index{````~ActionLogger@{\texorpdfstring{$\sim$}{\string~}ActionLogger}!journal::ActionLogger@{journal::ActionLogger}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}ActionLogger()}{\string~ActionLogger()}}
+{\footnotesize\ttfamily journal\+::\+Action\+Logger\+::\texorpdfstring{$\sim$}{\string~}\+Action\+Logger (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [default]}}
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classjournal_1_1ActionLogger_ac275a48398b2ab57434c270185bc5fc1}\label{classjournal_1_1ActionLogger_ac275a48398b2ab57434c270185bc5fc1} 
+\index{journal::ActionLogger@{journal::ActionLogger}!clear@{clear}}
+\index{clear@{clear}!journal::ActionLogger@{journal::ActionLogger}}
+\doxysubsubsection{\texorpdfstring{clear()}{clear()}}
+{\footnotesize\ttfamily void journal\+::\+Action\+Logger\+::clear (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Clear the action history. 
+
+\Hypertarget{classjournal_1_1ActionLogger_aa8f797e5470adc8b8b81ca7c71185975}\label{classjournal_1_1ActionLogger_aa8f797e5470adc8b8b81ca7c71185975} 
+\index{journal::ActionLogger@{journal::ActionLogger}!get\_history@{get\_history}}
+\index{get\_history@{get\_history}!journal::ActionLogger@{journal::ActionLogger}}
+\doxysubsubsection{\texorpdfstring{get\_history()}{get\_history()}}
+{\footnotesize\ttfamily const std\+::vector$<$ std\+::string $>$ \& journal\+::\+Action\+Logger\+::get\+\_\+history (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get all recorded log entries. 
+
+\begin{DoxyReturn}{Returns}
+const std\+::vector$<$std\+::string$>$\& List of formatted log messages 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1ActionLogger_af65053e40c14e9a94f704730722d09b2}\label{classjournal_1_1ActionLogger_af65053e40c14e9a94f704730722d09b2} 
+\index{journal::ActionLogger@{journal::ActionLogger}!log@{log}}
+\index{log@{log}!journal::ActionLogger@{journal::ActionLogger}}
+\doxysubsubsection{\texorpdfstring{log()}{log()}}
+{\footnotesize\ttfamily void journal\+::\+Action\+Logger\+::log (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{action,  }\item[{const \mbox{\hyperlink{classjournal_1_1Entity}{Entity}} \&}]{entity }\end{DoxyParamCaption})}
+
+
+
+Record an action performed on any \doxylink{classjournal_1_1Entity}{Entity}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em action} & Description of the action \\
+\hline
+{\em entity} & Polymorphic reference to the entity \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/core/\mbox{\hyperlink{ActionLogger_8h}{Action\+Logger.\+h}}\item 
+src/core/\mbox{\hyperlink{ActionLogger_8cpp}{Action\+Logger.\+cpp}}\end{DoxyCompactItemize}

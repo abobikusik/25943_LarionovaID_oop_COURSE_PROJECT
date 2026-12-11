@@ -1,0 +1,100 @@
+\doxysection{journal\+::ui\+::Analytics\+Tab Class Reference}
+\hypertarget{classjournal_1_1ui_1_1AnalyticsTab}{}\label{classjournal_1_1ui_1_1AnalyticsTab}\index{journal::ui::AnalyticsTab@{journal::ui::AnalyticsTab}}
+
+
+Tab widget for group/subject averages and overall student ranking.  
+
+
+
+
+{\ttfamily \#include $<$Analytics\+Tab.\+h$>$}
+
+
+
+Inheritance diagram for journal\+::ui\+::Analytics\+Tab\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=213pt]{classjournal_1_1ui_1_1AnalyticsTab__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for journal\+::ui\+::Analytics\+Tab\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=213pt]{classjournal_1_1ui_1_1AnalyticsTab__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Signals}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classjournal_1_1ui_1_1AnalyticsTab_a450633eb51f31eb68eb743b31e2f4690}{status\+\_\+message}} (const QString \&text)
+\begin{DoxyCompactList}\small\item\em Emitted to show a message in the status bar. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classjournal_1_1ui_1_1AnalyticsTab_a58951ccd9817518477b2a9625e9d871f}{Analytics\+Tab}} (\mbox{\hyperlink{classjournal_1_1JournalManager}{Journal\+Manager}} \&journal\+\_\+manager, QWidget \texorpdfstring{$\ast$}{*}parent=nullptr)
+\begin{DoxyCompactList}\small\item\em Constructs the tab and fills it with data. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1ui_1_1AnalyticsTab_a6144ccdc9d2236507622a69c030cb18d}{refresh}} ()
+\begin{DoxyCompactList}\small\item\em Reloads groups, students, subjects and the ranking table. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Tab widget for group/subject averages and overall student ranking. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classjournal_1_1ui_1_1AnalyticsTab_a58951ccd9817518477b2a9625e9d871f}\label{classjournal_1_1ui_1_1AnalyticsTab_a58951ccd9817518477b2a9625e9d871f} 
+\index{journal::ui::AnalyticsTab@{journal::ui::AnalyticsTab}!AnalyticsTab@{AnalyticsTab}}
+\index{AnalyticsTab@{AnalyticsTab}!journal::ui::AnalyticsTab@{journal::ui::AnalyticsTab}}
+\doxysubsubsection{\texorpdfstring{AnalyticsTab()}{AnalyticsTab()}}
+{\footnotesize\ttfamily journal\+::ui\+::\+Analytics\+Tab\+::\+Analytics\+Tab (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classjournal_1_1JournalManager}{Journal\+Manager}} \&}]{journal\+\_\+manager,  }\item[{QWidget \texorpdfstring{$\ast$}{*}}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Constructs the tab and fills it with data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em journal\+\_\+manager} & Reference to the \doxylink{classjournal_1_1JournalManager}{Journal\+Manager} instance \\
+\hline
+{\em parent} & Optional parent widget \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classjournal_1_1ui_1_1AnalyticsTab_a6144ccdc9d2236507622a69c030cb18d}\label{classjournal_1_1ui_1_1AnalyticsTab_a6144ccdc9d2236507622a69c030cb18d} 
+\index{journal::ui::AnalyticsTab@{journal::ui::AnalyticsTab}!refresh@{refresh}}
+\index{refresh@{refresh}!journal::ui::AnalyticsTab@{journal::ui::AnalyticsTab}}
+\doxysubsubsection{\texorpdfstring{refresh()}{refresh()}}
+{\footnotesize\ttfamily void journal\+::ui\+::\+Analytics\+Tab\+::refresh (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Reloads groups, students, subjects and the ranking table. 
+
+\Hypertarget{classjournal_1_1ui_1_1AnalyticsTab_a450633eb51f31eb68eb743b31e2f4690}\label{classjournal_1_1ui_1_1AnalyticsTab_a450633eb51f31eb68eb743b31e2f4690} 
+\index{journal::ui::AnalyticsTab@{journal::ui::AnalyticsTab}!status\_message@{status\_message}}
+\index{status\_message@{status\_message}!journal::ui::AnalyticsTab@{journal::ui::AnalyticsTab}}
+\doxysubsubsection{\texorpdfstring{status\_message}{status\_message}}
+{\footnotesize\ttfamily void journal\+::ui\+::\+Analytics\+Tab\+::status\+\_\+message (\begin{DoxyParamCaption}\item[{const QString \&}]{text }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Emitted to show a message in the status bar. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em text} & Message text \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/ui/\mbox{\hyperlink{AnalyticsTab_8h}{Analytics\+Tab.\+h}}\item 
+src/ui/\mbox{\hyperlink{AnalyticsTab_8cpp}{Analytics\+Tab.\+cpp}}\end{DoxyCompactItemize}

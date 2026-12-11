@@ -1,0 +1,218 @@
+\doxysection{journal\+::Entity Class Reference}
+\hypertarget{classjournal_1_1Entity}{}\label{classjournal_1_1Entity}\index{journal::Entity@{journal::Entity}}
+
+
+Base class for objects with an Id and a name.  
+
+
+
+
+{\ttfamily \#include $<$Entity.\+h$>$}
+
+
+
+Inheritance diagram for journal\+::Entity\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=284pt]{classjournal_1_1Entity__inherit__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classjournal_1_1Entity_a9e7be1d68c31fd605899f2254f7dc350}{Entity}} (int \mbox{\hyperlink{classjournal_1_1Entity_aed1968e4f94026db56bed9479233dfc9}{id}}=1, const std\+::string \&\mbox{\hyperlink{classjournal_1_1Entity_a3082a8e59f059576a5590ce1a47b50f2}{name}}="{}unknown"{})
+\begin{DoxyCompactList}\small\item\em Construct a new \doxylink{classjournal_1_1Entity}{Entity} object. \end{DoxyCompactList}\item 
+virtual \mbox{\hyperlink{classjournal_1_1Entity_a9f089dbb8bf9d891e3fdc1847280a4f8}{\texorpdfstring{$\sim$}{\string~}\+Entity}} ()=default
+\begin{DoxyCompactList}\small\item\em Default virtual destructor. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classjournal_1_1Entity_a6f1c36c2630e59d942262896a470ebef}{get\+\_\+id}} () const
+\begin{DoxyCompactList}\small\item\em Get the id of the \doxylink{classjournal_1_1Entity}{Entity}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1Entity_a64cacb82b52a452e9f39786fa99ff139}{set\+\_\+id}} (int new\+\_\+id)
+\begin{DoxyCompactList}\small\item\em Set a new Id of the \doxylink{classjournal_1_1Entity}{Entity}. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classjournal_1_1Entity_a9fb497b4be8551d624415c88c95185b3}{get\+\_\+name}} () const
+\begin{DoxyCompactList}\small\item\em Get the name of the \doxylink{classjournal_1_1Entity}{Entity}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1Entity_add80e36f2d62bf54f138510ad0b2cc9a}{set\+\_\+name}} (const std\+::string \&new\+\_\+name)
+\begin{DoxyCompactList}\small\item\em Set a new name of the \doxylink{classjournal_1_1Entity}{Entity}. \end{DoxyCompactList}\item 
+virtual std\+::string \mbox{\hyperlink{classjournal_1_1Entity_a69475761be6d5fdb99fd9fde95eb031d}{get\+\_\+type}} () const =0
+\begin{DoxyCompactList}\small\item\em Get the runtime type name of the entity. \end{DoxyCompactList}\item 
+virtual std\+::string \mbox{\hyperlink{classjournal_1_1Entity_a7ee9350a9a47c476b58f0daeccfea78f}{to\+\_\+string}} () const =0
+\begin{DoxyCompactList}\small\item\em Get a string representation of the entity. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classjournal_1_1Entity_aed1968e4f94026db56bed9479233dfc9}{id}}
+\begin{DoxyCompactList}\small\item\em Unique Id of the entity. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classjournal_1_1Entity_a3082a8e59f059576a5590ce1a47b50f2}{name}}
+\begin{DoxyCompactList}\small\item\em Name of the entity. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Base class for objects with an Id and a name. 
+
+Provides common fields and methods for entities (\doxylink{classjournal_1_1Student}{Student}, \doxylink{classjournal_1_1Subject}{Subject}) 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classjournal_1_1Entity_a9e7be1d68c31fd605899f2254f7dc350}\label{classjournal_1_1Entity_a9e7be1d68c31fd605899f2254f7dc350} 
+\index{journal::Entity@{journal::Entity}!Entity@{Entity}}
+\index{Entity@{Entity}!journal::Entity@{journal::Entity}}
+\doxysubsubsection{\texorpdfstring{Entity()}{Entity()}}
+{\footnotesize\ttfamily journal\+::\+Entity\+::\+Entity (\begin{DoxyParamCaption}\item[{int}]{id = {\ttfamily 1},  }\item[{const std\+::string \&}]{name = {\ttfamily "{}unknown"{}} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Construct a new \doxylink{classjournal_1_1Entity}{Entity} object. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & Unique Id (must be graeter than 0) \\
+\hline
+{\em name} & Name of the entity (not empty) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If the Id or name is not valid \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classjournal_1_1Entity_a9f089dbb8bf9d891e3fdc1847280a4f8}\label{classjournal_1_1Entity_a9f089dbb8bf9d891e3fdc1847280a4f8} 
+\index{journal::Entity@{journal::Entity}!````~Entity@{\texorpdfstring{$\sim$}{\string~}Entity}}
+\index{````~Entity@{\texorpdfstring{$\sim$}{\string~}Entity}!journal::Entity@{journal::Entity}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Entity()}{\string~Entity()}}
+{\footnotesize\ttfamily virtual journal\+::\+Entity\+::\texorpdfstring{$\sim$}{\string~}\+Entity (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}, {\ttfamily [default]}}
+
+
+
+Default virtual destructor. 
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classjournal_1_1Entity_a6f1c36c2630e59d942262896a470ebef}\label{classjournal_1_1Entity_a6f1c36c2630e59d942262896a470ebef} 
+\index{journal::Entity@{journal::Entity}!get\_id@{get\_id}}
+\index{get\_id@{get\_id}!journal::Entity@{journal::Entity}}
+\doxysubsubsection{\texorpdfstring{get\_id()}{get\_id()}}
+{\footnotesize\ttfamily int journal\+::\+Entity\+::get\+\_\+id (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the id of the \doxylink{classjournal_1_1Entity}{Entity}. 
+
+\begin{DoxyReturn}{Returns}
+int \doxylink{classjournal_1_1Entity}{Entity} Id 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1Entity_a9fb497b4be8551d624415c88c95185b3}\label{classjournal_1_1Entity_a9fb497b4be8551d624415c88c95185b3} 
+\index{journal::Entity@{journal::Entity}!get\_name@{get\_name}}
+\index{get\_name@{get\_name}!journal::Entity@{journal::Entity}}
+\doxysubsubsection{\texorpdfstring{get\_name()}{get\_name()}}
+{\footnotesize\ttfamily std\+::string journal\+::\+Entity\+::get\+\_\+name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the name of the \doxylink{classjournal_1_1Entity}{Entity}. 
+
+\begin{DoxyReturn}{Returns}
+std\+::string \doxylink{classjournal_1_1Entity}{Entity} name 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1Entity_a69475761be6d5fdb99fd9fde95eb031d}\label{classjournal_1_1Entity_a69475761be6d5fdb99fd9fde95eb031d} 
+\index{journal::Entity@{journal::Entity}!get\_type@{get\_type}}
+\index{get\_type@{get\_type}!journal::Entity@{journal::Entity}}
+\doxysubsubsection{\texorpdfstring{get\_type()}{get\_type()}}
+{\footnotesize\ttfamily virtual std\+::string journal\+::\+Entity\+::get\+\_\+type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Get the runtime type name of the entity. 
+
+\begin{DoxyReturn}{Returns}
+std\+::string \doxylink{classjournal_1_1Entity}{Entity} type 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{classjournal_1_1Student_a2a173238c55155369c1a65586ecbd9d2}{journal\+::\+Student}}, and \mbox{\hyperlink{classjournal_1_1Subject_a6a7aefaa2e6ace3d9b447e6d0b0ce275}{journal\+::\+Subject}}.
+
+\Hypertarget{classjournal_1_1Entity_a64cacb82b52a452e9f39786fa99ff139}\label{classjournal_1_1Entity_a64cacb82b52a452e9f39786fa99ff139} 
+\index{journal::Entity@{journal::Entity}!set\_id@{set\_id}}
+\index{set\_id@{set\_id}!journal::Entity@{journal::Entity}}
+\doxysubsubsection{\texorpdfstring{set\_id()}{set\_id()}}
+{\footnotesize\ttfamily void journal\+::\+Entity\+::set\+\_\+id (\begin{DoxyParamCaption}\item[{int}]{new\+\_\+id }\end{DoxyParamCaption})}
+
+
+
+Set a new Id of the \doxylink{classjournal_1_1Entity}{Entity}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em new\+\_\+id} & New Id (must be graeter than 0) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If the new Id is not valid \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classjournal_1_1Entity_add80e36f2d62bf54f138510ad0b2cc9a}\label{classjournal_1_1Entity_add80e36f2d62bf54f138510ad0b2cc9a} 
+\index{journal::Entity@{journal::Entity}!set\_name@{set\_name}}
+\index{set\_name@{set\_name}!journal::Entity@{journal::Entity}}
+\doxysubsubsection{\texorpdfstring{set\_name()}{set\_name()}}
+{\footnotesize\ttfamily void journal\+::\+Entity\+::set\+\_\+name (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{new\+\_\+name }\end{DoxyParamCaption})}
+
+
+
+Set a new name of the \doxylink{classjournal_1_1Entity}{Entity}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em new\+\_\+name} & New name (not empty) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If the new name is not valid \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classjournal_1_1Entity_a7ee9350a9a47c476b58f0daeccfea78f}\label{classjournal_1_1Entity_a7ee9350a9a47c476b58f0daeccfea78f} 
+\index{journal::Entity@{journal::Entity}!to\_string@{to\_string}}
+\index{to\_string@{to\_string}!journal::Entity@{journal::Entity}}
+\doxysubsubsection{\texorpdfstring{to\_string()}{to\_string()}}
+{\footnotesize\ttfamily virtual std\+::string journal\+::\+Entity\+::to\+\_\+string (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Get a string representation of the entity. 
+
+\begin{DoxyReturn}{Returns}
+std\+::string Formatted entity description 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{classjournal_1_1Student_abaef7ee04f46f875db832ef806670da6}{journal\+::\+Student}}, and \mbox{\hyperlink{classjournal_1_1Subject_ac228b9650a680ba2b1b97df6a3739f33}{journal\+::\+Subject}}.
+
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classjournal_1_1Entity_aed1968e4f94026db56bed9479233dfc9}\label{classjournal_1_1Entity_aed1968e4f94026db56bed9479233dfc9} 
+\index{journal::Entity@{journal::Entity}!id@{id}}
+\index{id@{id}!journal::Entity@{journal::Entity}}
+\doxysubsubsection{\texorpdfstring{id}{id}}
+{\footnotesize\ttfamily int journal\+::\+Entity\+::id\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+Unique Id of the entity. 
+
+\Hypertarget{classjournal_1_1Entity_a3082a8e59f059576a5590ce1a47b50f2}\label{classjournal_1_1Entity_a3082a8e59f059576a5590ce1a47b50f2} 
+\index{journal::Entity@{journal::Entity}!name@{name}}
+\index{name@{name}!journal::Entity@{journal::Entity}}
+\doxysubsubsection{\texorpdfstring{name}{name}}
+{\footnotesize\ttfamily std\+::string journal\+::\+Entity\+::name\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+Name of the entity. 
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/models/\mbox{\hyperlink{Entity_8h}{Entity.\+h}}\item 
+src/models/\mbox{\hyperlink{Entity_8cpp}{Entity.\+cpp}}\end{DoxyCompactItemize}

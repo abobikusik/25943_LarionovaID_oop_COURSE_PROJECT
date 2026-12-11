@@ -1,0 +1,12 @@
+<map id="src/storage/JsonStorage.h" name="src/storage/JsonStorage.h">
+<area shape="rect" id="Node000001" title="Header file for the JsonStorage class." alt="" coords="30,5,216,31"/>
+<area shape="rect" id="Node000002" href="$main_8cpp.html" title="Application entry point for the Electronic Journal GUI." alt="" coords="22,152,128,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="66,38,36,55,12,80,9,90,9,99,19,118,37,136,57,150,54,154,33,140,15,121,4,100,3,89,8,77,32,51,63,34"/>
+<area shape="rect" id="Node000003" href="$JsonStorage_8cpp.html" title=" " alt="" coords="22,79,224,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="126,44,126,79,120,79,120,44"/>
+<area shape="rect" id="Node000004" href="$MainWindow_8h.html" title="Header file for the MainWindow class." alt="" coords="249,79,405,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="170,33,295,76,293,81,168,38"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="274,110,117,154,115,149,273,105"/>
+<area shape="rect" id="Node000005" href="$MainWindow_8cpp.html" title=" " alt="" coords="242,152,412,177"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="330,118,330,152,324,152,324,118"/>
+</map>

@@ -1,0 +1,93 @@
+\doxysection{journal\+::Json\+Storage Class Reference}
+\hypertarget{classjournal_1_1JsonStorage}{}\label{classjournal_1_1JsonStorage}\index{journal::JsonStorage@{journal::JsonStorage}}
+
+
+Saves and loads journal data using JSON.  
+
+
+
+
+{\ttfamily \#include $<$Json\+Storage.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classjournal_1_1JsonStorage_a94689ed991e523dc3ed6e742bf09b581}{Json\+Storage}} ()=default
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classjournal_1_1JsonStorage_a734ede6084bb37528c52964a224db45e}{\texorpdfstring{$\sim$}{\string~}\+Json\+Storage}} ()=default
+\begin{DoxyCompactList}\small\item\em Default destuctor. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1JsonStorage_ad6c4aa9d23ea240a150eac18efca83e5}{save}} (const \mbox{\hyperlink{classjournal_1_1JournalManager}{Journal\+Manager}} \&manager, const std\+::string \&file\+\_\+path) const
+\begin{DoxyCompactList}\small\item\em Saves all journal data to a JSON file. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1JsonStorage_a02db79bd0284b006eac71f077a6dbcaf}{load}} (\mbox{\hyperlink{classjournal_1_1JournalManager}{Journal\+Manager}} \&manager, const std\+::string \&file\+\_\+path) const
+\begin{DoxyCompactList}\small\item\em Loads journal data from a JSON file into \doxylink{classjournal_1_1JournalManager}{Journal\+Manager}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Saves and loads journal data using JSON. 
+
+Controls file input and output for students, subjects and grades managed by journal\+Manager 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classjournal_1_1JsonStorage_a94689ed991e523dc3ed6e742bf09b581}\label{classjournal_1_1JsonStorage_a94689ed991e523dc3ed6e742bf09b581} 
+\index{journal::JsonStorage@{journal::JsonStorage}!JsonStorage@{JsonStorage}}
+\index{JsonStorage@{JsonStorage}!journal::JsonStorage@{journal::JsonStorage}}
+\doxysubsubsection{\texorpdfstring{JsonStorage()}{JsonStorage()}}
+{\footnotesize\ttfamily journal\+::\+Json\+Storage\+::\+Json\+Storage (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [default]}}
+
+
+
+Default constructor. 
+
+\Hypertarget{classjournal_1_1JsonStorage_a734ede6084bb37528c52964a224db45e}\label{classjournal_1_1JsonStorage_a734ede6084bb37528c52964a224db45e} 
+\index{journal::JsonStorage@{journal::JsonStorage}!````~JsonStorage@{\texorpdfstring{$\sim$}{\string~}JsonStorage}}
+\index{````~JsonStorage@{\texorpdfstring{$\sim$}{\string~}JsonStorage}!journal::JsonStorage@{journal::JsonStorage}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}JsonStorage()}{\string~JsonStorage()}}
+{\footnotesize\ttfamily journal\+::\+Json\+Storage\+::\texorpdfstring{$\sim$}{\string~}\+Json\+Storage (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [default]}}
+
+
+
+Default destuctor. 
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classjournal_1_1JsonStorage_a02db79bd0284b006eac71f077a6dbcaf}\label{classjournal_1_1JsonStorage_a02db79bd0284b006eac71f077a6dbcaf} 
+\index{journal::JsonStorage@{journal::JsonStorage}!load@{load}}
+\index{load@{load}!journal::JsonStorage@{journal::JsonStorage}}
+\doxysubsubsection{\texorpdfstring{load()}{load()}}
+{\footnotesize\ttfamily void journal\+::\+Json\+Storage\+::load (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classjournal_1_1JournalManager}{Journal\+Manager}} \&}]{manager,  }\item[{const std\+::string \&}]{file\+\_\+path }\end{DoxyParamCaption}) const}
+
+
+
+Loads journal data from a JSON file into \doxylink{classjournal_1_1JournalManager}{Journal\+Manager}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em manager} & \doxylink{classjournal_1_1JournalManager}{Journal\+Manager} object to fill with loaded data \\
+\hline
+{\em file\+\_\+path} & Path to the input JSON file \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classjournal_1_1JsonStorage_ad6c4aa9d23ea240a150eac18efca83e5}\label{classjournal_1_1JsonStorage_ad6c4aa9d23ea240a150eac18efca83e5} 
+\index{journal::JsonStorage@{journal::JsonStorage}!save@{save}}
+\index{save@{save}!journal::JsonStorage@{journal::JsonStorage}}
+\doxysubsubsection{\texorpdfstring{save()}{save()}}
+{\footnotesize\ttfamily void journal\+::\+Json\+Storage\+::save (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classjournal_1_1JournalManager}{Journal\+Manager}} \&}]{manager,  }\item[{const std\+::string \&}]{file\+\_\+path }\end{DoxyParamCaption}) const}
+
+
+
+Saves all journal data to a JSON file. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em manager} & \doxylink{classjournal_1_1JournalManager}{Journal\+Manager} object that contains the data to save \\
+\hline
+{\em file\+\_\+path} & Path to the output JSON file \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/storage/\mbox{\hyperlink{JsonStorage_8h}{Json\+Storage.\+h}}\item 
+src/storage/\mbox{\hyperlink{JsonStorage_8cpp}{Json\+Storage.\+cpp}}\end{DoxyCompactItemize}

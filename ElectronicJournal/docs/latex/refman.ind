@@ -1,0 +1,396 @@
+\begin{theindex}
+
+  \item {\texorpdfstring{$\sim$}{\string~}ActionLogger}
+    \subitem {journal::ActionLogger}, \hyperpage{15}
+  \item {\texorpdfstring{$\sim$}{\string~}Entity}
+    \subitem {journal::Entity}, \hyperpage{20}
+  \item {\texorpdfstring{$\sim$}{\string~}Grade}
+    \subitem {journal::Grade}, \hyperpage{24}
+  \item {\texorpdfstring{$\sim$}{\string~}JournalManager}
+    \subitem {journal::JournalManager}, \hyperpage{32}
+  \item {\texorpdfstring{$\sim$}{\string~}JsonStorage}
+    \subitem {journal::JsonStorage}, \hyperpage{41}
+  \item {\texorpdfstring{$\sim$}{\string~}MainWindow}
+    \subitem {journal::ui::MainWindow}, \hyperpage{44}
+  \item {\texorpdfstring{$\sim$}{\string~}Student}
+    \subitem {journal::Student}, \hyperpage{47}
+  \item {\texorpdfstring{$\sim$}{\string~}Subject}
+    \subitem {journal::Subject}, \hyperpage{52}
+
+  \indexspace
+
+  \item {ActionLogger}
+    \subitem {journal::ActionLogger}, \hyperpage{15}
+  \item {add\_grade}
+    \subitem {journal::JournalManager}, \hyperpage{32}
+  \item {add\_student}
+    \subitem {journal::JournalManager}, \hyperpage{33}
+  \item {add\_subject}
+    \subitem {journal::JournalManager}, \hyperpage{33}
+  \item {AnalyticsTab}
+    \subitem {journal::ui::AnalyticsTab}, \hyperpage{18}
+
+  \indexspace
+
+  \item {clear}
+    \subitem {journal::ActionLogger}, \hyperpage{16}
+  \item {closeEvent}
+    \subitem {journal::ui::MainWindow}, \hyperpage{44}
+  \item {configure\_modern\_table}
+    \subitem {journal::ui::helpers}, \hyperpage{10}
+  \item {create\_grade\_badge\_item}
+    \subitem {journal::ui::helpers}, \hyperpage{10}
+
+  \indexspace
+
+  \item {data\_changed}
+    \subitem {journal::ui::GradesTab}, \hyperpage{28}
+    \subitem {journal::ui::StudentsTab}, \hyperpage{50}
+    \subitem {journal::ui::SubjectsTab}, \hyperpage{55}
+  \item {delete\_grade}
+    \subitem {journal::JournalManager}, \hyperpage{34}
+  \item {delete\_student}
+    \subitem {journal::JournalManager}, \hyperpage{34}
+  \item {delete\_subject}
+    \subitem {journal::JournalManager}, \hyperpage{34}
+
+  \indexspace
+
+  \item {Entity}
+    \subitem {journal::Entity}, \hyperpage{20}
+
+  \indexspace
+
+  \item {filter\_table}
+    \subitem {journal::ui::helpers}, \hyperpage{11}
+  \item {find\_student}
+    \subitem {journal::JournalManager}, \hyperpage{35}
+  \item {find\_subject}
+    \subitem {journal::JournalManager}, \hyperpage{35}
+
+  \indexspace
+
+  \item {get\_action\_history}
+    \subitem {journal::JournalManager}, \hyperpage{35}
+  \item {get\_all\_grades}
+    \subitem {journal::JournalManager}, \hyperpage{36}
+  \item {get\_all\_students}
+    \subitem {journal::JournalManager}, \hyperpage{36}
+  \item {get\_all\_subjects}
+    \subitem {journal::JournalManager}, \hyperpage{36}
+  \item {get\_date}
+    \subitem {journal::Grade}, \hyperpage{24}
+  \item {get\_grades\_by\_student}
+    \subitem {journal::JournalManager}, \hyperpage{36}
+  \item {get\_grades\_by\_student\_and\_subject}
+    \subitem {journal::JournalManager}, \hyperpage{37}
+  \item {get\_group}
+    \subitem {journal::Student}, \hyperpage{47}
+  \item {get\_group\_avg\_grade}
+    \subitem {journal::JournalManager}, \hyperpage{37}
+  \item {get\_history}
+    \subitem {journal::ActionLogger}, \hyperpage{16}
+  \item {get\_hours}
+    \subitem {journal::Subject}, \hyperpage{52}
+  \item {get\_id}
+    \subitem {journal::Entity}, \hyperpage{20}
+    \subitem {journal::Grade}, \hyperpage{24}
+  \item {get\_last\_action}
+    \subitem {journal::JournalManager}, \hyperpage{37}
+  \item {get\_main\_stylesheet}
+    \subitem {journal::ui::styles}, \hyperpage{11}
+  \item {get\_name}
+    \subitem {journal::Entity}, \hyperpage{20}
+  \item {get\_next\_grade\_id}
+    \subitem {journal::JournalManager}, \hyperpage{37}
+  \item {get\_next\_student\_id}
+    \subitem {journal::JournalManager}, \hyperpage{38}
+  \item {get\_next\_subject\_id}
+    \subitem {journal::JournalManager}, \hyperpage{38}
+  \item {get\_overall\_avg\_grade}
+    \subitem {journal::JournalManager}, \hyperpage{38}
+  \item {get\_student\_avg\_grade}
+    \subitem {journal::JournalManager}, \hyperpage{38}
+  \item {get\_student\_id}
+    \subitem {journal::Grade}, \hyperpage{24}
+  \item {get\_student\_subject\_avg\_grade}
+    \subitem {journal::JournalManager}, \hyperpage{39}
+  \item {get\_students\_ranking}
+    \subitem {journal::JournalManager}, \hyperpage{39}
+  \item {get\_subject\_id}
+    \subitem {journal::Grade}, \hyperpage{24}
+  \item {get\_type}
+    \subitem {journal::Entity}, \hyperpage{20}
+    \subitem {journal::Student}, \hyperpage{47}
+    \subitem {journal::Subject}, \hyperpage{52}
+  \item {get\_value}
+    \subitem {journal::Grade}, \hyperpage{25}
+  \item {Grade}
+    \subitem {journal::Grade}, \hyperpage{23}
+  \item {GradesTab}
+    \subitem {journal::ui::GradesTab}, \hyperpage{28}
+  \item {GroupSheetTab}
+    \subitem {journal::ui::GroupSheetTab}, \hyperpage{30}
+
+  \indexspace
+
+  \item {id}
+    \subitem {journal::Entity}, \hyperpage{22}
+
+  \indexspace
+
+  \item {journal}, \hyperpage{9}
+  \item {journal::ActionLogger}, \hyperpage{15}
+    \subitem {\texorpdfstring{$\sim$}{\string~}ActionLogger}, 
+		\hyperpage{15}
+    \subitem {ActionLogger}, \hyperpage{15}
+    \subitem {clear}, \hyperpage{16}
+    \subitem {get\_history}, \hyperpage{16}
+    \subitem {log}, \hyperpage{16}
+  \item {journal::Entity}, \hyperpage{18}
+    \subitem {\texorpdfstring{$\sim$}{\string~}Entity}, \hyperpage{20}
+    \subitem {Entity}, \hyperpage{20}
+    \subitem {get\_id}, \hyperpage{20}
+    \subitem {get\_name}, \hyperpage{20}
+    \subitem {get\_type}, \hyperpage{20}
+    \subitem {id}, \hyperpage{22}
+    \subitem {name}, \hyperpage{22}
+    \subitem {set\_id}, \hyperpage{21}
+    \subitem {set\_name}, \hyperpage{21}
+    \subitem {to\_string}, \hyperpage{21}
+  \item {journal::Grade}, \hyperpage{22}
+    \subitem {\texorpdfstring{$\sim$}{\string~}Grade}, \hyperpage{24}
+    \subitem {get\_date}, \hyperpage{24}
+    \subitem {get\_id}, \hyperpage{24}
+    \subitem {get\_student\_id}, \hyperpage{24}
+    \subitem {get\_subject\_id}, \hyperpage{24}
+    \subitem {get\_value}, \hyperpage{25}
+    \subitem {Grade}, \hyperpage{23}
+    \subitem {set\_date}, \hyperpage{25}
+    \subitem {set\_id}, \hyperpage{25}
+    \subitem {set\_student\_id}, \hyperpage{26}
+    \subitem {set\_subject\_id}, \hyperpage{26}
+    \subitem {set\_value}, \hyperpage{26}
+  \item {journal::JournalManager}, \hyperpage{30}
+    \subitem {\texorpdfstring{$\sim$}{\string~}JournalManager}, 
+		\hyperpage{32}
+    \subitem {add\_grade}, \hyperpage{32}
+    \subitem {add\_student}, \hyperpage{33}
+    \subitem {add\_subject}, \hyperpage{33}
+    \subitem {delete\_grade}, \hyperpage{34}
+    \subitem {delete\_student}, \hyperpage{34}
+    \subitem {delete\_subject}, \hyperpage{34}
+    \subitem {find\_student}, \hyperpage{35}
+    \subitem {find\_subject}, \hyperpage{35}
+    \subitem {get\_action\_history}, \hyperpage{35}
+    \subitem {get\_all\_grades}, \hyperpage{36}
+    \subitem {get\_all\_students}, \hyperpage{36}
+    \subitem {get\_all\_subjects}, \hyperpage{36}
+    \subitem {get\_grades\_by\_student}, \hyperpage{36}
+    \subitem {get\_grades\_by\_student\_and\_subject}, \hyperpage{37}
+    \subitem {get\_group\_avg\_grade}, \hyperpage{37}
+    \subitem {get\_last\_action}, \hyperpage{37}
+    \subitem {get\_next\_grade\_id}, \hyperpage{37}
+    \subitem {get\_next\_student\_id}, \hyperpage{38}
+    \subitem {get\_next\_subject\_id}, \hyperpage{38}
+    \subitem {get\_overall\_avg\_grade}, \hyperpage{38}
+    \subitem {get\_student\_avg\_grade}, \hyperpage{38}
+    \subitem {get\_student\_subject\_avg\_grade}, \hyperpage{39}
+    \subitem {get\_students\_ranking}, \hyperpage{39}
+    \subitem {JournalManager}, \hyperpage{32}
+    \subitem {load\_data}, \hyperpage{39}
+    \subitem {update\_student}, \hyperpage{40}
+    \subitem {update\_subject}, \hyperpage{40}
+  \item {journal::JsonStorage}, \hyperpage{41}
+    \subitem {\texorpdfstring{$\sim$}{\string~}JsonStorage}, 
+		\hyperpage{41}
+    \subitem {JsonStorage}, \hyperpage{41}
+    \subitem {load}, \hyperpage{42}
+    \subitem {save}, \hyperpage{42}
+  \item {journal::Student}, \hyperpage{44}
+    \subitem {\texorpdfstring{$\sim$}{\string~}Student}, \hyperpage{47}
+    \subitem {get\_group}, \hyperpage{47}
+    \subitem {get\_type}, \hyperpage{47}
+    \subitem {set\_group}, \hyperpage{47}
+    \subitem {Student}, \hyperpage{46}
+    \subitem {to\_string}, \hyperpage{48}
+  \item {journal::Subject}, \hyperpage{50}
+    \subitem {\texorpdfstring{$\sim$}{\string~}Subject}, \hyperpage{52}
+    \subitem {get\_hours}, \hyperpage{52}
+    \subitem {get\_type}, \hyperpage{52}
+    \subitem {set\_hours}, \hyperpage{53}
+    \subitem {Subject}, \hyperpage{52}
+    \subitem {to\_string}, \hyperpage{53}
+  \item {journal::ui}, \hyperpage{9}
+  \item {journal::ui::AnalyticsTab}, \hyperpage{16}
+    \subitem {AnalyticsTab}, \hyperpage{18}
+    \subitem {refresh}, \hyperpage{18}
+    \subitem {status\_message}, \hyperpage{18}
+  \item {journal::ui::GradesTab}, \hyperpage{27}
+    \subitem {data\_changed}, \hyperpage{28}
+    \subitem {GradesTab}, \hyperpage{28}
+    \subitem {refresh}, \hyperpage{28}
+    \subitem {status\_message}, \hyperpage{28}
+  \item {journal::ui::GroupSheetTab}, \hyperpage{29}
+    \subitem {GroupSheetTab}, \hyperpage{30}
+    \subitem {refresh}, \hyperpage{30}
+  \item {journal::ui::helpers}, \hyperpage{10}
+    \subitem {configure\_modern\_table}, \hyperpage{10}
+    \subitem {create\_grade\_badge\_item}, \hyperpage{10}
+    \subitem {filter\_table}, \hyperpage{11}
+  \item {journal::ui::MainWindow}, \hyperpage{42}
+    \subitem {\texorpdfstring{$\sim$}{\string~}MainWindow}, 
+		\hyperpage{44}
+    \subitem {closeEvent}, \hyperpage{44}
+    \subitem {MainWindow}, \hyperpage{44}
+  \item {journal::ui::StudentsTab}, \hyperpage{48}
+    \subitem {data\_changed}, \hyperpage{50}
+    \subitem {refresh}, \hyperpage{50}
+    \subitem {status\_message}, \hyperpage{50}
+    \subitem {StudentsTab}, \hyperpage{49}
+  \item {journal::ui::styles}, \hyperpage{11}
+    \subitem {get\_main\_stylesheet}, \hyperpage{11}
+  \item {journal::ui::SubjectsTab}, \hyperpage{54}
+    \subitem {data\_changed}, \hyperpage{55}
+    \subitem {refresh}, \hyperpage{55}
+    \subitem {status\_message}, \hyperpage{55}
+    \subitem {SubjectsTab}, \hyperpage{55}
+  \item {journal::validation}, \hyperpage{12}
+    \subitem {validate\_date}, \hyperpage{12}
+    \subitem {validate\_grade\_value}, \hyperpage{12}
+    \subitem {validate\_hours}, \hyperpage{12}
+    \subitem {validate\_id}, \hyperpage{13}
+    \subitem {validate\_non\_empty\_str}, \hyperpage{13}
+  \item {JournalManager}
+    \subitem {journal::JournalManager}, \hyperpage{32}
+  \item {JsonStorage}
+    \subitem {journal::JsonStorage}, \hyperpage{41}
+
+  \indexspace
+
+  \item {load}
+    \subitem {journal::JsonStorage}, \hyperpage{42}
+  \item {load\_data}
+    \subitem {journal::JournalManager}, \hyperpage{39}
+  \item {log}
+    \subitem {journal::ActionLogger}, \hyperpage{16}
+
+  \indexspace
+
+  \item {main}
+    \subitem {main.cpp}, \hyperpage{62}
+  \item {main.cpp}
+    \subitem {main}, \hyperpage{62}
+  \item {MainWindow}
+    \subitem {journal::ui::MainWindow}, \hyperpage{44}
+
+  \indexspace
+
+  \item {name}
+    \subitem {journal::Entity}, \hyperpage{22}
+
+  \indexspace
+
+  \item {refresh}
+    \subitem {journal::ui::AnalyticsTab}, \hyperpage{18}
+    \subitem {journal::ui::GradesTab}, \hyperpage{28}
+    \subitem {journal::ui::GroupSheetTab}, \hyperpage{30}
+    \subitem {journal::ui::StudentsTab}, \hyperpage{50}
+    \subitem {journal::ui::SubjectsTab}, \hyperpage{55}
+
+  \indexspace
+
+  \item {save}
+    \subitem {journal::JsonStorage}, \hyperpage{42}
+  \item {set\_date}
+    \subitem {journal::Grade}, \hyperpage{25}
+  \item {set\_group}
+    \subitem {journal::Student}, \hyperpage{47}
+  \item {set\_hours}
+    \subitem {journal::Subject}, \hyperpage{53}
+  \item {set\_id}
+    \subitem {journal::Entity}, \hyperpage{21}
+    \subitem {journal::Grade}, \hyperpage{25}
+  \item {set\_name}
+    \subitem {journal::Entity}, \hyperpage{21}
+  \item {set\_student\_id}
+    \subitem {journal::Grade}, \hyperpage{26}
+  \item {set\_subject\_id}
+    \subitem {journal::Grade}, \hyperpage{26}
+  \item {set\_value}
+    \subitem {journal::Grade}, \hyperpage{26}
+  \item {src/core/ActionLogger.cpp}, \hyperpage{57}
+  \item {src/core/ActionLogger.h}, \hyperpage{57}, \hyperpage{59}
+  \item {src/core/JournalManager.cpp}, \hyperpage{59}
+  \item {src/core/JournalManager.h}, \hyperpage{60, 61}
+  \item {src/main.cpp}, \hyperpage{62}
+  \item {src/models/Entity.cpp}, \hyperpage{62}
+  \item {src/models/Entity.h}, \hyperpage{63, 64}
+  \item {src/models/Grade.cpp}, \hyperpage{65}
+  \item {src/models/Grade.h}, \hyperpage{65, 66}
+  \item {src/models/Student.cpp}, \hyperpage{67}
+  \item {src/models/Student.h}, \hyperpage{67}, \hyperpage{69}
+  \item {src/models/Subject.cpp}, \hyperpage{69}
+  \item {src/models/Subject.h}, \hyperpage{70, 71}
+  \item {src/models/Validation.cpp}, \hyperpage{71}
+  \item {src/models/Validation.h}, \hyperpage{72, 73}
+  \item {src/storage/JsonStorage.cpp}, \hyperpage{73}
+  \item {src/storage/JsonStorage.h}, \hyperpage{74, 75}
+  \item {src/ui/AnalyticsTab.cpp}, \hyperpage{75}
+  \item {src/ui/AnalyticsTab.h}, \hyperpage{76, 77}
+  \item {src/ui/AppStyles.cpp}, \hyperpage{78}
+  \item {src/ui/AppStyles.h}, \hyperpage{78, 79}
+  \item {src/ui/GradesTab.cpp}, \hyperpage{80}
+  \item {src/ui/GradesTab.h}, \hyperpage{80, 81}
+  \item {src/ui/GroupSheetTab.cpp}, \hyperpage{82}
+  \item {src/ui/GroupSheetTab.h}, \hyperpage{82}, \hyperpage{84}
+  \item {src/ui/MainWindow.cpp}, \hyperpage{84}
+  \item {src/ui/MainWindow.h}, \hyperpage{85, 86}
+  \item {src/ui/StudentsTab.cpp}, \hyperpage{87}
+  \item {src/ui/StudentsTab.h}, \hyperpage{87, 88}
+  \item {src/ui/SubjectsTab.cpp}, \hyperpage{89}
+  \item {src/ui/SubjectsTab.h}, \hyperpage{89}, \hyperpage{91}
+  \item {src/ui/UiHelpers.cpp}, \hyperpage{91}
+  \item {src/ui/UiHelpers.h}, \hyperpage{92, 93}
+  \item {status\_message}
+    \subitem {journal::ui::AnalyticsTab}, \hyperpage{18}
+    \subitem {journal::ui::GradesTab}, \hyperpage{28}
+    \subitem {journal::ui::StudentsTab}, \hyperpage{50}
+    \subitem {journal::ui::SubjectsTab}, \hyperpage{55}
+  \item {Student}
+    \subitem {journal::Student}, \hyperpage{46}
+  \item {StudentsTab}
+    \subitem {journal::ui::StudentsTab}, \hyperpage{49}
+  \item {Subject}
+    \subitem {journal::Subject}, \hyperpage{52}
+  \item {SubjectsTab}
+    \subitem {journal::ui::SubjectsTab}, \hyperpage{55}
+
+  \indexspace
+
+  \item {to\_string}
+    \subitem {journal::Entity}, \hyperpage{21}
+    \subitem {journal::Student}, \hyperpage{48}
+    \subitem {journal::Subject}, \hyperpage{53}
+
+  \indexspace
+
+  \item {update\_student}
+    \subitem {journal::JournalManager}, \hyperpage{40}
+  \item {update\_subject}
+    \subitem {journal::JournalManager}, \hyperpage{40}
+
+  \indexspace
+
+  \item {validate\_date}
+    \subitem {journal::validation}, \hyperpage{12}
+  \item {validate\_grade\_value}
+    \subitem {journal::validation}, \hyperpage{12}
+  \item {validate\_hours}
+    \subitem {journal::validation}, \hyperpage{12}
+  \item {validate\_id}
+    \subitem {journal::validation}, \hyperpage{13}
+  \item {validate\_non\_empty\_str}
+    \subitem {journal::validation}, \hyperpage{13}
+
+\end{theindex}

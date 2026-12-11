@@ -1,0 +1,38 @@
+\doxysection{Group\+Sheet\+Tab.\+h}
+\hypertarget{GroupSheetTab_8h_source}{}\label{GroupSheetTab_8h_source}\index{src/ui/GroupSheetTab.h@{src/ui/GroupSheetTab.h}}
+\mbox{\hyperlink{GroupSheetTab_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <QComboBox>}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <QTableWidget>}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <QWidget>}}
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{JournalManager_8h}{core/JournalManager.h}}"{}}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \textcolor{keyword}{namespace\ }\mbox{\hyperlink{namespacejournal_1_1ui}{journal::ui}}}
+\DoxyCodeLine{00015\ \{}
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{classjournal_1_1ui_1_1GroupSheetTab}{GroupSheetTab}}\ :\ \textcolor{keyword}{public}\ QWidget}
+\DoxyCodeLine{00021\ \ \ \ \ \{}
+\DoxyCodeLine{00022\ \ \ \ \ \ \ \ \ Q\_OBJECT}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00025\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classjournal_1_1JournalManager}{JournalManager}}\ \&manager;\ }
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \ \ \ \ \ \ \ \ QComboBox\ *group\_combo\ =\ \textcolor{keyword}{nullptr};\ \ \ }
+\DoxyCodeLine{00028\ \ \ \ \ \ \ \ \ QComboBox\ *subject\_combo\ =\ \textcolor{keyword}{nullptr};\ }
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ QTableWidget\ *table\ =\ \textcolor{keyword}{nullptr};\ \ \ \ \ \ }
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ setup\_ui();}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ refresh\_table();}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classjournal_1_1ui_1_1GroupSheetTab}{GroupSheetTab}}(\mbox{\hyperlink{classjournal_1_1JournalManager}{JournalManager}}\ \&journal\_manager,\ QWidget\ *parent\ =\ \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classjournal_1_1ui_1_1GroupSheetTab_a1aba449d3391ef6aae195d22f0eab292}{refresh}}();}
+\DoxyCodeLine{00053\ \ \ \ \ \};}
+\DoxyCodeLine{00054\ \}}
+
+\end{DoxyCode}

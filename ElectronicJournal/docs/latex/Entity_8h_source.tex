@@ -1,0 +1,39 @@
+\doxysection{Entity.\+h}
+\hypertarget{Entity_8h_source}{}\label{Entity_8h_source}\index{src/models/Entity.h@{src/models/Entity.h}}
+\mbox{\hyperlink{Entity_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <stdexcept>}}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{namespace\ }\mbox{\hyperlink{namespacejournal}{journal}}}
+\DoxyCodeLine{00012\ \{}
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{classjournal_1_1Entity}{Entity}}}
+\DoxyCodeLine{00020\ \ \ \ \ \{}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{00022\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classjournal_1_1Entity_aed1968e4f94026db56bed9479233dfc9}{id}};\ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ std::string\ \mbox{\hyperlink{classjournal_1_1Entity_a3082a8e59f059576a5590ce1a47b50f2}{name}};\ }
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classjournal_1_1Entity}{Entity}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id}\ =\ 1,\ \textcolor{keyword}{const}\ std::string\ \&\mbox{\hyperlink{classjournal_1_1Entity_a3082a8e59f059576a5590ce1a47b50f2}{name}}\ =\ \textcolor{stringliteral}{"{}unknown"{}});}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{classjournal_1_1Entity_a9f089dbb8bf9d891e3fdc1847280a4f8}{\string~Entity}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classjournal_1_1Entity_a6f1c36c2630e59d942262896a470ebef}{get\_id}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00050\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classjournal_1_1Entity_a64cacb82b52a452e9f39786fa99ff139}{set\_id}}(\textcolor{keywordtype}{int}\ new\_id);}
+\DoxyCodeLine{00051\ }
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ std::string\ \mbox{\hyperlink{classjournal_1_1Entity_a9fb497b4be8551d624415c88c95185b3}{get\_name}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classjournal_1_1Entity_add80e36f2d62bf54f138510ad0b2cc9a}{set\_name}}(\textcolor{keyword}{const}\ std::string\ \&new\_name);}
+\DoxyCodeLine{00064\ }
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ \textcolor{keyword}{virtual}\ std::string\ \mbox{\hyperlink{classjournal_1_1Entity_a69475761be6d5fdb99fd9fde95eb031d}{get\_type}}()\ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{00071\ }
+\DoxyCodeLine{00076\ \ \ \ \ \ \ \ \ \textcolor{keyword}{virtual}\ std::string\ \mbox{\hyperlink{classjournal_1_1Entity_a7ee9350a9a47c476b58f0daeccfea78f}{to\_string}}()\ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{00077\ \ \ \ \ \};}
+\DoxyCodeLine{00078\ \}}
+
+\end{DoxyCode}

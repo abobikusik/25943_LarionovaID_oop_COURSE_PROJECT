@@ -1,0 +1,185 @@
+\doxysection{journal\+::Subject Class Reference}
+\hypertarget{classjournal_1_1Subject}{}\label{classjournal_1_1Subject}\index{journal::Subject@{journal::Subject}}
+
+
+Represents a university subject.  
+
+
+
+
+{\ttfamily \#include $<$Subject.\+h$>$}
+
+
+
+Inheritance diagram for journal\+::Subject\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=172pt]{classjournal_1_1Subject__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for journal\+::Subject\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=172pt]{classjournal_1_1Subject__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classjournal_1_1Subject_a2de736d29448b2dea370859170d346c2}{Subject}} (int \mbox{\hyperlink{classjournal_1_1Entity_aed1968e4f94026db56bed9479233dfc9}{id}}=1, const std\+::string \&\mbox{\hyperlink{classjournal_1_1Entity_a3082a8e59f059576a5590ce1a47b50f2}{name}}="{}unknown"{}, int hours=1)
+\begin{DoxyCompactList}\small\item\em Construct a new \doxylink{classjournal_1_1Subject}{Subject} object. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classjournal_1_1Subject_a9f786987078031c3e42ffbab5475dab8}{\texorpdfstring{$\sim$}{\string~}\+Subject}} () override=default
+\begin{DoxyCompactList}\small\item\em Default virtual destructor. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classjournal_1_1Subject_ab7dde3797888a0dd6eab53bd151b14fc}{get\+\_\+hours}} () const
+\begin{DoxyCompactList}\small\item\em Get the studying hours of the subject. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1Subject_abed06d0db4212d8cd7b0817c177e76e9}{set\+\_\+hours}} (int new\+\_\+hours)
+\begin{DoxyCompactList}\small\item\em Set a new amount of studing hours. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classjournal_1_1Subject_a6a7aefaa2e6ace3d9b447e6d0b0ce275}{get\+\_\+type}} () const override
+\begin{DoxyCompactList}\small\item\em Get the entity type name. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classjournal_1_1Subject_ac228b9650a680ba2b1b97df6a3739f33}{to\+\_\+string}} () const override
+\begin{DoxyCompactList}\small\item\em Format subject details as a string. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classjournal_1_1Entity}{journal\+::\+Entity}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classjournal_1_1Entity_a9e7be1d68c31fd605899f2254f7dc350}{Entity}} (int \mbox{\hyperlink{classjournal_1_1Entity_aed1968e4f94026db56bed9479233dfc9}{id}}=1, const std\+::string \&\mbox{\hyperlink{classjournal_1_1Entity_a3082a8e59f059576a5590ce1a47b50f2}{name}}="{}unknown"{})
+\begin{DoxyCompactList}\small\item\em Construct a new \doxylink{classjournal_1_1Entity}{Entity} object. \end{DoxyCompactList}\item 
+virtual \mbox{\hyperlink{classjournal_1_1Entity_a9f089dbb8bf9d891e3fdc1847280a4f8}{\texorpdfstring{$\sim$}{\string~}\+Entity}} ()=default
+\begin{DoxyCompactList}\small\item\em Default virtual destructor. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classjournal_1_1Entity_a6f1c36c2630e59d942262896a470ebef}{get\+\_\+id}} () const
+\begin{DoxyCompactList}\small\item\em Get the id of the \doxylink{classjournal_1_1Entity}{Entity}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1Entity_a64cacb82b52a452e9f39786fa99ff139}{set\+\_\+id}} (int new\+\_\+id)
+\begin{DoxyCompactList}\small\item\em Set a new Id of the \doxylink{classjournal_1_1Entity}{Entity}. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classjournal_1_1Entity_a9fb497b4be8551d624415c88c95185b3}{get\+\_\+name}} () const
+\begin{DoxyCompactList}\small\item\em Get the name of the \doxylink{classjournal_1_1Entity}{Entity}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1Entity_add80e36f2d62bf54f138510ad0b2cc9a}{set\+\_\+name}} (const std\+::string \&new\+\_\+name)
+\begin{DoxyCompactList}\small\item\em Set a new name of the \doxylink{classjournal_1_1Entity}{Entity}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Attributes inherited from \mbox{\hyperlink{classjournal_1_1Entity}{journal\+::\+Entity}}}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classjournal_1_1Entity_aed1968e4f94026db56bed9479233dfc9}{id}}
+\begin{DoxyCompactList}\small\item\em Unique Id of the entity. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classjournal_1_1Entity_a3082a8e59f059576a5590ce1a47b50f2}{name}}
+\begin{DoxyCompactList}\small\item\em Name of the entity. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a university subject. 
+
+Inherits Id and name from the \doxylink{classjournal_1_1Entity}{Entity} base class and adds strudying hours 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classjournal_1_1Subject_a2de736d29448b2dea370859170d346c2}\label{classjournal_1_1Subject_a2de736d29448b2dea370859170d346c2} 
+\index{journal::Subject@{journal::Subject}!Subject@{Subject}}
+\index{Subject@{Subject}!journal::Subject@{journal::Subject}}
+\doxysubsubsection{\texorpdfstring{Subject()}{Subject()}}
+{\footnotesize\ttfamily journal\+::\+Subject\+::\+Subject (\begin{DoxyParamCaption}\item[{int}]{id = {\ttfamily 1},  }\item[{const std\+::string \&}]{name = {\ttfamily "{}unknown"{}},  }\item[{int}]{hours = {\ttfamily 1} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Construct a new \doxylink{classjournal_1_1Subject}{Subject} object. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & Unique Id of the subject (must be graeter than 0) \\
+\hline
+{\em name} & Name of the subject (not empty) \\
+\hline
+{\em hours} & Amount of studying hours (must be graeter than 0) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If the parameters are not valid \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classjournal_1_1Subject_a9f786987078031c3e42ffbab5475dab8}\label{classjournal_1_1Subject_a9f786987078031c3e42ffbab5475dab8} 
+\index{journal::Subject@{journal::Subject}!````~Subject@{\texorpdfstring{$\sim$}{\string~}Subject}}
+\index{````~Subject@{\texorpdfstring{$\sim$}{\string~}Subject}!journal::Subject@{journal::Subject}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Subject()}{\string~Subject()}}
+{\footnotesize\ttfamily journal\+::\+Subject\+::\texorpdfstring{$\sim$}{\string~}\+Subject (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [default]}}
+
+
+
+Default virtual destructor. 
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classjournal_1_1Subject_ab7dde3797888a0dd6eab53bd151b14fc}\label{classjournal_1_1Subject_ab7dde3797888a0dd6eab53bd151b14fc} 
+\index{journal::Subject@{journal::Subject}!get\_hours@{get\_hours}}
+\index{get\_hours@{get\_hours}!journal::Subject@{journal::Subject}}
+\doxysubsubsection{\texorpdfstring{get\_hours()}{get\_hours()}}
+{\footnotesize\ttfamily int journal\+::\+Subject\+::get\+\_\+hours (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the studying hours of the subject. 
+
+\begin{DoxyReturn}{Returns}
+int Number of hours 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1Subject_a6a7aefaa2e6ace3d9b447e6d0b0ce275}\label{classjournal_1_1Subject_a6a7aefaa2e6ace3d9b447e6d0b0ce275} 
+\index{journal::Subject@{journal::Subject}!get\_type@{get\_type}}
+\index{get\_type@{get\_type}!journal::Subject@{journal::Subject}}
+\doxysubsubsection{\texorpdfstring{get\_type()}{get\_type()}}
+{\footnotesize\ttfamily std\+::string journal\+::\+Subject\+::get\+\_\+type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Get the entity type name. 
+
+\begin{DoxyReturn}{Returns}
+std\+::string "{}\+Subject"{} 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classjournal_1_1Entity_a69475761be6d5fdb99fd9fde95eb031d}{journal\+::\+Entity}}.
+
+\Hypertarget{classjournal_1_1Subject_abed06d0db4212d8cd7b0817c177e76e9}\label{classjournal_1_1Subject_abed06d0db4212d8cd7b0817c177e76e9} 
+\index{journal::Subject@{journal::Subject}!set\_hours@{set\_hours}}
+\index{set\_hours@{set\_hours}!journal::Subject@{journal::Subject}}
+\doxysubsubsection{\texorpdfstring{set\_hours()}{set\_hours()}}
+{\footnotesize\ttfamily void journal\+::\+Subject\+::set\+\_\+hours (\begin{DoxyParamCaption}\item[{int}]{new\+\_\+hours }\end{DoxyParamCaption})}
+
+
+
+Set a new amount of studing hours. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em new\+\_\+hours} & New amount of hours \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If the new value is not valid \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classjournal_1_1Subject_ac228b9650a680ba2b1b97df6a3739f33}\label{classjournal_1_1Subject_ac228b9650a680ba2b1b97df6a3739f33} 
+\index{journal::Subject@{journal::Subject}!to\_string@{to\_string}}
+\index{to\_string@{to\_string}!journal::Subject@{journal::Subject}}
+\doxysubsubsection{\texorpdfstring{to\_string()}{to\_string()}}
+{\footnotesize\ttfamily std\+::string journal\+::\+Subject\+::to\+\_\+string (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Format subject details as a string. 
+
+\begin{DoxyReturn}{Returns}
+std\+::string Formatted subject info 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classjournal_1_1Entity_a7ee9350a9a47c476b58f0daeccfea78f}{journal\+::\+Entity}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/models/\mbox{\hyperlink{Subject_8h}{Subject.\+h}}\item 
+src/models/\mbox{\hyperlink{Subject_8cpp}{Subject.\+cpp}}\end{DoxyCompactItemize}

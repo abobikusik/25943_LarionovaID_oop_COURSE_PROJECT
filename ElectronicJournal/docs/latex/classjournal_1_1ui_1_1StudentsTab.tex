@@ -1,0 +1,112 @@
+\doxysection{journal\+::ui\+::Students\+Tab Class Reference}
+\hypertarget{classjournal_1_1ui_1_1StudentsTab}{}\label{classjournal_1_1ui_1_1StudentsTab}\index{journal::ui::StudentsTab@{journal::ui::StudentsTab}}
+
+
+Tab widget for managing students (add, edit, delete, search)  
+
+
+
+
+{\ttfamily \#include $<$Students\+Tab.\+h$>$}
+
+
+
+Inheritance diagram for journal\+::ui\+::Students\+Tab\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=211pt]{classjournal_1_1ui_1_1StudentsTab__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for journal\+::ui\+::Students\+Tab\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=211pt]{classjournal_1_1ui_1_1StudentsTab__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Signals}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classjournal_1_1ui_1_1StudentsTab_a36bfc1954a3bf65fda1fbc0b8fb98fea}{data\+\_\+changed}} ()
+\begin{DoxyCompactList}\small\item\em Emitted when the student data changes. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1ui_1_1StudentsTab_a948a2422aa51c71e174e0978093bbaaa}{status\+\_\+message}} (const QString \&text)
+\begin{DoxyCompactList}\small\item\em Emitted to show a message in the status bar. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classjournal_1_1ui_1_1StudentsTab_a83b0b07a416dfa7470c56c4e990a802b}{Students\+Tab}} (\mbox{\hyperlink{classjournal_1_1JournalManager}{Journal\+Manager}} \&journal\+\_\+manager, QWidget \texorpdfstring{$\ast$}{*}parent=nullptr)
+\begin{DoxyCompactList}\small\item\em Constructs the tab and fills it with data. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1ui_1_1StudentsTab_af370bd966bf843416452fa6351e466f0}{refresh}} ()
+\begin{DoxyCompactList}\small\item\em Reloads students from the journal manager. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Tab widget for managing students (add, edit, delete, search) 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classjournal_1_1ui_1_1StudentsTab_a83b0b07a416dfa7470c56c4e990a802b}\label{classjournal_1_1ui_1_1StudentsTab_a83b0b07a416dfa7470c56c4e990a802b} 
+\index{journal::ui::StudentsTab@{journal::ui::StudentsTab}!StudentsTab@{StudentsTab}}
+\index{StudentsTab@{StudentsTab}!journal::ui::StudentsTab@{journal::ui::StudentsTab}}
+\doxysubsubsection{\texorpdfstring{StudentsTab()}{StudentsTab()}}
+{\footnotesize\ttfamily journal\+::ui\+::\+Students\+Tab\+::\+Students\+Tab (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classjournal_1_1JournalManager}{Journal\+Manager}} \&}]{journal\+\_\+manager,  }\item[{QWidget \texorpdfstring{$\ast$}{*}}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Constructs the tab and fills it with data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em journal\+\_\+manager} & Reference to the \doxylink{classjournal_1_1JournalManager}{Journal\+Manager} instance \\
+\hline
+{\em parent} & Optional parent widget \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classjournal_1_1ui_1_1StudentsTab_a36bfc1954a3bf65fda1fbc0b8fb98fea}\label{classjournal_1_1ui_1_1StudentsTab_a36bfc1954a3bf65fda1fbc0b8fb98fea} 
+\index{journal::ui::StudentsTab@{journal::ui::StudentsTab}!data\_changed@{data\_changed}}
+\index{data\_changed@{data\_changed}!journal::ui::StudentsTab@{journal::ui::StudentsTab}}
+\doxysubsubsection{\texorpdfstring{data\_changed}{data\_changed}}
+{\footnotesize\ttfamily void journal\+::ui\+::\+Students\+Tab\+::data\+\_\+changed (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Emitted when the student data changes. 
+
+\Hypertarget{classjournal_1_1ui_1_1StudentsTab_af370bd966bf843416452fa6351e466f0}\label{classjournal_1_1ui_1_1StudentsTab_af370bd966bf843416452fa6351e466f0} 
+\index{journal::ui::StudentsTab@{journal::ui::StudentsTab}!refresh@{refresh}}
+\index{refresh@{refresh}!journal::ui::StudentsTab@{journal::ui::StudentsTab}}
+\doxysubsubsection{\texorpdfstring{refresh()}{refresh()}}
+{\footnotesize\ttfamily void journal\+::ui\+::\+Students\+Tab\+::refresh (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Reloads students from the journal manager. 
+
+\Hypertarget{classjournal_1_1ui_1_1StudentsTab_a948a2422aa51c71e174e0978093bbaaa}\label{classjournal_1_1ui_1_1StudentsTab_a948a2422aa51c71e174e0978093bbaaa} 
+\index{journal::ui::StudentsTab@{journal::ui::StudentsTab}!status\_message@{status\_message}}
+\index{status\_message@{status\_message}!journal::ui::StudentsTab@{journal::ui::StudentsTab}}
+\doxysubsubsection{\texorpdfstring{status\_message}{status\_message}}
+{\footnotesize\ttfamily void journal\+::ui\+::\+Students\+Tab\+::status\+\_\+message (\begin{DoxyParamCaption}\item[{const QString \&}]{text }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Emitted to show a message in the status bar. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em text} & Message text \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/ui/\mbox{\hyperlink{StudentsTab_8h}{Students\+Tab.\+h}}\item 
+src/ui/\mbox{\hyperlink{StudentsTab_8cpp}{Students\+Tab.\+cpp}}\end{DoxyCompactItemize}

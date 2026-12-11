@@ -1,0 +1,51 @@
+\doxysection{Subjects\+Tab.\+h}
+\hypertarget{SubjectsTab_8h_source}{}\label{SubjectsTab_8h_source}\index{src/ui/SubjectsTab.h@{src/ui/SubjectsTab.h}}
+\mbox{\hyperlink{SubjectsTab_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <QLineEdit>}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <QSpinBox>}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <QString>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <QTableWidget>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <QWidget>}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{JournalManager_8h}{core/JournalManager.h}}"{}}}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{keyword}{namespace\ }\mbox{\hyperlink{namespacejournal_1_1ui}{journal::ui}}}
+\DoxyCodeLine{00017\ \{}
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{classjournal_1_1ui_1_1SubjectsTab}{SubjectsTab}}\ :\ \textcolor{keyword}{public}\ QWidget}
+\DoxyCodeLine{00023\ \ \ \ \ \{}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ Q\_OBJECT}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00027\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classjournal_1_1JournalManager}{JournalManager}}\ \&manager;\ }
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ QLineEdit\ *name\_input\ =\ \textcolor{keyword}{nullptr};\ \ \ }
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ QSpinBox\ *hours\_input\ =\ \textcolor{keyword}{nullptr};\ \ \ }
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \ \ QLineEdit\ *search\_input\ =\ \textcolor{keyword}{nullptr};\ }
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ QTableWidget\ *table\ =\ \textcolor{keyword}{nullptr};\ \ \ \ \ }
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ setup\_ui();}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keyword}{private}\ slots:}
+\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ on\_add();}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ on\_edit();}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ on\_delete();}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00055\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classjournal_1_1ui_1_1SubjectsTab}{SubjectsTab}}(\mbox{\hyperlink{classjournal_1_1JournalManager}{JournalManager}}\ \&journal\_manager,\ QWidget\ *parent\ =\ \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{00062\ }
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classjournal_1_1ui_1_1SubjectsTab_a41e69a9cd4b4d0322170ccd5b108e15b}{refresh}}();}
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00068\ \ \ \ \ signals:}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classjournal_1_1ui_1_1SubjectsTab_adefec3f18aef2fe26aae86838a2849a7}{data\_changed}}();}
+\DoxyCodeLine{00073\ }
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classjournal_1_1ui_1_1SubjectsTab_a8199721091e928dce3e782e90c20e03a}{status\_message}}(\textcolor{keyword}{const}\ QString\ \&text);}
+\DoxyCodeLine{00079\ \ \ \ \ \};}
+\DoxyCodeLine{00080\ \}}
+
+\end{DoxyCode}

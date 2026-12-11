@@ -1,0 +1,185 @@
+\doxysection{journal\+::Student Class Reference}
+\hypertarget{classjournal_1_1Student}{}\label{classjournal_1_1Student}\index{journal::Student@{journal::Student}}
+
+
+Represents a student.  
+
+
+
+
+{\ttfamily \#include $<$Student.\+h$>$}
+
+
+
+Inheritance diagram for journal\+::Student\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=174pt]{classjournal_1_1Student__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for journal\+::Student\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=174pt]{classjournal_1_1Student__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classjournal_1_1Student_ab90d6bef98c2088c984f782c9d0ca771}{Student}} (int \mbox{\hyperlink{classjournal_1_1Entity_aed1968e4f94026db56bed9479233dfc9}{id}}=1, const std\+::string \&\mbox{\hyperlink{classjournal_1_1Entity_a3082a8e59f059576a5590ce1a47b50f2}{name}}="{}unknown"{}, const std\+::string \&group="{}unknown"{})
+\begin{DoxyCompactList}\small\item\em Construct a new \doxylink{classjournal_1_1Student}{Student} object. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classjournal_1_1Student_a2aa128d355734199807623c2e7f074f2}{\texorpdfstring{$\sim$}{\string~}\+Student}} () override=default
+\begin{DoxyCompactList}\small\item\em Default virtual destructor. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classjournal_1_1Student_a369546dd6581e2d1bd0d258107fdfce3}{get\+\_\+group}} () const
+\begin{DoxyCompactList}\small\item\em Get the group of the student. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1Student_afd60611e89cb461fddaa8edda1105520}{set\+\_\+group}} (const std\+::string \&new\+\_\+group)
+\begin{DoxyCompactList}\small\item\em Set the studying group of the student. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classjournal_1_1Student_a2a173238c55155369c1a65586ecbd9d2}{get\+\_\+type}} () const override
+\begin{DoxyCompactList}\small\item\em Get the entity type name. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classjournal_1_1Student_abaef7ee04f46f875db832ef806670da6}{to\+\_\+string}} () const override
+\begin{DoxyCompactList}\small\item\em Format student details as a string. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classjournal_1_1Entity}{journal\+::\+Entity}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classjournal_1_1Entity_a9e7be1d68c31fd605899f2254f7dc350}{Entity}} (int \mbox{\hyperlink{classjournal_1_1Entity_aed1968e4f94026db56bed9479233dfc9}{id}}=1, const std\+::string \&\mbox{\hyperlink{classjournal_1_1Entity_a3082a8e59f059576a5590ce1a47b50f2}{name}}="{}unknown"{})
+\begin{DoxyCompactList}\small\item\em Construct a new \doxylink{classjournal_1_1Entity}{Entity} object. \end{DoxyCompactList}\item 
+virtual \mbox{\hyperlink{classjournal_1_1Entity_a9f089dbb8bf9d891e3fdc1847280a4f8}{\texorpdfstring{$\sim$}{\string~}\+Entity}} ()=default
+\begin{DoxyCompactList}\small\item\em Default virtual destructor. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classjournal_1_1Entity_a6f1c36c2630e59d942262896a470ebef}{get\+\_\+id}} () const
+\begin{DoxyCompactList}\small\item\em Get the id of the \doxylink{classjournal_1_1Entity}{Entity}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1Entity_a64cacb82b52a452e9f39786fa99ff139}{set\+\_\+id}} (int new\+\_\+id)
+\begin{DoxyCompactList}\small\item\em Set a new Id of the \doxylink{classjournal_1_1Entity}{Entity}. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classjournal_1_1Entity_a9fb497b4be8551d624415c88c95185b3}{get\+\_\+name}} () const
+\begin{DoxyCompactList}\small\item\em Get the name of the \doxylink{classjournal_1_1Entity}{Entity}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classjournal_1_1Entity_add80e36f2d62bf54f138510ad0b2cc9a}{set\+\_\+name}} (const std\+::string \&new\+\_\+name)
+\begin{DoxyCompactList}\small\item\em Set a new name of the \doxylink{classjournal_1_1Entity}{Entity}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Attributes inherited from \mbox{\hyperlink{classjournal_1_1Entity}{journal\+::\+Entity}}}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classjournal_1_1Entity_aed1968e4f94026db56bed9479233dfc9}{id}}
+\begin{DoxyCompactList}\small\item\em Unique Id of the entity. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classjournal_1_1Entity_a3082a8e59f059576a5590ce1a47b50f2}{name}}
+\begin{DoxyCompactList}\small\item\em Name of the entity. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a student. 
+
+Inherits Id and name from the \doxylink{classjournal_1_1Entity}{Entity} base class and adds studying group 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classjournal_1_1Student_ab90d6bef98c2088c984f782c9d0ca771}\label{classjournal_1_1Student_ab90d6bef98c2088c984f782c9d0ca771} 
+\index{journal::Student@{journal::Student}!Student@{Student}}
+\index{Student@{Student}!journal::Student@{journal::Student}}
+\doxysubsubsection{\texorpdfstring{Student()}{Student()}}
+{\footnotesize\ttfamily journal\+::\+Student\+::\+Student (\begin{DoxyParamCaption}\item[{int}]{id = {\ttfamily 1},  }\item[{const std\+::string \&}]{name = {\ttfamily "{}unknown"{}},  }\item[{const std\+::string \&}]{group = {\ttfamily "{}unknown"{}} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Construct a new \doxylink{classjournal_1_1Student}{Student} object. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & Unique Id of the student (must be graeter than 0) \\
+\hline
+{\em name} & Name of the student (not empty) \\
+\hline
+{\em group} & Studying group of the student (not empty) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If the parameters are not valid \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classjournal_1_1Student_a2aa128d355734199807623c2e7f074f2}\label{classjournal_1_1Student_a2aa128d355734199807623c2e7f074f2} 
+\index{journal::Student@{journal::Student}!````~Student@{\texorpdfstring{$\sim$}{\string~}Student}}
+\index{````~Student@{\texorpdfstring{$\sim$}{\string~}Student}!journal::Student@{journal::Student}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Student()}{\string~Student()}}
+{\footnotesize\ttfamily journal\+::\+Student\+::\texorpdfstring{$\sim$}{\string~}\+Student (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [default]}}
+
+
+
+Default virtual destructor. 
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classjournal_1_1Student_a369546dd6581e2d1bd0d258107fdfce3}\label{classjournal_1_1Student_a369546dd6581e2d1bd0d258107fdfce3} 
+\index{journal::Student@{journal::Student}!get\_group@{get\_group}}
+\index{get\_group@{get\_group}!journal::Student@{journal::Student}}
+\doxysubsubsection{\texorpdfstring{get\_group()}{get\_group()}}
+{\footnotesize\ttfamily std\+::string journal\+::\+Student\+::get\+\_\+group (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Get the group of the student. 
+
+\begin{DoxyReturn}{Returns}
+std\+::string Studying group 
+\end{DoxyReturn}
+\Hypertarget{classjournal_1_1Student_a2a173238c55155369c1a65586ecbd9d2}\label{classjournal_1_1Student_a2a173238c55155369c1a65586ecbd9d2} 
+\index{journal::Student@{journal::Student}!get\_type@{get\_type}}
+\index{get\_type@{get\_type}!journal::Student@{journal::Student}}
+\doxysubsubsection{\texorpdfstring{get\_type()}{get\_type()}}
+{\footnotesize\ttfamily std\+::string journal\+::\+Student\+::get\+\_\+type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Get the entity type name. 
+
+\begin{DoxyReturn}{Returns}
+std\+::string "{}\+Student"{} 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classjournal_1_1Entity_a69475761be6d5fdb99fd9fde95eb031d}{journal\+::\+Entity}}.
+
+\Hypertarget{classjournal_1_1Student_afd60611e89cb461fddaa8edda1105520}\label{classjournal_1_1Student_afd60611e89cb461fddaa8edda1105520} 
+\index{journal::Student@{journal::Student}!set\_group@{set\_group}}
+\index{set\_group@{set\_group}!journal::Student@{journal::Student}}
+\doxysubsubsection{\texorpdfstring{set\_group()}{set\_group()}}
+{\footnotesize\ttfamily void journal\+::\+Student\+::set\+\_\+group (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{new\+\_\+group }\end{DoxyParamCaption})}
+
+
+
+Set the studying group of the student. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em new\+\_\+group} & New studying group \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & If the group is empty \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classjournal_1_1Student_abaef7ee04f46f875db832ef806670da6}\label{classjournal_1_1Student_abaef7ee04f46f875db832ef806670da6} 
+\index{journal::Student@{journal::Student}!to\_string@{to\_string}}
+\index{to\_string@{to\_string}!journal::Student@{journal::Student}}
+\doxysubsubsection{\texorpdfstring{to\_string()}{to\_string()}}
+{\footnotesize\ttfamily std\+::string journal\+::\+Student\+::to\+\_\+string (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Format student details as a string. 
+
+\begin{DoxyReturn}{Returns}
+std\+::string Formatted student info 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classjournal_1_1Entity_a7ee9350a9a47c476b58f0daeccfea78f}{journal\+::\+Entity}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+src/models/\mbox{\hyperlink{Student_8h}{Student.\+h}}\item 
+src/models/\mbox{\hyperlink{Student_8cpp}{Student.\+cpp}}\end{DoxyCompactItemize}

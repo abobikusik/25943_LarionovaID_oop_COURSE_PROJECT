@@ -1,0 +1,47 @@
+\doxysection{src/models/\+Validation.h File Reference}
+\hypertarget{Validation_8h}{}\label{Validation_8h}\index{src/models/Validation.h@{src/models/Validation.h}}
+
+
+Header file for the validation functions for model fields.  
+
+
+{\ttfamily \#include $<$string$>$}\newline
+Include dependency graph for Validation.\+h\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=211pt]{Validation_8h__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{Validation_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Namespaces}
+\begin{DoxyCompactItemize}
+\item 
+namespace \mbox{\hyperlink{namespacejournal}{journal}}
+\item 
+namespace \mbox{\hyperlink{namespacejournal_1_1validation}{journal\+::validation}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{namespacejournal_1_1validation_a0d5d44af79952546615a50d5de28bacd}{journal\+::validation\+::validate\+\_\+id}} (int id, const std\+::string \&field\+\_\+name="{}Id"{})
+\begin{DoxyCompactList}\small\item\em Validation that an Id is greater than 0. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{namespacejournal_1_1validation_a62732ba9db06157bb27c3ed7c2524880}{journal\+::validation\+::validate\+\_\+non\+\_\+empty\+\_\+str}} (const std\+::string \&value, const std\+::string \&field\+\_\+name)
+\begin{DoxyCompactList}\small\item\em Validation that a string is not empty. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{namespacejournal_1_1validation_a91cf730e0e6cfc6f8adf3911b49d9ff2}{journal\+::validation\+::validate\+\_\+hours}} (int hours)
+\begin{DoxyCompactList}\small\item\em Validation that an studying hours amount is positive. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{namespacejournal_1_1validation_a5ee8d3b2d8638157e6fb4e392eb5ac59}{journal\+::validation\+::validate\+\_\+grade\+\_\+value}} (double value)
+\begin{DoxyCompactList}\small\item\em Validation that a grade is in a range from 0 to 5. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{namespacejournal_1_1validation_a731ebef7988bd32fc05f79866c6e446c}{journal\+::validation\+::validate\+\_\+date}} (const std\+::string \&date\+\_\+str)
+\begin{DoxyCompactList}\small\item\em Validation that a date is in a right format YYYY-\/\+MM-\/\+DD. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Header file for the validation functions for model fields. 
+

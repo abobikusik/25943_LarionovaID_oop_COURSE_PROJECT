@@ -1,0 +1,47 @@
+\doxysection{src/ui/\+Ui\+Helpers.h File Reference}
+\hypertarget{UiHelpers_8h}{}\label{UiHelpers_8h}\index{src/ui/UiHelpers.h@{src/ui/UiHelpers.h}}
+
+
+Shared UI helper functions for configuring tables, badges, and search filtering.  
+
+
+{\ttfamily \#include $<$QString$>$}\newline
+{\ttfamily \#include $<$QTable\+Widget$>$}\newline
+{\ttfamily \#include $<$QTable\+Widget\+Item$>$}\newline
+Include dependency graph for Ui\+Helpers.\+h\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{UiHelpers_8h__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{UiHelpers_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Namespaces}
+\begin{DoxyCompactItemize}
+\item 
+namespace \mbox{\hyperlink{namespacejournal}{journal}}
+\item 
+namespace \mbox{\hyperlink{namespacejournal_1_1ui}{journal\+::ui}}
+\item 
+namespace \mbox{\hyperlink{namespacejournal_1_1ui_1_1helpers}{journal\+::ui\+::helpers}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{namespacejournal_1_1ui_1_1helpers_a156c15f87ce1afe5f08670b60102958e}{journal\+::ui\+::helpers\+::configure\+\_\+modern\+\_\+table}} (QTable\+Widget \texorpdfstring{$\ast$}{*}table)
+\begin{DoxyCompactList}\small\item\em Applies unified modern styling and behavior settings to a QTable\+Widget. \end{DoxyCompactList}\item 
+QTable\+Widget\+Item \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{namespacejournal_1_1ui_1_1helpers_a5642a4c12724017f5d62f03db7492a10}{journal\+::ui\+::helpers\+::create\+\_\+grade\+\_\+badge\+\_\+item}} (double value)
+\begin{DoxyCompactList}\small\item\em Creates a centered table cell styled as a pastel badge based on grade value. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{namespacejournal_1_1ui_1_1helpers_a51fa1433160e65b0dfe4048b37a20927}{journal\+::ui\+::helpers\+::filter\+\_\+table}} (QTable\+Widget \texorpdfstring{$\ast$}{*}table, const QString \&query)
+\begin{DoxyCompactList}\small\item\em Hides or shows table rows depending on whether any cell contains the search query. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Shared UI helper functions for configuring tables, badges, and search filtering. 
+
