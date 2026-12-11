@@ -53,9 +53,25 @@ namespace journal
         EXPECT_EQ(restored_irina->get_name(), "Ларионова Ирина");
         EXPECT_EQ(restored_irina->get_group(), "25943");
 
-        // After loading the new student should get an Id = 3
+        // After loading, the next student should get ID = 3 and log polymorphically
         int next_id = restored_manager.add_student("Новый Студент", "25943").get_id();
         EXPECT_EQ(next_id, 3);
+        EXPECT_NE(restored_manager.get_last_action().find("[Student #3]"), std::string::npos);
+    }
+
+    TEST_F(JsonStorageFixture, LoadReplacesExistingManagerState)
+    {
+        ASSERT_NO_THROW(storage.save(original_manager, test_file));
+
+        JournalManager target_manager;
+        target_manager.add_student("Старый Студент", "00000");
+        target_manager.add_subject("Старый Предмет", 36);
+
+        ASSERT_NO_THROW(storage.load(target_manager, test_file));
+
+        EXPECT_EQ(target_manager.get_all_students().size(), 2u);
+        EXPECT_EQ(target_manager.get_all_subjects().size(), 1u);
+        EXPECT_EQ(target_manager.get_all_grades().size(), 2u);
     }
 
     TEST_F(JsonStorageFixture, LoadNonExistentFileThrowsRuntimeError)
@@ -77,5 +93,24 @@ namespace journal
 
         JournalManager target;
         EXPECT_THROW(storage.load(target, test_file), std::runtime_error);
+    }
+
+    TEST_F(JsonStorageFixture, LoadJsonWithInvalidEntityDataThrows)
+    {
+        std::ofstream invalid_data(test_file);
+        invalid_data << R"({
+            "next_student_id": 2,
+            "next_subject_id": 1,
+            "next_grade_id": 1,
+            "students": [
+                { "id": 0, "name": "Невалидный ID", "group": "25943" }
+            ],
+            "subjects": [],
+            "grades": []
+        })";
+        invalid_data.close();
+
+        JournalManager target;
+        EXPECT_THROW(storage.load(target, test_file), std::exception);
     }
 }
