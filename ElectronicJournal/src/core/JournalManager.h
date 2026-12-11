@@ -8,6 +8,8 @@
 #include <string>
 #include <vector>
 
+#include "ActionLogger.h"
+
 #include <models/Grade.h>
 #include <models/Student.h>
 #include <models/Subject.h>
@@ -31,6 +33,8 @@ namespace journal
         int next_subject_id = 1; ///< Next Unique Id for a new subject
         int next_grade_id = 1;   ///< Next Unique Id for a new grade
 
+        ActionLogger logger; ///< Logs actions on polymorphic Entity objects
+
     public:
         /**
          * @brief Default constructor
@@ -50,7 +54,7 @@ namespace journal
          * @return const Student& Constant reference to the created Student object
          * @throws std::invalid_argument If the parameters are not valid
          */
-        const Student &add_student(const std::string &name, const std::string group);
+        const Student &add_student(const std::string &name, const std::string &group);
         /**
          * @brief Delete a student and all grades by student Id
          * @param student_id Id of the student to delete
@@ -223,5 +227,19 @@ namespace journal
             int new_next_student_id,
             int new_next_subject_id,
             int new_next_grade_id);
+
+        // ACTION HISTORY
+        /**
+         * @brief Get the full history of logged actions performed on entities
+         * @return const std::vector<std::string>& Constant reference to the vector of log entries
+         */
+        const std::vector<std::string> &get_action_history() const;
+
+        /**
+         * @brief Get the most recent logged action entry
+         * @return std::string Formatted log string
+         * @return Empty string if the history is empty
+         */
+        std::string get_last_action() const;
     };
 }

@@ -5,10 +5,11 @@
 namespace journal
 {
     // Students control
-    const Student &JournalManager::add_student(const std::string &name, const std::string group)
+    const Student &JournalManager::add_student(const std::string &name, const std::string &group)
     {
         students.emplace_back(next_student_id, name, group);
         next_student_id++;
+        logger.log("Добавлен", students.back());
         return students.back();
     }
     bool JournalManager::delete_student(int student_id)
@@ -24,6 +25,8 @@ namespace journal
         {
             return false;
         }
+
+        logger.log("Удалён", *it);
 
         students.erase(it);
 
@@ -59,6 +62,7 @@ namespace journal
                 Student temp(student_id, new_name, new_group);
                 student.set_name(temp.get_name());
                 student.set_group(temp.get_group());
+                logger.log("Обновлён", student);
                 return true;
             }
         }
@@ -74,6 +78,7 @@ namespace journal
     {
         subjects.emplace_back(next_subject_id, name, hours);
         next_subject_id++;
+        logger.log("Добавлен", subjects.back());
         return subjects.back();
     }
     bool JournalManager::delete_subject(int subject_id)
@@ -89,6 +94,8 @@ namespace journal
         {
             return false;
         }
+
+        logger.log("Удалён", *it);
 
         subjects.erase(it);
 
@@ -123,6 +130,7 @@ namespace journal
                 Subject temp(subject_id, new_name, new_hours);
                 subject.set_name(temp.get_name());
                 subject.set_hours(temp.get_hours());
+                logger.log("Обновлён", subject);
                 return true;
             }
         }
@@ -313,5 +321,16 @@ namespace journal
         next_student_id = new_next_student_id;
         next_subject_id = new_next_subject_id;
         next_grade_id = new_next_grade_id;
+    }
+
+    // ACTION HISTORY
+    const std::vector<std::string> &JournalManager::get_action_history() const
+    {
+        return logger.get_history();
+    }
+    std::string JournalManager::get_last_action() const
+    {
+        const auto &history = logger.get_history();
+        return history.empty() ? "" : history.back();
     }
 }

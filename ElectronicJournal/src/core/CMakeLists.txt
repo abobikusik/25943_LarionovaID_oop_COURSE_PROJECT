@@ -1,5 +1,6 @@
 add_library(journal_core STATIC
     JournalManager.cpp
+    ActionLogger.cpp
 )
 
 target_include_directories(journal_core PUBLIC
