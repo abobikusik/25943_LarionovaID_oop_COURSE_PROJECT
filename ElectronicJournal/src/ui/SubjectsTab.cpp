@@ -111,7 +111,6 @@ namespace journal::ui
             name_input->clear();
             name_input->setFocus();
             emit data_changed();
-            emit status_message("Предмет успешно добавлен");
         }
         catch (const std::exception &e)
         {
@@ -179,7 +178,6 @@ namespace journal::ui
         if (dialog.exec() == QDialog::Accepted)
         {
             emit data_changed();
-            emit status_message("Данные дисциплины обновлены");
         }
     }
 
@@ -208,7 +206,6 @@ namespace journal::ui
         if (manager.delete_subject(id))
         {
             emit data_changed();
-            emit status_message("Предмет и связанные оценки удалены");
         }
     }
 }

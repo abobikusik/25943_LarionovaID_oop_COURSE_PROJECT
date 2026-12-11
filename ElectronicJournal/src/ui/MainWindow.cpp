@@ -4,9 +4,11 @@
 #include <exception>
 #include <filesystem>
 
+#include <QDialog>
 #include <QFileDialog>
 #include <QFrame>
 #include <QHBoxLayout>
+#include <QListWidget>
 #include <QMenuBar>
 #include <QMessageBox>
 #include <QPushButton>
@@ -120,11 +122,13 @@ namespace journal::ui
         QMenu *file_menu = menuBar()->addMenu("Файл");
         QAction *save_action = file_menu->addAction("Сохранить в JSON...");
         QAction *load_action = file_menu->addAction("Загрузить из JSON...");
+        QAction *history_action = file_menu->addAction("История действий...");
         file_menu->addSeparator();
         QAction *exit_action = file_menu->addAction("Выход");
 
         connect(save_action, &QAction::triggered, this, &MainWindow::on_save_json);
         connect(load_action, &QAction::triggered, this, &MainWindow::on_load_json);
+        connect(history_action, &QAction::triggered, this, &MainWindow::on_show_history);
         connect(exit_action, &QAction::triggered, this, &QWidget::close);
 
         // Root container
@@ -147,6 +151,8 @@ namespace journal::ui
         header_layout->addWidget(app_title);
         header_layout->addWidget(app_subtitle);
 
+        QPushButton *history_btn = new QPushButton("История действий", central);
+        history_btn->setObjectName("secondaryBtn");
         QPushButton *global_save_btn = new QPushButton("Сохранить JSON...", central);
         global_save_btn->setObjectName("secondaryBtn");
         QPushButton *global_load_btn = new QPushButton("Загрузить JSON...", central);
@@ -154,10 +160,12 @@ namespace journal::ui
 
         top_bar->addLayout(header_layout);
         top_bar->addStretch();
+        top_bar->addWidget(history_btn);
         top_bar->addWidget(global_save_btn);
         top_bar->addWidget(global_load_btn);
         root_layout->addLayout(top_bar);
 
+        connect(history_btn, &QPushButton::clicked, this, &MainWindow::on_show_history);
         connect(global_save_btn, &QPushButton::clicked, this, &MainWindow::on_save_json);
         connect(global_load_btn, &QPushButton::clicked, this, &MainWindow::on_load_json);
 
@@ -210,6 +218,12 @@ namespace journal::ui
         group_sheet_tab->refresh();
         grades_tab->refresh();
         analytics_tab->refresh();
+
+        std::string last_action = manager.get_last_action();
+        if (!last_action.empty())
+        {
+            statusBar()->showMessage(QString::fromStdString(last_action), 5000);
+        }
     }
 
     void MainWindow::refresh_kpi_cards()
@@ -284,5 +298,45 @@ namespace journal::ui
         {
             QMessageBox::critical(this, "Ошибка загрузки", e.what());
         }
+    }
+
+    void MainWindow::on_show_history()
+    {
+        QDialog dialog(this);
+        dialog.setWindowTitle("История действий");
+        dialog.resize(650, 420);
+
+        QVBoxLayout *layout = new QVBoxLayout(&dialog);
+        layout->setContentsMargins(16, 16, 16, 16);
+        layout->setSpacing(12);
+
+        QLabel *caption = new QLabel("Журнал операций над сущностями (ActionLogger):", &dialog);
+        QListWidget *list_widget = new QListWidget(&dialog);
+
+        const auto &history = manager.get_action_history();
+        if (history.empty())
+        {
+            list_widget->addItem("История действий за текущую сессию пока пуста.");
+        }
+        else
+        {
+            for (auto it = history.rbegin(); it != history.rend(); ++it)
+            {
+                list_widget->addItem(QString::fromStdString(*it));
+            }
+        }
+
+        QHBoxLayout *btn_layout = new QHBoxLayout();
+        QPushButton *close_btn = new QPushButton("Закрыть", &dialog);
+        close_btn->setObjectName("secondaryBtn");
+        btn_layout->addStretch();
+        btn_layout->addWidget(close_btn);
+
+        layout->addWidget(caption);
+        layout->addWidget(list_widget, 1);
+        layout->addLayout(btn_layout);
+
+        connect(close_btn, &QPushButton::clicked, &dialog, &QDialog::accept);
+        dialog.exec();
     }
 }

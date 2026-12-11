@@ -10,7 +10,7 @@
 namespace journal::validation
 {
     /**
-     * @brief Validation that an Id is non-negative
+     * @brief Validation that an Id is greater than 0
      * @param id Id value to check
      * @param field_name Name of the field for error report
      * @throws std::invalid_argument If Id is negative

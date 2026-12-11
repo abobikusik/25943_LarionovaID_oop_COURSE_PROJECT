@@ -106,6 +106,24 @@ namespace journal::ui::styles
             QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QDoubleSpinBox:focus, QDateEdit:focus {
                 border: 1px solid #4F46E5;
             }
+            QComboBox QAbstractItemView {
+                background-color: #FFFFFF;
+                color: #1E293B;
+                border: 1px solid #E2E8F0;
+                border-radius: 8px;
+                padding: 4px;
+                selection-background-color: #EEF2FF;
+                selection-color: #4F46E5;
+                outline: 0;
+            }
+            QComboBox QAbstractItemView::item {
+                padding: 6px 10px;
+                border-radius: 4px;
+            }
+            QComboBox QAbstractItemView::item:hover {
+                background-color: #EEF2FF;
+                color: #4F46E5;
+            }
             QCalendarWidget QWidget {
                 background-color: #FFFFFF;
                 color: #1E293B;
@@ -190,6 +208,30 @@ namespace journal::ui::styles
             QTableWidget::item {
                 padding: 6px 10px;
                 border-bottom: 1px solid #F1F5F9;
+            }
+            QListWidget {
+                background-color: #FFFFFF;
+                color: #1E293B;
+                border: 1px solid #E2E8F0;
+                border-radius: 8px;
+                padding: 4px;
+                selection-background-color: #EEF2FF;
+                selection-color: #1E293B;
+                outline: 0;
+            }
+            QListWidget::item {
+                color: #1E293B;
+                padding: 6px 8px;
+                border-bottom: 1px solid #F1F5F9;
+                border-radius: 4px;
+            }
+            QListWidget::item:hover {
+                background-color: #F8FAFC;
+                color: #1E293B;
+            }
+            QListWidget::item:selected {
+                background-color: #EEF2FF;
+                color: #1E293B;
             }
             QHeaderView::section {
                 background-color: #F8FAFC;

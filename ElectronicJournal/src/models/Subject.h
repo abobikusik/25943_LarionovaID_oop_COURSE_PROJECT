@@ -28,7 +28,7 @@ namespace journal
          * @param hours Amount of studying hours (must be graeter than 0)
          * @throws std::invalid_argument If the parameters are not valid
          */
-        Subject(int id = 1, const std::string &name = "unknown", int hours = 0);
+        explicit Subject(int id = 1, const std::string &name = "unknown", int hours = 1);
 
         /**
          * @brief Default virtual destructor
@@ -47,5 +47,18 @@ namespace journal
          * @throws std::invalid_argument If the new value is not valid
          */
         void set_hours(int new_hours);
+
+
+        /**
+         * @brief Get the entity type name
+         * @return std::string "Subject"
+         */
+        std::string get_type() const override;
+
+        /**
+         * @brief Format subject details as a string
+         * @return std::string Formatted subject info
+         */
+        std::string to_string() const override;
     };
 }

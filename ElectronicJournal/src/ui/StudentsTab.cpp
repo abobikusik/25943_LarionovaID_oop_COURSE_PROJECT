@@ -125,7 +125,6 @@ namespace journal::ui
             name_input->clear();
             name_input->setFocus();
             emit data_changed();
-            emit status_message("Студент успешно добавлен");
         }
         catch (const std::exception &e)
         {
@@ -196,7 +195,6 @@ namespace journal::ui
         if (dialog.exec() == QDialog::Accepted)
         {
             emit data_changed();
-            emit status_message("Данные студента обновлены");
         }
     }
 
@@ -225,7 +223,6 @@ namespace journal::ui
         if (manager.delete_student(id))
         {
             emit data_changed();
-            emit status_message("Студент и его оценки удалены");
         }
     }
 }

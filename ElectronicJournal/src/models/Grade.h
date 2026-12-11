@@ -36,7 +36,7 @@ namespace journal
          * @param date Date of the grade
          * @throws std::invalid_argument If the parameters are not valid
          */
-        Grade(int id = 1, int student_id = 0, int subject_id = 0, double value = 0.0, const std::string &date = "2005-05-10");
+        explicit Grade(int id = 1, int student_id = 1, int subject_id = 1, double value = 0.0, const std::string &date = "2005-05-10");
 
         /**
          * @brief Default destructor

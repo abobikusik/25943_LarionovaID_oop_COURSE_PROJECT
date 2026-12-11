@@ -28,7 +28,7 @@ namespace journal
          * @param group Studying group of the student (not empty)
          * @throws std::invalid_argument If the parameters are not valid
          */
-        Student(int id = 1, const std::string &name = "unknown", const std::string &group = "unknown");
+        explicit Student(int id = 1, const std::string &name = "unknown", const std::string &group = "unknown");
         
         /**
          * @brief Default virtual destructor
@@ -47,5 +47,18 @@ namespace journal
          * @throws std::invalid_argument If the group is empty
          */
         void set_group(const std::string &new_group);
+
+
+        /**
+         * @brief Get the entity type name
+         * @return std::string "Student"
+         */
+        std::string get_type() const override;
+
+        /**
+         * @brief Format student details as a string
+         * @return std::string Formatted student info
+         */
+        std::string to_string() const override;
     };
 }

@@ -18,4 +18,15 @@ namespace journal
         validation::validate_hours(new_hours);
         hours = new_hours;
     }
+
+
+    std::string Subject::get_type() const
+    {
+        return "Subject";
+    }
+
+    std::string Subject::to_string() const
+    {
+        return name + " (" + std::to_string(hours) + " ч.)";
+    }
 }

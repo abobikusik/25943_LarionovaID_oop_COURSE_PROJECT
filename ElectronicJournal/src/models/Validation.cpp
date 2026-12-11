@@ -7,9 +7,9 @@ namespace journal::validation
 {
     void validate_id(int id, const std::string &field_name)
     {
-        if (id < 0)
+        if (id <= 0)
         {
-            throw std::invalid_argument(field_name + " must be non-negative");
+            throw std::invalid_argument(field_name + " must be greater than 0");
         }
     }
 

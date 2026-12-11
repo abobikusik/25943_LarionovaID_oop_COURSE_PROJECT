@@ -18,4 +18,15 @@ namespace journal
         validation::validate_non_empty_str(new_group, "Group");
         group = new_group;
     }
+
+
+    std::string Student::get_type() const
+    {
+        return "Student";
+    }
+
+    std::string Student::to_string() const
+    {
+        return name + " (Группа: " + group + ")";
+    }
 }

@@ -29,7 +29,7 @@ namespace journal
          * @param name Name of the entity (not empty)
          * @throws std::invalid_argument If the Id or name is not valid
          */
-        Entity(int id = 1, const std::string &name = "unknown");
+        explicit Entity(int id = 1, const std::string &name = "unknown");
 
         /**
          * @brief Default virtual destructor
@@ -61,5 +61,18 @@ namespace journal
          * @throws std::invalid_argument If the new name is not valid
          */
         void set_name(const std::string &new_name);
+
+
+        /**
+         * @brief Get the runtime type name of the entity
+         * @return std::string Entity type
+         */
+        virtual std::string get_type() const = 0;
+
+        /**
+         * @brief Get a string representation of the entity
+         * @return std::string Formatted entity description
+         */
+        virtual std::string to_string() const = 0;
     };
 }

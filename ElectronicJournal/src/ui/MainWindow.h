@@ -82,6 +82,11 @@ namespace journal::ui
          */
         void on_load_json();
 
+        /**
+         * @brief Opens a dialog displaying the polymorphic ActionLogger history
+         */
+        void on_show_history();
+
     public:
         /**
          * @brief Constructs the main window and loads existing data if available
