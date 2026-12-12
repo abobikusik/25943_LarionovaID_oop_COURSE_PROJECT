@@ -1,6 +1,7 @@
 #include "JournalManager.h"
 
 #include <algorithm>
+#include <sstream>
 
 namespace journal
 {
@@ -144,19 +145,30 @@ namespace journal
     // Grades control
     const Grade &JournalManager::add_grade(int student_id, int subject_id, double value, const std::string &date)
     {
-        if (find_student(student_id) == nullptr)
+        const Student *student = find_student(student_id);
+        if (student == nullptr)
         {
             throw std::invalid_argument("Student with Id: " + std::to_string(student_id) + " does not exist");
         }
-        if (find_subject(subject_id) == nullptr)
+
+        const Subject *subject = find_subject(subject_id);
+        if (subject == nullptr)
         {
             throw std::invalid_argument("Subject with Id: " + std::to_string(subject_id) + " does not exist");
         }
 
         grades.emplace_back(next_grade_id, student_id, subject_id, value, date);
+        const Grade &added_grade = grades.back();
         next_grade_id++;
-        return grades.back();
+
+        std::ostringstream details;
+        details << student->get_name() << " — " << subject->get_name()
+                << " (балл: " << added_grade.get_value() << ", дата: " << added_grade.get_date() << ")";
+        logger.log("Добавлена", added_grade.get_id(), details.str());
+
+        return added_grade;
     }
+
     bool JournalManager::delete_grade(int grade_id)
     {
         std::vector<Grade>::iterator it = std::find_if(
@@ -171,6 +183,16 @@ namespace journal
             return false;
         }
 
+        const Student *student = find_student(it->get_student_id());
+        const Subject *subject = find_subject(it->get_subject_id());
+
+        std::ostringstream details;
+        details << (student ? student->get_name() : "ID " + std::to_string(it->get_student_id()))
+                << " — "
+                << (subject ? subject->get_name() : "ID " + std::to_string(it->get_subject_id()))
+                << " (балл: " << it->get_value() << ", дата: " << it->get_date() << ")";
+
+        logger.log("Удалена", it->get_id(), details.str());
         grades.erase(it);
         return true;
     }

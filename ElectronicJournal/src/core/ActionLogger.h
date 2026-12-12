@@ -21,7 +21,14 @@ namespace journal
         std::vector<std::string> history; ///< In-memory log of actions
 
     public:
+        /**
+         * @brief Default constructor
+         */
         ActionLogger() = default;
+
+        /**
+         * @brief Default destuctor
+         */
         ~ActionLogger() = default;
 
         /**
@@ -30,6 +37,14 @@ namespace journal
          * @param entity Polymorphic reference to the entity
          */
         void log(const std::string &action, const Entity &entity);
+
+        /**
+         * @brief Overloaded method to record an action performed on an associative Grade object
+         * @param action Description of the action
+         * @param grade_id Unique identifier of the grade
+         * @param details Formatted description of student, subject, and grade value
+         */
+        void log(const std::string &action, int grade_id, const std::string &details);
 
         /**
          * @brief Get all recorded log entries
