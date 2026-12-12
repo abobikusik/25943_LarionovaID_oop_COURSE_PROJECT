@@ -40,19 +40,18 @@ course_project/
 ├── .github/
 │   └── workflows/
 │       └── release.yml            # CI: сборка Windows/Linux и упаковка релизов
-├── ElectronicJournal/
-│   ├── CMakeLists.txt             # Корневой CMake-проект
-│   ├── Doxyfile                   # Конфигурация Doxygen
-│   ├── journal_data.json          # Файл состояния по умолчанию
-│   ├── src/
-│   │   ├── main.cpp               # Точка входа приложения
-│   │   ├── models/                # Доменные сущности и валидация
-│   │   ├── core/                  # JournalManager и ActionLogger
-│   │   ├── storage/               # JsonStorage
-│   │   └── ui/                    # Qt6-интерфейс (вкладки, стили, хелперы)
-│   ├── tests/                     # Модульные тесты GoogleTest
-│   └── docs/                      # Сгенерированная документация (HTML/LaTeX/PDF)
-└── Пояснительная_записка_ElectronicJournal.docx
+└── ElectronicJournal/
+    ├── CMakeLists.txt             # Корневой CMake-проект
+    ├── Doxyfile                   # Конфигурация Doxygen
+    ├── journal_data.json          # Файл состояния по умолчанию
+    ├── src/
+    │   ├── main.cpp               # Точка входа приложения
+    │   ├── models/                # Доменные сущности и валидация
+    │   ├── core/                  # JournalManager и ActionLogger
+    │   ├── storage/               # JsonStorage
+    │   └── ui/                    # Qt6-интерфейс (вкладки, стили, хелперы)
+    ├── tests/                     # Модульные тесты GoogleTest
+    └── docs/                      # Сгенерированная документация (HTML/LaTeX/PDF)
 ```
 
 ## Стек технологий
